@@ -8,7 +8,7 @@ import { ORGANIZATION_ID } from "@/lib/site-config";
 import { companyInfo } from "@/lib/site-info";
 import Image from "next/image";
 import Link from "next/link";
-import { manufacturerFaq, manufacturerModels, manufacturerPages, manufacturerPath, manufacturerSpecifications, manufacturerDecisions, migratedArticle, type ManufacturerPage } from "@/lib/manufacturer-pages";
+import { manufacturerFaq, manufacturerModels, manufacturerPages, manufacturerPath, manufacturerSpecifications, manufacturerDecisions, migratedArticle, sourcingUpdatedAt, type ManufacturerPage } from "@/lib/manufacturer-pages";
 
 export function SourcingTable({rows, label}:{rows:string[][]; label:string}) {
   return <div className="d-table-scroll" tabIndex={0} role="region" aria-label={label}><table><thead><tr>{rows[0].map((cell,i)=><th key={i} scope="col">{cell}</th>)}</tr></thead><tbody>{rows.slice(1).map((row,i)=><tr key={i}>{row.map((cell,j)=><td key={j}>{cell}</td>)}</tr>)}</tbody></table></div>;
@@ -19,16 +19,31 @@ export default function ManufacturerPageTemplate({page}:{page:ManufacturerPage})
   const models=manufacturerModels(page);
   const migrated=migratedArticle(page);
   const decision=manufacturerDecisions[page.slug];
+  const updatedAt = page.updatedAt ?? sourcingUpdatedAt;
+  const updatedDate = new Intl.DateTimeFormat("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  }).format(new Date(updatedAt));
   return <main id="main-content">
     <JsonLd data={buildBreadcrumbJsonLd([{name:"Home",path:"/"},{name:"Manufacturers",path:"/manufacturers"},{name:page.h1,path:manufacturerPath(page.slug)}])}/>
     <JsonLd data={{"@context":"https://schema.org","@type":page.assessmentOnly?"WebPage":"Service","@id":absoluteUrl(manufacturerPath(page.slug))+"#service",name:page.h1,...(!page.assessmentOnly?{serviceType:page.h1,provider:{"@id":ORGANIZATION_ID},areaServed:companyInfo.exportMarkets}:{}),description:page.intro,url:absoluteUrl(manufacturerPath(page.slug))}}/>
     <JsonLd data={{"@context":"https://schema.org","@type":"FAQPage",mainEntity:manufacturerFaq(page).map(([q,a])=>({"@type":"Question",name:q,acceptedAnswer:{"@type":"Answer",text:a}}))}}/>
-    <header className="d-article-head"><nav className="d-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/manufacturers">Manufacturers</Link></nav><p className="d-eyebrow">{page.assessmentOnly ? "Category feasibility enquiry" : "Manufacturing & sourcing"}</p><h1>{page.h1}</h1><p>{page.description}</p><p className="d-fineprint">By <Link href="/about">DIYASI</Link> · Published <time dateTime="2026-10-31">31 October 2026</time> · Updated <time dateTime="2026-11-17">17 November 2026</time></p></header>
+    <header className="d-article-head"><nav className="d-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/manufacturers">Manufacturers</Link></nav><p className="d-eyebrow">{page.assessmentOnly ? "Category feasibility enquiry" : "Manufacturing & sourcing"}</p><h1>{page.h1}</h1><p>{page.description}</p><p className="d-fineprint">By <Link href="/about">DIYASI</Link> · Published <time dateTime="2026-10-31">31 October 2026</time> · Updated <time dateTime={updatedAt}>{updatedDate}</time></p></header>
     <div className="d-article-layout"><aside className="d-article-aside"><p className="d-eyebrow">Plan your order</p><nav aria-label="Page contents"><a href="#specifications">Specifications</a><a href="#decision-record">Approval checklist</a><a href="#production">Order workflow</a><a href="#questions">Questions</a></nav><Link className="d-text-link" href={`/contact?from=${encodeURIComponent(path)}#quote-form`}>Discuss your brief ↗</Link></aside>
     <article className="d-article-body"><p className="d-article-answer">{page.intro}</p>
       {page.assessmentOnly && <p><strong>Capability requires confirmation.</strong> This page is a procurement assessment, not an offer of a verified production range for this category.</p>}
       {models[0] && <figure className="d-article-photo"><Image src={models[0].image_url} alt={`${models[0].model_number}: original DIYASI catalogue style photograph`} width={800} height={800} sizes="(max-width:800px) 90vw,750px" loading="eager"/><figcaption>Actual catalogue style {models[0].model_number}; confirm the final specification on the approved sample.</figcaption></figure>}
-      {page.focus.map(s=><section key={s.title}><h2>{s.title}</h2><p>{s.text}</p></section>)}
+      {page.focus.map((section) => (
+        <section key={section.title}>
+          <h2>{section.title}</h2>
+          <p>{section.text}</p>
+          {section.references?.map(([label, href]) => (
+            <p key={href}><Link href={href} className="d-text-link">{label} ↗</Link></p>
+          ))}
+        </section>
+      ))}
       <section id="specifications"><h2>Specifications to verify before sampling</h2><SourcingTable rows={manufacturerSpecifications(page)} label="Manufacturing specification references"/>{models.map(p=><p key={p.slug}><Link href={`/products/${p.slug}`}>View {p.model_number} measurements, source details and photographs ↗</Link></p>)}</section>
       <section id="decision-record"><h2>{decision.heading}</h2><p>{decision.text}</p><SourcingTable rows={decision.rows} label={decision.heading}/></section>
       <section id="production"><h2>From the approved brief to an order</h2><p>Keep the sample, specification, artwork and quotation on the same revision. Confirm charges, schedule, inspection scope and delivery terms for the actual order before production.</p><p><Link href="/oem-odm">Full OEM / ODM workflow</Link> · <Link href="/packaging">Labels and packaging</Link> · <Link href="/factory">Factory and quality checks</Link> · <Link href="/news/underwear-aql-inspection-defect-checklist">Inspection and defect checklist</Link></p></section>

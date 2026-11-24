@@ -163,7 +163,7 @@ const productEntries = indexableProducts.map((product) => ({
 }));
 
 const contentRepairPaths = new Set([
-  ...manufacturerPages.map(p=>"/manufacturers/"+p.slug),
+  ...manufacturerPages.filter(page => !page.updatedAt).map(page => "/manufacturers/" + page.slug),
   ...translatedPaths.filter(path=>path.includes("/manufacturers/")),
   ...Object.values(allLocalizedPages).filter(page=>page.englishPath.startsWith("/products/")).map(page=>page.path),
   "/es/empaque-personalizado","/ru/packaging","/es/fabricante-ropa-interior-china","/ru/private-label",
@@ -183,7 +183,7 @@ export const indexableContent = {
     })),
     ...collectionEntries,
     { path: "/manufacturers", lastModified: keywordReleaseDate, changeFrequency: "monthly", priority: 0.9 },
-    ...manufacturerPages.map(p => ({path: `/manufacturers/${p.slug}`,lastModified:keywordReleasePaths.has(`/manufacturers/${p.slug}`) ? keywordReleaseDate : manufacturerUpdatedAt,changeFrequency:"monthly" as const,priority:0.8})),
+    ...manufacturerPages.map(p => ({path: `/manufacturers/${p.slug}`,lastModified:p.updatedAt ?? (keywordReleasePaths.has(`/manufacturers/${p.slug}`) ? keywordReleaseDate : manufacturerUpdatedAt),changeFrequency:"monthly" as const,priority:0.8})),
     {path:"/guides",lastModified:guideDate,changeFrequency:"monthly",priority:0.8},
     ...sourcingGuides.map(g=>({path:`/guides/${g.slug}`,lastModified:guideDate,changeFrequency:"monthly" as const,priority:0.7})),
     ...translatedPaths.map(path=>({path,lastModified:guideDate,changeFrequency:"monthly" as const,priority:0.7})),

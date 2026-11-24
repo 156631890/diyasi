@@ -1556,7 +1556,10 @@
       },
       {
         "title": "Compare quotations on the same basis",
-        "text": "Ask whether sampling, pattern development, custom labels, individual packing, cartons and freight are included. Compare the same specification and trade term. A lower price with different fabric weight, packaging or delivery responsibility is not a like-for-like offer."
+        "text": "Send each factory the same specification revision, order quantity, packaging scope and size-by-color grid. Ask for recurring garment and packing costs and one-time sample or development charges on separate lines. When the quotation uses an Incoterms® rule, record the rule, the named port or place and the version. The ICC explains that the named place can serve different roles depending on the rule. Ask where the goods are handed over and what carriage is included. Request the goods-ready date and estimated arrival as separate milestones.",
+        "references": [
+          ["ICC guidance on Incoterms® 2020 named places", "https://library.iccwbo.org/clp/clp-incoterms-qa-2020.htm?AGENT=ICC_HQ"]
+        ]
       },
       {
         "title": "Use sample approval as a decision point",
@@ -1635,7 +1638,7 @@
         "https://www.diyasiunderwear.com/products"
       ]
     ],
-    "updatedAt": "2026-10-11",
+    "updatedAt": "2026-11-25",
     "relatedManufacturers": [
       "low-moq-underwear-manufacturer",
       "private-label-underwear-manufacturer"

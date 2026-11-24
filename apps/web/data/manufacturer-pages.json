@@ -5,6 +5,7 @@
     "title": "Private Label Underwear Manufacturer in China",
     "h1": "Private Label Underwear Manufacturer",
     "description": "Source private-label underwear from DIYASI in Yiwu, China. Start with catalogue styles, then confirm labels, packaging, samples and order-specific minimums.",
+    "updatedAt": "2026-11-25",
     "intro": "DIYASI is a private label underwear manufacturer in Yiwu, China, working from existing underwear models or a development brief agreed with the buyer. The current catalogue reference is 120 pieces per style, with mixed sizes and colours subject to confirmation. That garment quantity does not automatically cover custom elastic, printed packaging or a new fabric. Start by identifying the base model, what your brand needs to change, and who approves each component. This page separates those decisions so a familiar catalogue design can become a documented branded product, with a physical sample and written quotation before production.",
     "models": [
       "DYS201",
@@ -26,7 +27,16 @@
       },
       {
         "title": "Separate garment approval from brand approval",
-        "text": "Review a garment sample for fit and construction, then assess the label, waistband and packaging proofs as separate deliverables. A correct logo on an unsuitable garment is not a successful approval. LS006, for example, lists a cotton-spandex body and a different lace composition, so a label must describe the appropriate components rather than copying one generic fibre statement. Check that care instructions, size information and origin information match the destination market and final product. Retain the approved file version alongside the sample so a later artwork replacement cannot silently change the order."
+        "text": "Review a garment sample for fit and construction, then assess the label, waistband and packaging proofs as separate deliverables. Check that care instructions, size information and origin information match the destination market and final product. Retain the approved file version alongside the sample so a later artwork replacement cannot silently change the order."
+      },
+      {
+        "title": "What to confirm before printing a U.S. underwear label",
+        "text": "Start with the model, colour and approved sample revision. The LS006 catalogue lists a 95% cotton and 5% spandex body and a separate lace composition of 80% polyamide and 20% spandex. Use separate component entries so the responsible business can review the correct scope of each fibre claim. The FTC textile guide explains fibre, origin and business identification disclosures for covered products. Keep the basis for care instructions with the approved garment, including its actual trim and branding. The separate FTC Care Labeling Rule requires a reasonable basis for the regular care information disclosed. Use the DIYASI worksheet to record open fields before approving the artwork.",
+        "references": [
+          ["FTC textile labelling guide", "https://www.ftc.gov/business-guidance/resources/threading-your-way-through-labeling-requirements-under-textile-wool-acts"],
+          ["FTC Care Labeling Rule", "https://www.ftc.gov/legal-library/browse/rules/care-labeling-textile-wearing-apparel-certain-piece-goods-text"],
+          ["DIYASI U.S. label evidence worksheet", "/news/us-underwear-label-evidence"]
+        ]
       },
       {
         "title": "Build a reorderable brand record",

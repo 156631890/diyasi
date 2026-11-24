@@ -48,6 +48,7 @@ export default async function ResourceDetailPage({ params }: Props) {
   const related = catalogProducts.filter((p) =>
     a.models.includes(p.model_number),
   );
+  const sectionReferences = a.sections.flatMap((section) => section.references ?? []);
   return (
     <main id="main-content">
       <JsonLd
@@ -74,7 +75,7 @@ export default async function ResourceDetailPage({ params }: Props) {
           },
           publisher: { "@id": ORGANIZATION_ID },
           mainEntityOfPage: absoluteUrl("/resources/" + a.slug),
-          citation: a.references.map((r) => r[1]),
+          citation: [...new Set([...a.references, ...sectionReferences].map(([, href]) => href))],
         }}
       />
       <JsonLd
@@ -157,6 +158,9 @@ export default async function ResourceDetailPage({ params }: Props) {
             <section key={s.title} id={"section-" + (i + 1)}>
               <h2>{s.title}</h2>
               <p>{s.text}</p>
+              {s.references?.map(([label, href]) => (
+                <p key={href}><a href={href} className="d-text-link">{label} ↗</a></p>
+              ))}
               {"rows" in s && s.rows && (
                 <div
                   className="d-table-scroll"
