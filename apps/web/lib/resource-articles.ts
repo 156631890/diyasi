@@ -1,9 +1,17 @@
 import articles from "@/data/resource-articles.json";
 import { catalogProducts } from "./catalog-source";
 
-export type ResourceArticle = (typeof articles)[number] & {
+type ResourceSection = {
+  title: string;
+  text: string;
+  rows?: string[][];
+  references?: string[][];
+};
+
+export type ResourceArticle = Omit<(typeof articles)[number], "sections"> & {
   coverImage: string;
-  updatedAt: string;
+  coverAlt?: string;
+  sections: ResourceSection[];
 };
 export const resourceArticles: ResourceArticle[] = articles.map((article) => ({
   ...article,

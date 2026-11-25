@@ -55,7 +55,7 @@ export const collectionKeywordGuides: Record<string, { heading: string; links: C
     faq: [["Can I select a lace boyshort manufacturer from these models?", "The current lace examples are Brazilian briefs, a V-waist brief and a thong. No lace boyshort is listed here; ask the team to review a separate development brief if required."], ["How should lace composition appear in a private-label brief?", "State body and lace blends separately. The listed LS006 and LS005 family uses a cotton-spandex body and a separate polyamide-spandex lace component; confirm the final order label."]],
   },
   "seamless-underwear": {
-    heading: "Seamless underwear sourcing: bonded and sewn gussets",
+    heading: "What to include in a seamless underwear sample request",
     links: [resource("laser-cut-underwear-manufacturer"), resource("seamless-vs-no-show-underwear")].map((href) => keywordLink(href)),
     faq: [["What is the difference in seamless vs no-show underwear?", "Seamless describes aspects of construction; no-show describes an intended outcome beneath clothing. Check the actual edge, gusset, size and outer garment combination."], ["What should I check when selecting a seamless thong manufacturer?", "Review back width, front/back rise, gusset placement and attachment stability. Confirm the model’s construction and try the intended size before approving branding."]],
   },

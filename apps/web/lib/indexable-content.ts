@@ -25,6 +25,7 @@ const keywordUpdatedAt = "2026-10-07";
 const staticPageDates: Readonly<Record<string, string>> = {
   "/": "2026-11-15",
   "/products": "2026-11-15",
+  "/products/seamless-underwear": "2026-11-25",
   "/oem-odm": "2026-11-15",
   "/resources": "2026-10-31",
   "/about": "2026-10-07",
@@ -128,7 +129,10 @@ const pageEntries: IndexableContentEntry[] = [
 
 const collectionEntries = launchCollections.map((collection) => ({
   path: collection.href,
-  lastModified: keywordReleasePaths.has(collection.href) ? keywordReleaseDate : sourcingUpdatedPaths.has(collection.href) ? sourcingUpdatedAt : keywordUpdatedAt,
+  lastModified: staticPageDates[collection.href] ?? (
+    keywordReleasePaths.has(collection.href) ? keywordReleaseDate :
+    sourcingUpdatedPaths.has(collection.href) ? sourcingUpdatedAt : keywordUpdatedAt
+  ),
   changeFrequency: "weekly" as const,
   priority: 0.8,
 }));

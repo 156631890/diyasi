@@ -48,7 +48,7 @@ export const collections = [
     short: "Seamless",
     eyebrow: "Less is lovely",
     description:
-      "Compare DIYASI wholesale seamless underwear in laser-cut brief and thong styles. Check bonded or sewn cotton gussets, fit, samples and model-specific minimums.",
+      "Compare laser-cut Brazilian briefs, high-waist briefs and thongs for wholesale. Choose bonded or sewn cotton gussets and request samples by model.",
     imageModel: "DYS323",
   },
   {

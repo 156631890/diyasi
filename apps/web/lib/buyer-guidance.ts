@@ -52,9 +52,14 @@ export const collectionBuyingGuides: Record<string, BuyingGuide> = {
   },
   "seamless-underwear": {
     heading: "Choosing a seamless underwear manufacturer",
-    intro: "DIYASI's current no-show styles use laser-cut stretch polyamide rather than a claim that every seam is absent. The listed body composition is 80% polyamide / 20% spandex; bonded and stitched cotton gussets require different sample checks.",
-    checks: ["Compare the gusset attachment on each model. Check bonding edges or stitching after washing and stretching.", "Assess edge roll and visibility under the clothing your customers will wear; a no-show result depends on fit and outer fabric.", "Confirm logo placement, heat application and care instructions for the actual material before approving bulk production."],
-    links: [seamlessGuide, gussetGuide, { label: "Private-label manufacturing process", href: "/oem-odm" }, { label: "Seamless underwear for leggings: sample checks", href: "/news/seamless-underwear-for-leggings-sample-review" }],
+    intro: "Send the model number, sample size and proposed size and color mix. DYS323, DYS314 and DYS322 each list 120 pieces per style as a catalogue minimum. Ask which sizes and colors can be combined and whether any stock is available for your delivery window.",
+    checks: ["For a wholesale order, ask whether the selected model can ship from available stock or needs production. Ask for the available quantities or production schedule in writing.", "For private label, include your logo placement, labels and packaging in the same brief. Confirm any component minimums and check the approved logo and care instructions on the actual sample.", "Compare written quotes using the same model and size/color mix. Check whether sample fees, branding, packaging and freight are included."],
+    links: [
+      { label: "Seamless wholesale sourcing checklist", href: "/guides/seamless-underwear-wholesale" },
+      seamlessGuide, gussetGuide,
+      { label: "Private-label manufacturing process", href: "/oem-odm" },
+      { label: "Seamless underwear for leggings: sample checks", href: "/news/seamless-underwear-for-leggings-sample-review" },
+    ],
   },
   thongs: {
     heading: "Compare thong and tanga fits before ordering",

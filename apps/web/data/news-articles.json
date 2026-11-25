@@ -3266,8 +3266,8 @@
   },
   {
     "slug": "womens-boyshorts-vs-long-leg-underwear",
-    "title": "Boyshort vs Long-Leg Underwear: Compare Fit and Stretch",
-    "description": "Compare DYS214 boyshorts, DYS215 boxers and DYS210 long-leg briefs. Review rise, leg coverage, stretch recovery and movement before approving samples.",
+    "title": "How Should Women’s Boyshorts Fit? Stretch and Coverage",
+    "description": "Check women’s boyshort fit at the waist and leg openings, compare stretch and ride-up, and see how three DIYASI cotton styles differ in coverage.",
     "category": "Buying notes",
     "coverModel": "DYS214",
     "coverAlt": "Rear view of a pale pink DIYASI DYS214 cotton boyshort showing the back coverage and leg openings",
@@ -3277,7 +3277,7 @@
       "DYS215",
       "DYS210"
     ],
-    "intro": "Women's boyshorts, boxers and long-leg briefs should be compared by their finished shape, not the name alone. For a private-label collection, decide how much upper-leg and rear coverage the customer wants, where the waistband should sit and how the leg opening should fit. DIYASI's DYS214, DYS215 and DYS210 offer three cotton-spandex starting points. A longer leg does not by itself establish anti-chafing performance, and a high waist does not make a garment shapewear.",
+    "intro": "Women’s boyshorts should sit flat at the waist and upper thigh without pinching, gaping or needing to be pulled back into place after walking or sitting. To compare two pairs, use the same wearer and intended size. Check leg-opening stretch and how the opening returns to shape when released. A long-leg brief typically covers more of the thigh, so check where its hem lands as well as how it feels.",
     "sections": [
       {
         "title": "Compare three cotton silhouettes",
@@ -3309,17 +3309,23 @@
         ]
       },
       {
-        "title": "Measure leg coverage instead of estimating from photos",
+        "title": "How to compare boyshort size and leg coverage",
         "paragraphs": [
           "Ask for front rise, back rise, side length, inseam where applicable, and relaxed leg-opening measurements. Mark the measurement endpoints on a drawing. A longer side can result from a higher waist, a longer leg, or both; side length alone cannot tell the buyer which change has been made.",
-          "For a fitted leg, record the hem construction and the intended stretch condition used for measurement. Check the same points on each sample laid flat without pulling. Compare the garment with the intended body measurements rather than translating an S or M label from an unrelated brand."
+          "Start with the wearer’s waist and hip measurements and check whether the selected model’s size chart lists body or garment dimensions. If body measurements fall between sizes, try both adjacent sizes when available. Check which gives enough room at the seat without a loose waist or tight leg. On each sample, measure the leg opening flat and relaxed, and record whether the finished specification uses flat width or circumference."
         ]
       },
       {
-        "title": "Review movement and outer-clothing compatibility",
+        "title": "How to compare stretch, recovery and ride-up",
         "paragraphs": [
-          "During a fit review, observe the hem after sitting, walking and bending. Record whether it rolls, shifts or creates pressure, and identify the exact location in the feedback. Increasing the leg length is not automatically the correct response: the opening, fabric recovery or seam tension may need attention.",
-          "If the garment is intended for wear under trousers or skirts, review it under representative clothing. Record visible hems and waist edges separately from comfort observations. A sample review can guide development, but it is not evidence for a universal no-show or anti-chafing claim."
+          "For a side-by-side sample check, measure the relaxed leg opening, extend each sample at the same location under an agreed stretch condition, then remeasure after the same rest period. Note the result alongside the size, model and whether the sample was washed. This gives you a consistent comparison for sample review. Agree a separate test method and limits if the order requires a recovery specification.",
+          "On the same wearer, note where the hem sits before and after walking, sitting and bending. Check beneath the same trousers or skirt when visibility matters. Confirm any anti-chafing claim under the intended use conditions before using it in product copy. Record what changed and where before asking for a pattern adjustment."
+        ],
+        "rows": [
+          ["What you notice", "What to check before asking for a change"],
+          ["Hem climbs at the inner thigh", "Check where it starts and whether the leg opening or seam pulls as the wearer sits."],
+          ["Leg opening stays loose after wear", "Recheck the relaxed opening and compare recovery after the same rest period."],
+          ["Waist fits but the hem shows under trousers", "Try the same trousers over a sample with a different hem finish or leg length."]
         ]
       },
       {
@@ -3344,6 +3350,10 @@
         "href": "/products/cotton-underwear"
       },
       {
+        "label": "Compare bikini and Brazilian back coverage",
+        "href": "/resources/bikini-vs-brazilian-underwear"
+      },
+      {
         "label": "Compare high-waisted briefs and thongs",
         "href": "/news/high-waisted-briefs-vs-thongs-buying-guide"
       },
@@ -3357,11 +3367,15 @@
       }
     ],
     "publishedAt": "2026-09-22T16:14:08+08:00",
-    "updatedAt": "2026-10-07",
+    "updatedAt": "2026-11-25",
     "faq": [
       [
         "How do I compare boyshort and long-leg coverage?",
-        "All three catalogue examples list 95% combed cotton and 5% spandex, with sizes S to XL. Keeping the listed blend similar makes the shape differences easier to discuss, although fabric weight, finishing and pattern measurements still need confirmation. A shared composition does not mean that the garments fit identically."
+        "Compare where the hem sits on the thigh and how much of the seat each style covers. Measure the inseam where the pattern has one, then check whether the hem stays in place when sitting and walking."
+      ],
+      [
+        "Does more stretch mean better boyshort fit?",
+        "Check how easily the leg opening extends, how much it returns to its relaxed width and how it feels on the wearer. Stretch and recovery describe different things, and the finished hem can feel different from the body fabric."
       ]
     ],
     "relatedManufacturers": [

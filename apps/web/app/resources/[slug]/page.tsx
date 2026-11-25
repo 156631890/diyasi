@@ -136,7 +136,7 @@ export default async function ResourceDetailPage({ params }: Props) {
             <Image
               src={a.coverImage}
               alt={
-                related[0]?.product_name ??
+                a.coverAlt ?? related[0]?.product_name ??
                 "Editorial still life of cotton, lace and fabric"
               }
               width={800}
@@ -226,7 +226,15 @@ export default async function ResourceDetailPage({ params }: Props) {
           {a.slug==="waistband-customization-mens-boxer-briefs-private-label" && <p><Link href="/resources/custom-waistband-underwear-manufacturer">Choose a waistband branding method before approval ↗</Link></p>}
           {a.slug==="underwear-manufacturer-for-startup-brands" && <p><Link href="/guides/starting-an-underwear-brand">Still choosing your brand direction? Start with the launch planning guide ↗</Link></p>}
           {a.slug==="traceless-vs-seamless-underwear-yoga-brands" && <p><Link href="/resources/seamless-vs-no-show-underwear">Seamless and no-show: terms and clothing visibility ↗</Link> · <Link href="/resources/gusset-construction-womens-underwear-comfort-qc">Gusset materials and attachment checklist ↗</Link></p>}
-          {a.slug==="bikini-vs-brazilian-underwear" && <p><Link href="/products/womens-panties">Browse women’s underwear</Link> · <Link href="/resources/traceless-vs-seamless-underwear-yoga-brands">Compare bonded and stitched joins</Link> · <Link href="/resources/gusset-construction-womens-underwear-comfort-qc">Review gusset construction</Link></p>}
+          {a.slug === "bikini-vs-brazilian-underwear" && (
+            <>
+              <p>
+                Comparing a short leg with more thigh coverage?{" "}
+                <Link href="/news/womens-boyshorts-vs-long-leg-underwear">See the boyshort fit and stretch checks</Link>.
+              </p>
+              <p><Link href="/products/womens-panties">Browse women’s underwear</Link> · <Link href="/resources/traceless-vs-seamless-underwear-yoga-brands">Compare bonded and stitched joins</Link> · <Link href="/resources/gusset-construction-womens-underwear-comfort-qc">Review gusset construction</Link></p>
+            </>
+          )}
           <section className="d-service-cta">
             <h2>Put the details into practice.</h2>
             <p>

@@ -20,13 +20,13 @@ export const sourcingSelections: Record<string, SourcingSelection> = {
   },
   "seamless-underwear": {
     heading: "Compare laser-cut seamless underwear by gusset and coverage",
-    intro: "Laser cutting describes the edge, bonding describes a join, and knitted seamless describes a different construction route. The catalogue examples below are laser-cut styles; they do not establish a knitted-seamless production specification. Ask the team to review a separate brief if that is your requirement.",
+    intro: "Shortlist one model by coverage and rise, then check how its cotton gusset is attached. These catalogue styles use laser-cut edges. Bonding and sewing describe how components are joined. If your specification calls for circular knitting, ask for a separate feasibility review.",
     models: [
       { model: "DYS323", check: "Bonded cotton gusset; compare the Brazilian back and bond edge after washing and stretching." },
       { model: "DYS314", check: "Sewn cotton gusset; compare full back coverage, high rise and stitch bulk under the intended clothing." },
       { model: "DYS322", check: "Bonded cotton gusset; compare thong back width, low rise and gusset positioning in movement." },
     ],
-    note: "No-show is a wearing outcome, not a fabric or a guarantee that every seam is absent. Keep the sample size, outer garment and viewing conditions consistent when comparing these models.",
+    note: "To compare visibility, wear the same sample size under the intended outer garment and use the same lighting. Check the edge and the gusset join separately before and after the agreed wash.",
   },
   "lace-underwear": {
     heading: "Compare lace panties by coverage, waist shape and trim",
