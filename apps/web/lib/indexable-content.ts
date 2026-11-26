@@ -23,7 +23,7 @@ const keywordUpdatedAt = "2026-10-07";
 // Preserve release dates already recorded for these static pages. Do not derive
 // dates from whichever keywords happen to be present or from the build clock.
 const staticPageDates: Readonly<Record<string, string>> = {
-  "/": "2026-11-15",
+  "/": "2026-11-26",
   "/products": "2026-11-15",
   "/products/seamless-underwear": "2026-11-25",
   "/oem-odm": "2026-11-15",

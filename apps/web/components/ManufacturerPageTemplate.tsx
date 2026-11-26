@@ -36,11 +36,12 @@ export default function ManufacturerPageTemplate({page}:{page:ManufacturerPage})
       {page.assessmentOnly && <p><strong>Capability requires confirmation.</strong> This page is a procurement assessment, not an offer of a verified production range for this category.</p>}
       {models[0] && <figure className="d-article-photo"><Image src={models[0].image_url} alt={`${models[0].model_number}: original DIYASI catalogue style photograph`} width={800} height={800} sizes="(max-width:800px) 90vw,750px" loading="eager"/><figcaption>Actual catalogue style {models[0].model_number}; confirm the final specification on the approved sample.</figcaption></figure>}
       {page.focus.map((section) => (
-        <section key={section.title}>
+        <section key={section.title} id={section.id}>
           <h2>{section.title}</h2>
           <p>{section.text}</p>
+          {section.rows && <SourcingTable rows={section.rows} label={section.title}/>}
           {section.references?.map(([label, href]) => (
-            <p key={href}><Link href={href} className="d-text-link">{label} ↗</Link></p>
+            <p key={href}><Link href={href} className="d-text-link">{label}</Link></p>
           ))}
         </section>
       ))}

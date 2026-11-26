@@ -51,7 +51,7 @@ export default function HomePage() {
           ],
           links: [
             { label: "Compare wholesale underwear styles", href: "/products" },
-            { label: "Private-label underwear manufacturing", href: "/manufacturers/private-label-underwear-manufacturer" },
+            { label: "Compare first-order private-label options", href: "/manufacturers/private-label-underwear-manufacturer#first-private-label-order" },
             { label: "Compare OEM, ODM and catalogue order routes", href: "/oem-odm" },
             { label: "Review factory photographs and quality checks", href: "/factory" },
             { label: "Request samples and a quotation", href: "/contact#quote-form" },

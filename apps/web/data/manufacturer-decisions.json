@@ -91,7 +91,7 @@
   },
   "seamless-underwear-manufacturer": {
     "heading": "Inspect the join, not just the flat edge",
-    "text": "Compare DYS323 and DYS314 at the gusset and leg opening. Both a smooth cut edge and a low-profile join need to be described separately. Photograph the assembled sample flat and under the agreed extension; then compare it after care under the same conditions.",
+    "text": "Use one dated record per model, size and sample revision. Photograph the leg edge and gusset before washing and again under the same lighting and extension after the agreed care cycle. Resolve any lifting, loose stitches or edge roll against the agreed acceptance criteria before releasing the sample for bulk production.",
     "rows": [
       [
         "Area",
@@ -103,7 +103,7 @@
       ],
       [
         "Gusset join",
-        "Bonded or stitched attachment and exact area examined"
+        "Bonded: mark lifting or separation along the join. Stitched: record loose stitches, puckering or rubbing and their location."
       ],
       [
         "Body and gusset",
@@ -111,7 +111,7 @@
       ],
       [
         "After care",
-        "Care procedure, sample version and observed change"
+        "Wash and dry method, number of agreed cycles, before-and-after photos and observed change"
       ]
     ],
     "faq": [

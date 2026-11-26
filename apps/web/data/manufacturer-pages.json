@@ -5,7 +5,7 @@
     "title": "Private Label Underwear Manufacturer in China",
     "h1": "Private Label Underwear Manufacturer",
     "description": "Source private-label underwear from DIYASI in Yiwu, China. Start with catalogue styles, then confirm labels, packaging, samples and order-specific minimums.",
-    "updatedAt": "2026-11-25",
+    "updatedAt": "2026-11-26",
     "intro": "DIYASI is a private label underwear manufacturer in Yiwu, China, working from existing underwear models or a development brief agreed with the buyer. The current catalogue reference is 120 pieces per style, with mixed sizes and colours subject to confirmation. That garment quantity does not automatically cover custom elastic, printed packaging or a new fabric. Start by identifying the base model, what your brand needs to change, and who approves each component. This page separates those decisions so a familiar catalogue design can become a documented branded product, with a physical sample and written quotation before production.",
     "models": [
       "DYS201",
@@ -21,6 +21,21 @@
     ],
     "migratedFrom": "private-label-underwear-manufacturer",
     "focus": [
+      {
+        "id": "first-private-label-order",
+        "title": "Choose a route for your first private-label order",
+        "text": "Use DYS201, a low-rise cotton-stretch bikini, or LS006, a lace-trim Brazilian brief, as a starting reference. Tell us what to keep and what to change. A catalogue sample gives you the original fit and construction. A branded sample shows how your approved logo, labels or packaging work with the selected style. If you need a different fit or fabric, send those changes as a development brief.",
+        "rows": [
+          ["First-order route", "Send with your brief", "Confirm before production"],
+          ["Keep the catalogue garment", "DYS201 or LS006, destination, quantity by size and colour", "Approved catalogue fit and size chart, confirmed allocation and written garment quote"],
+          ["Add a label or change the pack", "Base model, logo and placement, care-label copy, pack dimensions and barcode artwork if used", "Branding proof and a physical packed sample. Ask for the minimum, setup charge and balance for each component."],
+          ["Change fit, fabric or construction", "Base model or tech pack, target measurements, body and trim fabrics, and marked changes", "Development sample and dated measurement sheet. Confirm the new minimum, sample fee and schedule in writing."]
+        ],
+        "references": [
+          ["Prepare a comparable first-order quotation", "/resources/accurate-underwear-yoga-wear-manufacturing-quote"],
+          ["Check which changes affect the minimum order", "/manufacturers/low-moq-underwear-manufacturer"]
+        ]
+      },
       {
         "title": "Start with ownership of the specification",
         "text": "A private-label order needs more than a logo file. Establish which pattern is the starting point, which measurements change, and which parts remain identical to the approved catalogue sample. Keep the model number on the technical sheet even if your brand uses a different retail style name. This connects a reorder to the actual construction instead of a photograph that may show several similar products. Document the owner of artwork, the authorised use of that artwork and any agreed restrictions in the commercial paperwork; the website does not establish exclusivity."
@@ -54,6 +69,7 @@
     "title": "Low MOQ Underwear Manufacturer | Small Batches",
     "h1": "Low MOQ Underwear Manufacturer",
     "description": "Plan a small-batch underwear order with DIYASI. Most catalogue styles start at 120 pieces per style; confirm size, color and custom-component minimums.",
+    "updatedAt": "2026-11-26",
     "intro": "DIYASI is a Yiwu underwear manufacturer with a catalogue starting reference of 120 pieces per style. A low MOQ underwear manufacturer must still check the proposed size and colour allocation, fabric availability and branded components before accepting an order. The reference is not a promise to divide one quantity across unrelated designs, and it is not a universal minimum for every custom development. Use this page to decide which model to test, how to write an allocation grid and what needs separate quotation. Sample guidance is 5–7 days after brief review, with timing confirmed for the actual project.",
     "models": [
       "DYS201",
@@ -71,11 +87,22 @@
     "focus": [
       {
         "title": "Count by style before counting by colour",
-        "text": "Write one line for each selected model. Under the catalogue reference, two separate styles create two separate quantity decisions; a bikini and a thong do not become one style because the fabric colour matches. Build the size-by-colour grid beneath each model and reconcile its total. Ask which combinations are available before allocating a marketing budget to them. If a requested combination cannot be supplied, review the alternative explicitly rather than allowing a supplier to rebalance the assortment without approval."
+        "text": "For a trial assortment, suppose you choose the DYS201 cotton-stretch bikini and the DYS224 combed-cotton thong. If both start at the catalogue reference of 120 pieces per style, that is 240 garments. Three colours in four sizes for each of two styles give 24 SKU combinations. The table shows one possible allocation for each style. The colours are placeholders. Ask the factory to confirm the available colours, the size split and any minimum by colour or fabric before placing an order.",
+        "rows": [
+          ["Proposed split per style", "S", "M", "L", "XL", "Total"],
+          ["Colour A", "8", "12", "12", "8", "40"],
+          ["Colour B", "8", "12", "12", "8", "40"],
+          ["Colour C", "8", "12", "12", "8", "40"],
+          ["Total for one style", "24", "36", "36", "24", "120"]
+        ]
       },
       {
         "title": "Identify the component that sets the practical minimum",
-        "text": "The garment minimum and the minimum for a custom component answer different questions. A selected base style may be compatible with a small order while a specially woven waistband or printed box requires a separate purchasing quantity. Ask whether unused components are charged to the first order, retained for a later order or excluded from the proposal. Do not assume any of these arrangements is offered until it appears in the quotation. An available label method can be a more practical first-run choice than redesigning every part of the product."
+        "text": "State whether you want a catalogue garment with standard packing, a catalogue garment with your branding, or a new development. For a quote on the same 240 garments, ask for a separate line for each custom care label, waistband and printed pack. Confirm whether the minimum applies per artwork, colour or pack size. Record the quantity to buy, the quantity used and the remaining balance. Ask who pays for and holds any surplus. If a component exceeds your trial budget, ask which available label or packing options suit the same sample.",
+        "references": [
+          ["Compare quotes on the same style and quantity", "/resources/accurate-underwear-yoga-wear-manufacturing-quote"],
+          ["Check the full cost per sellable garment", "/resources/unit-cost-custom-underwear-manufacturing#cost-calculator"]
+        ]
       },
       {
         "title": "Use the first run to answer a buying question",
@@ -131,10 +158,12 @@
     "title": "Seamless Underwear Manufacturer | Laser-Cut OEM",
     "h1": "Seamless Underwear Manufacturer",
     "description": "Compare DIYASI laser-cut seamless models, bonded and sewn gussets, fabric composition and fit checks before private-label sampling.",
+    "updatedAt": "2026-11-26",
     "intro": "DIYASI's published seamless underwear range provides laser-cut styles for brands assessing smooth edges and different gusset constructions. This seamless underwear manufacturer page refers to the listed models, not a blanket claim that every garment is circular knitted or entirely free of seams. DYS323 lists an 80% polyamide, 20% spandex body and a 100% cotton gusset. The catalogue reference is 120 pieces per style, subject to the proposed assortment and materials. Select a model, examine its actual construction and confirm changes with the Yiwu team before accepting a sample schedule, branding method or bulk quotation.",
     "models": [
       "DYS323",
-      "DYS314"
+      "DYS314",
+      "DYS302"
     ],
     "resources": [
       "laser-cut-underwear-manufacturer",
@@ -154,8 +183,14 @@
         "text": "Assess the physical sample while flat, stretched and worn in the intended fit. Record where the edge rolls, feels restrictive or becomes visible under the chosen outer garment. Confirm the washing and drying instructions before comparing pre-wash and post-wash appearance. These are buyer evaluation steps, not claims of an existing laboratory result. If bonding durability or colourfastness matters to the destination channel, agree a test method and acceptance criteria for the actual construction with the supplier or testing provider."
       },
       {
-        "title": "Keep the gusset and body separate in the brief",
-        "text": "DYS323's body and gusset have different published fibre compositions. Record them independently when preparing labels and comparing alternatives. Ask how the gusset is attached and which areas change if the selected construction is revised. Do not transfer a cotton-gusset statement to another model without checking its specification. Branding also needs a construction review: placement, application heat and stretch behaviour can affect the finished piece. Approve the actual logo application on the chosen base fabric rather than relying only on a flat artwork proof."
+        "title": "Compare three seamless styles with cotton gussets",
+        "text": "DYS323, DYS302 and DYS314 each list an 80% polyamide and 20% spandex body and a 100% cotton gusset. Choose the coverage and join together. The bonded DYS323 is a Brazilian brief. If the brief calls for a stitched gusset, compare the lower-coverage DYS302 thong with the high-waist, full-coverage DYS314. The specifications below link to each model’s photographs and size chart.",
+        "rows": [
+          ["Catalogue model", "Cut and coverage", "Gusset attachment", "Check on the sample"],
+          ["DYS323", "Low-rise Brazilian brief", "Bonded cotton gusset", "Inspect the bond ends for lifting after care and gentle stretch. Check the back edge under the intended clothing."],
+          ["DYS302", "Low-rise thong with split back panels", "Stitched cotton gusset", "Check whether the stitching bunches or rubs in the fitted size. Inspect the split back and waist edge."],
+          ["DYS314", "High-waist full brief", "Stitched cotton gusset", "Check the seam feel and leg edges when seated. Note whether the waist or leg edge rolls."]
+        ]
       }
     ],
     "specificFaq": [

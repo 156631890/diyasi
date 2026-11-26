@@ -5,7 +5,7 @@ import { catalogProducts } from "./catalog-source";
 import { resourceArticles } from "./resource-articles";
 import { sampleAndLeadTimes } from "./site-info";
 
-export type ManufacturerPage = {slug:string;keyword:string;title:string;h1:string;description:string;intro:string;models:string[];resources:string[];relatedManufacturers:string[];migratedFrom?:string;assessmentOnly?:boolean;updatedAt?:string;focus:{title:string;text:string;references?:string[][]}[];specificFaq:string[]};
+export type ManufacturerPage = {slug:string;keyword:string;title:string;h1:string;description:string;intro:string;models:string[];resources:string[];relatedManufacturers:string[];migratedFrom?:string;assessmentOnly?:boolean;updatedAt?:string;focus:{id?:string;title:string;text:string;rows?:string[][];references?:string[][]}[];specificFaq:string[]};
 export const manufacturerPages: ManufacturerPage[] = source;
 export const manufacturerPath = (slug: string) => `/manufacturers/${slug}`;
 export const sourcingUpdatedAt = "2026-11-17";
