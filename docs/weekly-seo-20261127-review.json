@@ -1,0 +1,391 @@
+{
+  "date": "2026-11-27",
+  "method": "automated",
+  "authorization": "User standing authorization; review, correct and publish all owned sites",
+  "status": "passed",
+  "articles": [
+    {
+      "domain": "www.yiwudiyasidress.com",
+      "url": "https://www.yiwudiyasidress.com/news/underwear-sku-carton-packing-list-guide",
+      "changeType": "substantive_update",
+      "reviewMode": "automated",
+      "state": "technical_verified",
+      "checkedAt": "2026-11-27T02:46:39.577045+00:00",
+      "canonical": "https://www.yiwudiyasidress.com/news/underwear-sku-carton-packing-list-guide",
+      "robots": "index, follow, max-image-preview:large",
+      "description": "Reconcile underwear SKUs, retail packs and mixed cartons with a worked quantity example, shortage record and packing-list version checks.",
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "@id": "https://www.yiwudiyasidress.com/news/underwear-sku-carton-packing-list-guide#article",
+          "headline": "Underwear SKU & Carton Packing Lists: A Buyer Checklist",
+          "description": "Reconcile underwear SKUs, retail packs and mixed cartons with a worked quantity example, shortage record and packing-list version checks.",
+          "datePublished": "2026-09-22T16:14:08+08:00",
+          "dateModified": "2026-11-27",
+          "image": [
+            "https://www.yiwudiyasidress.com/media/catalog/16685e906a3d5523f897.jpg"
+          ],
+          "inLanguage": "en",
+          "articleSection": "Order planning",
+          "author": {
+            "@type": "Organization",
+            "name": "DIYASI",
+            "url": "https://www.yiwudiyasidress.com/about"
+          },
+          "publisher": {
+            "@id": "https://www.yiwudiyasidress.com/#organization"
+          },
+          "mainEntityOfPage": "https://www.yiwudiyasidress.com/news/underwear-sku-carton-packing-list-guide",
+          "citation": [
+            "https://www.diyasiunderwear.com/oem-high-waist-long-leg-mens-boxer-briefs--custom-printed-modal-underwear-manufacturer-wholesale-in-stock",
+            "https://www.diyasiunderwear.com/wholesale-mid-waist-women-cotton-thong-underwear--oem-private-label-g-string-factory-in-stock",
+            "https://www.diyasiunderwear.com/invisible-fit-womens-thong-for-private-label--stitched-cotton-gusset-oem"
+          ]
+        }
+      ],
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261127\\batch2-verification\\www.yiwudiyasidress.com-news-underwear-sku-carton-packing-list-guide-local.html",
+      "sha256": "e525cff85cc680d992bd1e600bb186095a2920a00bfa1a9b2118325fcc63b32d",
+      "links": [
+        {
+          "url": "http://127.0.0.1:3103/contact",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/contact"
+        },
+        {
+          "url": "http://127.0.0.1:3103/manufacturers/mens-underwear-manufacturer",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/manufacturers/mens-underwear-manufacturer"
+        },
+        {
+          "url": "http://127.0.0.1:3103/manufacturers/private-label-underwear-manufacturer",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/manufacturers/private-label-underwear-manufacturer"
+        },
+        {
+          "url": "http://127.0.0.1:3103/manufacturers/underwear-factory",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/manufacturers/underwear-factory"
+        },
+        {
+          "url": "http://127.0.0.1:3103/news/plain-vs-printed-mens-underwear-private-label",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/news/plain-vs-printed-mens-underwear-private-label"
+        },
+        {
+          "url": "http://127.0.0.1:3103/news/underwear-pre-production-sample-approval-checklist",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/news/underwear-pre-production-sample-approval-checklist"
+        },
+        {
+          "url": "http://127.0.0.1:3103/packaging",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/packaging"
+        },
+        {
+          "url": "http://127.0.0.1:3103/products/everyday-cotton-mid-rise-thong-dys229",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/products/everyday-cotton-mid-rise-thong-dys229"
+        },
+        {
+          "url": "http://127.0.0.1:3103/products/printed-high-waist-long-leg-boxer-m002-print",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/products/printed-high-waist-long-leg-boxer-m002-print"
+        },
+        {
+          "url": "http://127.0.0.1:3103/resources/cotton-vs-seamless-underwear-buyers-guide",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/resources/cotton-vs-seamless-underwear-buyers-guide"
+        },
+        {
+          "url": "http://127.0.0.1:3103/resources/custom-waistband-underwear-manufacturer",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/resources/custom-waistband-underwear-manufacturer"
+        },
+        {
+          "url": "http://127.0.0.1:3103/resources/high-waisted-briefs-manufacturer",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/resources/high-waisted-briefs-manufacturer"
+        },
+        {
+          "url": "http://127.0.0.1:3103/resources/laser-cut-underwear-manufacturer",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/resources/laser-cut-underwear-manufacturer"
+        },
+        {
+          "url": "http://127.0.0.1:3103/resources/seamless-vs-no-show-underwear",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/resources/seamless-vs-no-show-underwear"
+        },
+        {
+          "url": "http://127.0.0.1:3103/resources/underwear-sampling-costs-lead-times-packaging",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/resources/underwear-sampling-costs-lead-times-packaging"
+        }
+      ],
+      "views": [
+        {
+          "mode": "desktop",
+          "status": 200,
+          "h1": [
+            "Underwear SKU & Carton Packing Lists: A Buyer Checklist"
+          ],
+          "bodyChars": 11835,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": [],
+          "screenshot": "E:\\CodexWork\\weekly-seo-20261127\\batch2-verification\\www.yiwudiyasidress.com-news-underwear-sku-carton-packing-list-guide-local-desktop.png"
+        },
+        {
+          "mode": "mobile",
+          "status": 200,
+          "h1": [
+            "Underwear SKU & Carton Packing Lists: A Buyer Checklist"
+          ],
+          "bodyChars": 11668,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": [],
+          "screenshot": "E:\\CodexWork\\weekly-seo-20261127\\batch2-verification\\www.yiwudiyasidress.com-news-underwear-sku-carton-packing-list-guide-local-mobile.png",
+          "ctaLinkCount": 5,
+          "nextStep": {
+            "url": "http://127.0.0.1:3103/contact",
+            "status": 200,
+            "fields": 6,
+            "submitted": false
+          }
+        },
+        {
+          "mode": "nojs",
+          "status": 200,
+          "h1": [
+            "Underwear SKU & Carton Packing Lists: A Buyer Checklist"
+          ],
+          "bodyChars": 11668,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "domain": "www.yiwudiyasidress.com",
+      "url": "https://www.yiwudiyasidress.com/news/womens-boyshorts-vs-long-leg-underwear",
+      "changeType": "reused_current_week",
+      "reviewMode": "automated",
+      "state": "technical_verified",
+      "checkedAt": "2026-11-27T02:46:42.968521+00:00",
+      "canonical": "https://www.yiwudiyasidress.com/news/womens-boyshorts-vs-long-leg-underwear",
+      "robots": "index, follow, max-image-preview:large",
+      "description": "Check women’s boyshort fit at the waist and leg openings, compare stretch and ride-up, and see how three DIYASI cotton styles differ in coverage.",
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "@id": "https://www.yiwudiyasidress.com/news/womens-boyshorts-vs-long-leg-underwear#article",
+          "headline": "How Should Women’s Boyshorts Fit? Stretch and Coverage",
+          "description": "Check women’s boyshort fit at the waist and leg openings, compare stretch and ride-up, and see how three DIYASI cotton styles differ in coverage.",
+          "datePublished": "2026-09-22T16:14:08+08:00",
+          "dateModified": "2026-11-25",
+          "image": [
+            "https://www.yiwudiyasidress.com/media/catalog/b5478670ac6febb5634d.jpg"
+          ],
+          "inLanguage": "en",
+          "articleSection": "Buying notes",
+          "author": {
+            "@type": "Organization",
+            "name": "DIYASI",
+            "url": "https://www.yiwudiyasidress.com/about"
+          },
+          "publisher": {
+            "@id": "https://www.yiwudiyasidress.com/#organization"
+          },
+          "mainEntityOfPage": "https://www.yiwudiyasidress.com/news/womens-boyshorts-vs-long-leg-underwear",
+          "citation": [
+            "https://www.diyasiunderwear.com/comfort-women-boyshorts-high-quality-cotton-underwear-soft-and-breathable-briefs",
+            "https://www.diyasiunderwear.com/custom-logo-wide-waistband-womens-boxers-comfortable-cotton-boxer-shorts",
+            "https://www.diyasiunderwear.com/wholesale-womens-custom-long-leg-big-size-briefs-comfortable-cotton-high-waisted-panties"
+          ]
+        }
+      ],
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261127\\batch2-verification\\www.yiwudiyasidress.com-news-womens-boyshorts-vs-long-leg-underwear-local.html",
+      "sha256": "1d09305ff53e77ab6f9808567c4d2aa8f875e8b8e95e7f5dad3bbf58e5ad6dbc",
+      "links": [
+        {
+          "url": "http://127.0.0.1:3103/contact",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/contact"
+        },
+        {
+          "url": "http://127.0.0.1:3103/manufacturers/custom-underwear-manufacturer",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/manufacturers/custom-underwear-manufacturer"
+        },
+        {
+          "url": "http://127.0.0.1:3103/manufacturers/mens-underwear-manufacturer",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/manufacturers/mens-underwear-manufacturer"
+        },
+        {
+          "url": "http://127.0.0.1:3103/news/high-waisted-briefs-vs-thongs-buying-guide",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/news/high-waisted-briefs-vs-thongs-buying-guide"
+        },
+        {
+          "url": "http://127.0.0.1:3103/news/underwear-size-set-sample-grading-checklist",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/news/underwear-size-set-sample-grading-checklist"
+        },
+        {
+          "url": "http://127.0.0.1:3103/products/cotton-underwear",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/products/cotton-underwear"
+        },
+        {
+          "url": "http://127.0.0.1:3103/products/everyday-cotton-boyshort-dys214",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/products/everyday-cotton-boyshort-dys214"
+        },
+        {
+          "url": "http://127.0.0.1:3103/products/wide-waistband-cotton-boxer-dys215",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/products/wide-waistband-cotton-boxer-dys215"
+        },
+        {
+          "url": "http://127.0.0.1:3103/resources/bikini-vs-brazilian-underwear",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/resources/bikini-vs-brazilian-underwear"
+        },
+        {
+          "url": "http://127.0.0.1:3103/resources/cotton-underwear-oem-guide-daily-basics-startups",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/resources/cotton-underwear-oem-guide-daily-basics-startups"
+        },
+        {
+          "url": "http://127.0.0.1:3103/resources/cotton-vs-seamless-underwear-buyers-guide",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/resources/cotton-vs-seamless-underwear-buyers-guide"
+        },
+        {
+          "url": "http://127.0.0.1:3103/resources/high-waisted-briefs-manufacturer",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:3103/resources/high-waisted-briefs-manufacturer"
+        }
+      ],
+      "views": [
+        {
+          "mode": "desktop",
+          "status": 200,
+          "h1": [
+            "How Should Women’s Boyshorts Fit? Stretch and Coverage"
+          ],
+          "bodyChars": 9274,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": [],
+          "screenshot": "E:\\CodexWork\\weekly-seo-20261127\\batch2-verification\\www.yiwudiyasidress.com-news-womens-boyshorts-vs-long-leg-underwear-local-desktop.png"
+        },
+        {
+          "mode": "mobile",
+          "status": 200,
+          "h1": [
+            "How Should Women’s Boyshorts Fit? Stretch and Coverage"
+          ],
+          "bodyChars": 9111,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": [],
+          "screenshot": "E:\\CodexWork\\weekly-seo-20261127\\batch2-verification\\www.yiwudiyasidress.com-news-womens-boyshorts-vs-long-leg-underwear-local-mobile.png",
+          "ctaLinkCount": 5,
+          "nextStep": {
+            "url": "http://127.0.0.1:3103/contact",
+            "status": 200,
+            "fields": 6,
+            "submitted": false
+          }
+        },
+        {
+          "mode": "nojs",
+          "status": 200,
+          "h1": [
+            "How Should Women’s Boyshorts Fit? Stretch and Coverage"
+          ],
+          "bodyChars": 9111,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": []
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "sources": [
+    {
+      "model": "DYS302",
+      "url": "https://www.diyasiunderwear.com/invisible-fit-womens-thong-for-private-label--stitched-cotton-gusset-oem",
+      "status": 200,
+      "catalogFabric": "Body - 80%Polyamide 20%Spandex Gusset - 100%Cotton",
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261127\\diyasi-sources\\DYS302.html",
+      "modelFound": true,
+      "fabricEvidence": null
+    },
+    {
+      "model": "M002 Print",
+      "url": "https://www.diyasiunderwear.com/oem-high-waist-long-leg-mens-boxer-briefs--custom-printed-modal-underwear-manufacturer-wholesale-in-stock",
+      "status": 200,
+      "catalogFabric": "Body - polyester & spandex Gusset - modal",
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261127\\diyasi-sources\\M002-Print.html",
+      "modelFound": true,
+      "fabricEvidence": null
+    },
+    {
+      "model": "DYS229",
+      "url": "https://www.diyasiunderwear.com/wholesale-mid-waist-women-cotton-thong-underwear--oem-private-label-g-string-factory-in-stock",
+      "status": 200,
+      "catalogFabric": "95%Combed Cotton 5%Spandex",
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261127\\diyasi-sources\\DYS229.html",
+      "modelFound": true,
+      "fabricEvidence": "s, and wholesalers. Material: 95%Combed Cotton 5%Spandex Size: Standard American / European Size -  S / M / L/ XL Color： Stock 12 colors, or welcome to create your own color MOQ： 120 pcs, support mix sizes & co"
+    },
+    {
+      "model": "DYS215",
+      "url": "https://www.diyasiunderwear.com/custom-logo-wide-waistband-womens-boxers-comfortable-cotton-boxer-shorts",
+      "status": 200,
+      "catalogFabric": "95%combed cotton 5%spandex",
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261127\\diyasi-sources\\DYS215.html",
+      "modelFound": true,
+      "fabricEvidence": "odel Number: DYS215 Material: 95%combed cotton 5%spandex Size: Standard American / European Size - S / M / L/ XL Color： Stock 8 colors, or welcome to create your own color MOQ： 120 pcs , support mix sizes & col"
+    },
+    {
+      "model": "DYS214",
+      "url": "https://www.diyasiunderwear.com/comfort-women-boyshorts-high-quality-cotton-underwear-soft-and-breathable-briefs",
+      "status": 200,
+      "catalogFabric": "95%combed cotton 5%spandex",
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261127\\diyasi-sources\\DYS214.html",
+      "modelFound": true,
+      "fabricEvidence": "odel Number: DYS214 Material: 95%combed cotton 5%spandex Size: Standard American / European Size - S / M / L/ XL Color： Stock 12 colors, or welcome to create your own color MOQ： 120 pcs , support mix sizes & co"
+    },
+    {
+      "model": "DYS210",
+      "url": "https://www.diyasiunderwear.com/wholesale-womens-custom-long-leg-big-size-briefs-comfortable-cotton-high-waisted-panties",
+      "status": 200,
+      "catalogFabric": "95%combed cotton 5%spandex",
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261127\\diyasi-sources\\DYS210.html",
+      "modelFound": true,
+      "fabricEvidence": "odel Number: DYS210 Material: 95%combed cotton 5%spandex Size: Standard American / European Size - S / M / L/ XL Color： Stock 6 colors, or welcome to create your own color MOQ： 120 pcs , support mix sizes & col"
+    }
+  ],
+  "factReview": [
+    "Read both full articles and all named product sources. DYS214/215/210 materials and S-XL supported by current manufacturer pages. Fit review recommendations are not certification or measured outcomes.",
+    "Packing example explicitly fictional:60 packs=180 garments;39M+20L=59packs=177garments;shortage2blackM+1greyM. No claimed actual pack size or stock.",
+    "Distinct subjects: silhouette/fit review and packing-unit reconciliation. Preserved publication dates, modified only substantively updated guide."
+  ],
+  "checks": {
+    "build": 0,
+    "tests": 0,
+    "lint": 0
+  },
+  "mobileFinalPage": "passed",
+  "inquiry": "Contact path and fields reviewed, no real submission"
+}

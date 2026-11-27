@@ -3322,10 +3322,22 @@
           "On the same wearer, note where the hem sits before and after walking, sitting and bending. Check beneath the same trousers or skirt when visibility matters. Confirm any anti-chafing claim under the intended use conditions before using it in product copy. Record what changed and where before asking for a pattern adjustment."
         ],
         "rows": [
-          ["What you notice", "What to check before asking for a change"],
-          ["Hem climbs at the inner thigh", "Check where it starts and whether the leg opening or seam pulls as the wearer sits."],
-          ["Leg opening stays loose after wear", "Recheck the relaxed opening and compare recovery after the same rest period."],
-          ["Waist fits but the hem shows under trousers", "Try the same trousers over a sample with a different hem finish or leg length."]
+          [
+            "What you notice",
+            "What to check before asking for a change"
+          ],
+          [
+            "Hem climbs at the inner thigh",
+            "Check where it starts and whether the leg opening or seam pulls as the wearer sits."
+          ],
+          [
+            "Leg opening stays loose after wear",
+            "Recheck the relaxed opening and compare recovery after the same rest period."
+          ],
+          [
+            "Waist fits but the hem shows under trousers",
+            "Try the same trousers over a sample with a different hem finish or leg length."
+          ]
         ]
       },
       {
@@ -4168,7 +4180,7 @@
   {
     "slug": "underwear-sku-carton-packing-list-guide",
     "title": "Underwear SKU & Carton Packing Lists: A Buyer Checklist",
-    "description": "Review underwear SKU carton packing list using real DIYASI model specifications, physical samples and a written private-label brief.",
+    "description": "Reconcile underwear SKUs, retail packs and mixed cartons with a worked quantity example, shortage record and packing-list version checks.",
     "category": "Order planning",
     "coverModel": "M002 Print",
     "coverAlt": "DIYASI M002 Print long-leg men's boxer with yellow car artwork on a dark ground",
@@ -4178,7 +4190,7 @@
       "DYS229",
       "DYS302"
     ],
-    "intro": "For underwear SKU carton packing list, begin with the sample and component details of your selected model. An underwear packing list should connect each carton to the exact model, colour, size and quantity inside it. Create the SKU mapping before approving labels or packing instructions, then reconcile it with the purchase order and shipment totals. DIYASI's M002 Print, DYS229 and DYS302 show why a short generic description such as underwear assortment is insufficient: different styles, materials and size-colour variants need identifiers that both the factory and receiving warehouse can follow.",
+    "intro": "An underwear packing list should connect each carton to the exact model, colour, size and quantity inside it. Create the SKU mapping before approving labels or packing instructions, then reconcile it with the purchase order and shipment totals. DIYASI's M002 Print, DYS229 and DYS302 show why a short generic description such as underwear assortment is insufficient: different styles, materials and size-colour variants need identifiers that both the factory and receiving warehouse can follow.",
     "sections": [
       {
         "title": "Distinguish the product model from the sellable SKU",
@@ -4242,6 +4254,57 @@
           "Can I choose a size mix after labels are printed? A change may affect labels, carton allocation and quantities. Reconcile and reapprove the affected records before packing.",
           "Does this checklist confirm a packaging service or price? No. Discuss the requested materials, labels, pack configuration, quantities and costs with the supplier for the actual order."
         ]
+      },
+      {
+        "title": "A mixed-carton example: keep packs and garments separate",
+        "paragraphs": [
+          "The following figures are a fictional planning exercise, not a DIYASI pack size, stock allocation or minimum order. Suppose a three-pack contains two black garments and one grey garment in the same size. A plan for 40 medium packs and 20 large packs contains 60 retail packs and 180 individual garments. The medium allocation is 80 black and 40 grey garments; the large allocation is 40 black and 20 grey garments. Each component needs a confirmed model and colour reference before it becomes a real instruction.",
+          "If the proposed carton layout is four cartons of 10 medium packs and two cartons of 10 large packs, the total is six cartons. Each illustrative carton contains 10 packs and 30 garments. This does not establish that the products physically fit: trial-pack the actual garments and packaging, then record the real dimensions and weights. Do not multiply a retail-pack quantity by three twice."
+        ],
+        "rows": [
+          [
+            "Allocation",
+            "Retail packs",
+            "Black garments",
+            "Grey garments",
+            "Total garments"
+          ],
+          [
+            "Medium, hypothetical",
+            "40",
+            "80",
+            "40",
+            "120"
+          ],
+          [
+            "Large, hypothetical",
+            "20",
+            "40",
+            "20",
+            "60"
+          ],
+          [
+            "Total",
+            "60",
+            "120",
+            "60",
+            "180"
+          ]
+        ]
+      },
+      {
+        "title": "Record a shortage without silently changing the assortment",
+        "paragraphs": [
+          "Suppose the final count in that example is 39 medium packs and 20 large packs. The shipment now contains 59 packs and 177 garments. Compared with the plan, it is short one medium pack: two black medium garments and one grey medium garment. Record the affected carton and variant quantities. An extra large pack would not resolve that medium-size shortage, even if it brought the total garment count back to 180.",
+          "Keep the planned allocation, actual packed allocation, variance and agreed action in separate columns. Ask the responsible parties to decide whether the missing pack will be completed, backordered or removed from this shipment. This is a buyer-side reconciliation method; it does not prescribe the commercial outcome or authorise substitutions."
+        ]
+      },
+      {
+        "title": "Give the receiving team one identifiable final revision",
+        "paragraphs": [
+          "Record the order reference, packing-list revision, preparation date and carton range. When a carton is repacked, update the affected carton lines and reconcile all SKU totals again. Check the label artwork and any scan result against the same revision. Keep superseded copies in your records with a clear status rather than allowing two different files to circulate as final.",
+          "Sources and limits: this checklist uses the existing DIYASI model references shown on this page and an editorial arithmetic example, substantially updated November 27, 2026. It is not evidence of stock, packaging capacity, a certified inspection or a shipment. Confirm the requested packing service and actual contents with the supplier; use the contact enquiry with the model, size-colour matrix and proposed pack definition."
+        ]
       }
     ],
     "reading": [
@@ -4263,7 +4326,7 @@
       }
     ],
     "publishedAt": "2026-09-22T16:14:08+08:00",
-    "updatedAt": "2026-10-07",
+    "updatedAt": "2026-11-27",
     "faq": [
       [
         "How do I connect SKUs to carton quantities?",
