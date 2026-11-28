@@ -27,9 +27,14 @@ export default function TopNav({ initialLang }: { initialLang: SiteLang | "ru" }
     languages[lang] ??= localeSwitchHref(lang, pathname) ?? (lang === "en" ? "/" : `/${lang}`);
   }
   const currentLanguage = languagePrefix ?? (initialLang === "zh" ? "en" : locale);
+  const customization = local("/oem-odm");
+  const minimumOrder = locale === "en" ? "/manufacturers/low-moq-underwear-manufacturer" : local("/low-moq");
   const links = [
     [local("/products"), t("Products", "Productos", "Каталог")],
-    [locale === "en" ? "/manufacturers" : local("/oem-odm"), t("Manufacturing", "Fabricación", "Производство")],
+    [customization, t("Customization", "Personalización", "Пошив на заказ")],
+    [minimumOrder, t("MOQ", "Pedido mínimo", "Мин. заказ")],
+    ["/manufacturers", t("Manufacturing", "Fabricación (EN)", "Производство (EN)")],
+    [local("/factory"), t("Factory", "Fábrica", "Фабрика")],
     ["/news", t("Insights", "Artículos (EN)", "Статьи (EN)")],
     [local("/contact"), t("Contact", "Contacto", "Контакты")],
   ];
@@ -67,21 +72,20 @@ export default function TopNav({ initialLang }: { initialLang: SiteLang | "ru" }
     }}>
       <a href="#main-content" className="d-skip">{t("Skip to content", "Saltar al contenido", "Перейти к содержанию")}</a>
       <div className={s.masthead}>
-        <div>
-          <button ref={toggle} className={s.menuToggle} type="button" aria-expanded={panel === "navigation"}
-            aria-controls="d-main-nav" aria-label={panel === "navigation" ? t("Close navigation", "Cerrar navegación", "Закрыть меню") : t("Open navigation", "Abrir navegación", "Открыть меню")}
-            onClick={() => togglePanel("navigation")}>
-            <Icon type={panel === "navigation" ? "close" : "menu"} />
-          </button>
-          <nav className={s.primary} id="d-main-nav" data-open={panel === "navigation"} aria-label={t("Main navigation", "Navegación principal", "Основная навигация")}>
-            {links.map(([href, label]) => (
-              <Link key={href} href={href} onClick={closePanels} aria-current={pathname === href ? "page" : undefined}>{label}</Link>
-            ))}
-          </nav>
-        </div>
+        <button ref={toggle} className={s.menuToggle} type="button" aria-expanded={panel === "navigation"}
+          aria-controls="d-main-nav" aria-label={panel === "navigation" ? t("Close navigation", "Cerrar navegación", "Закрыть меню") : t("Open navigation", "Abrir navegación", "Открыть меню")}
+          onClick={() => togglePanel("navigation")}>
+          <Icon type={panel === "navigation" ? "close" : "menu"} />
+        </button>
         <Link className={s.logo} href={local("/")} aria-label={`DIYASI — ${t("Home", "Inicio", "Главная")}`} onClick={closePanels}>
           DIYASI<span>INTIMATES, THOUGHTFULLY MADE</span>
         </Link>
+        <nav className={s.primary} id="d-main-nav" data-open={panel === "navigation"} aria-label={t("Main navigation", "Navegación principal", "Основная навигация")}>
+          {links.map(([href, label]) => (
+            <Link key={href} href={href} onClick={closePanels} aria-current={pathname === href ? "page" : undefined}
+              className={href === customization ? s.customization : undefined}>{label}</Link>
+          ))}
+        </nav>
         <div className={s.actions}>
           <details ref={language} className={s.languageMenu} onToggle={event => {
             if (event.currentTarget.open) setPanel(null);
