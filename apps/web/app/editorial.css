@@ -964,6 +964,17 @@ em {
   font-size: 9px;
   margin-top: 4px;
 }
+.d-gallery-compact .d-gallery-main {
+  aspect-ratio: 4 / 5;
+  background: white;
+}
+.d-gallery-compact .d-gallery-thumbs button {
+  flex: 0 0 56px;
+  width: 56px;
+}
+@media (max-width: 700px) {
+  .d-gallery-compact .d-gallery-main { aspect-ratio: 1.15; }
+}
 .d-detail-copy {
   padding: 20px 0;
 }

@@ -9,6 +9,9 @@ export default function SiteFooter({ initialLang }: { initialLang: SiteLang | "r
   const russianLabels: Record<string,string> = {"Sourcing": "Закупки", "Manufacturers": "Производители", "Buying guides": "Руководства", "The collections": "Коллекции", "Women's underwear": "Женское белье", "Cotton essentials": "Хлопковое белье", "Lace intimates": "Кружевное белье", "Seamless underwear": "Бесшовное белье", "Men's essentials": "Мужское белье", "Your brand, our craft": "Для вашего бренда", "Private label & OEM": "Собственная марка и OEM", "Fabrics & finishes": "Ткани и отделка", "Labels & packaging": "Этикетки и упаковка", "Factory & quality": "Фабрика и качество", "Sourcing guides": "Материалы для закупок", "News & insights": "Статьи", "About DIYASI": "О DIYASI", "Our story": "Наша история", "Responsible choices": "Ответственное производство", "Contact the atelier": "Связаться с командой", "Privacy": "Конфиденциальность", "Samples & returns": "Образцы и возвраты"};
   const labels: Record<string, string> = {
     Sourcing: "Compras", Manufacturers: "Fabricantes", "Buying guides": "Guías de compra",
+    "Buying questions": "Preguntas de compra",
+    "Shapewear feasibility": "Viabilidad de prendas moldeadoras",
+    "Swimwear feasibility": "Viabilidad de trajes de baño",
     "The collections": "Las colecciones",
     "Women's underwear": "Ropa interior femenina",
     "Cotton essentials": "Básicos de algodón",
@@ -31,8 +34,22 @@ export default function SiteFooter({ initialLang }: { initialLang: SiteLang | "r
   };
   const localizedHref = (path: string) =>
     localeHref(locale, path) ?? path;
+  Object.assign(russianLabels, {
+    "Buying questions": "Вопросы о закупке",
+    "Shapewear feasibility": "Разработка корректирующего белья",
+    "Swimwear feasibility": "Разработка купальников",
+  });
   const groups = [
-    { title: "Sourcing", links: [["Manufacturers", "/manufacturers"],["Buying guides", "/guides"],["Private label & OEM", "/oem-odm"],["Factory & quality", "/factory"],["Fabrics & finishes", "/fabrics"],["Labels & packaging", "/packaging"],["Responsible choices", "/sustainability"],["Sourcing guides", "/resources"],["Contact the atelier", "/contact"]] },
+    {
+      title: "Sourcing",
+      links: [
+        ["Manufacturers", "/manufacturers"],
+        ["Buying guides", "/guides"],
+        ["Buying questions", "/buying-questions"],
+        ["Shapewear feasibility", "/manufacturers/shapewear-manufacturer"],
+        ["Swimwear feasibility", "/manufacturers/swimwear-manufacturer"],
+      ],
+    },
     {
       title: "The collections",
       links: [

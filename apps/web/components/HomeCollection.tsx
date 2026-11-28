@@ -23,7 +23,7 @@ export default function HomeCollection({ products }: { products: CatalogProduct[
 
       <section className={s.hero}>
         <Image src="/media/preview/softness-campaign.webp" alt="Concept still life of ivory cotton and lace in warm natural light" fill loading="eager" fetchPriority="high" sizes="100vw" className={s.heroImage} />
-        <div className={s.heroCopy}><p className={s.eyebrow}>YIWU, CHINA · MADE FOR YOUR BRAND</p><h1>Underwear Manufacturer<br /><em>for your brand.</em></h1><p>Your underwear manufacturer in Yiwu.<br />Cotton, lace and seamless styles. Sample guidance: 5–7 days.</p><a className={s.button} href={`${live}/manufacturers`}>Explore manufacturing services <span>↗</span></a><a className={s.heroSecondary} href={`${live}/manufacturers`}>Private label underwear manufacturing ↗</a></div>
+        <div className={s.heroCopy}><p className={s.eyebrow}>YIWU, CHINA · MADE FOR YOUR BRAND</p><h1>Underwear Manufacturer<br /><em>for your brand.</em></h1><p>Your underwear manufacturer in Yiwu.<br />Cotton, lace and seamless styles. Sample guidance: 5–7 days.</p><a className={s.button} href={`${live}/manufacturers`}>Explore manufacturing services</a><a className={s.heroSecondary} href={`${live}/manufacturers`}>Private label underwear manufacturing</a></div>
         <div className={s.heroCaption}><span>COTTON · LACE · SEAMLESS</span><span>THE MATERIAL MOOD / 01</span></div>
       </section>
       <div className={s.benefits}><span>Low MOQ: 120 pieces per catalogue style</span><span>Samples before production</span><span>Labels & packaging, your way</span></div>
@@ -36,7 +36,7 @@ export default function HomeCollection({ products }: { products: CatalogProduct[
         <div className={s.heading}><div><p className={s.eyebrow}>GOOD DESIGN STARTS WITH THE FEELING</p><h2 id="material-title">A world of <em>softness.</em></h2></div><a className={s.textLink} href={`${live}/fabrics`}>Explore fabrics & finishes ↗</a></div>
         <div className={s.materialGrid}>{materialStories.map(story => <a href={live + story.href} className={s.materialStory} key={story.category}>
           <div className={s.materialPhoto}><Image src={`/media/preview/${story.image}`} alt={story.alt} fill sizes="(max-width:700px) 78vw, 29vw" /></div>
-          <div className={s.materialDetails}><p className={s.eyebrow}>{story.category}</p><h3>{story.name}<span aria-hidden="true">↗</span></h3><p>{story.description}</p></div>
+          <div className={s.materialDetails}><p className={s.eyebrow}>{story.category}</p><h3>{story.name}</h3><p>{story.description}</p></div>
         </a>)}</div>
         <p className={s.materialNote}>Material mood imagery. Explore each collection for actual styles and specifications.</p>
       </section>

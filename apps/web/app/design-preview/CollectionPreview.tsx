@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import ProductGallery from "@/components/ProductGallery";
 import { useRef, useState } from "react";
 import type { CatalogProduct } from "@/lib/catalog-source";
 import s from "./preview.module.css";
@@ -23,7 +24,6 @@ export default function CollectionPreview({ products }: { products: CatalogProdu
   const [menu, setMenu] = useState(false);
   const [search, setSearch] = useState(false);
   const [quick, setQuick] = useState<CatalogProduct | null>(null);
-  const [photo, setPhoto] = useState(0);
   const quickDialog = useRef<HTMLDialogElement>(null);
   const sampleDialog = useRef<HTMLDialogElement>(null);
   const byModel = (model: string) => products.find(p => p.model_number === model)!;
@@ -40,7 +40,7 @@ export default function CollectionPreview({ products }: { products: CatalogProdu
   ];
   const whatsapp = "https://wa.me/8618042579030?text=" + encodeURIComponent("Hello DIYASI, I would like to discuss samples for these styles:\n" + chosen.map(p => `${p.model_number}: ${live}/products/${p.slug}`).join("\n") + "\nPlease confirm available colors, sizes, sample costs and minimum quantities.");
   function openQuick(p: CatalogProduct) {
-    setQuick(p); setPhoto(0); quickDialog.current?.showModal();
+    setQuick(p); quickDialog.current?.showModal();
   }
   return <div className={s.page}>
     <a href="#preview-main" className={s.skip}>Skip to content</a>
@@ -61,7 +61,7 @@ export default function CollectionPreview({ products }: { products: CatalogProdu
     <main id="preview-main">
       <section className={s.hero}>
         <Image src="/media/preview/softness-campaign.webp" alt="Concept still life of ivory cotton and lace in warm natural light" fill priority sizes="100vw" className={s.heroImage} />
-        <div className={s.heroCopy}><p className={s.eyebrow}>THE EVERYDAY COLLECTION</p><h1>A softer kind<br />of <em>everyday.</em></h1><p>Considered intimates. Beautiful beginnings.<br />Discover the styles that will become your own.</p><a className={s.button} href="#collection">Explore the collection <span>↗</span></a><a className={s.heroSecondary} href={`${live}/oem-odm`}>Your vision. Your label. Our craft.</a></div>
+        <div className={s.heroCopy}><p className={s.eyebrow}>THE EVERYDAY COLLECTION</p><h1>A softer kind<br />of <em>everyday.</em></h1><p>Considered intimates. Beautiful beginnings.<br />Discover the styles that will become your own.</p><a className={s.button} href="#collection">Explore the collection</a><a className={s.heroSecondary} href={`${live}/oem-odm`}>Your vision. Your label. Our craft.</a></div>
         <div className={s.heroCaption}><span>COTTON · LACE · SEAMLESS</span><span>THE MATERIAL MOOD / 01</span></div>
       </section>
       <div className={s.benefits}><span>Original DIYASI styles</span><span>Samples before production</span><span>Labels & packaging, your way</span></div>
@@ -72,7 +72,7 @@ export default function CollectionPreview({ products }: { products: CatalogProdu
       <section className={`${s.section} ${s.edit}`} id="featured">
         <div className={s.heading}><div><p className={s.eyebrow}>A GOOD PLACE TO BEGIN</p><h2>The everyday edit.</h2></div><div className={s.filters} role="group" aria-label="Filter featured styles">{["All", "Cotton", "Lace", "Seamless"].map(label => <button key={label} aria-pressed={filter === label} onClick={() => setFilter(label)}>{label}</button>)}</div></div>
         <div className={s.productGrid}>{shown.map(p => <article className={s.card} key={p.slug}>
-          <div className={s.productImage}><a href={`${live}/products/${p.slug}`} aria-label={`View ${p.product_name}`}><Image src={p.image_url} alt={`${p.product_name}, original ${p.model_number} photograph with complete logo`} fill sizes="(max-width:700px) 46vw, 23vw" /><Image src={p.gallery_images[1] || p.image_url} alt="" fill sizes="(max-width:700px) 46vw, 23vw" className={s.alternate} /></a><button className={s.save} aria-label={`${selected.includes(p.slug) ? "Remove" : "Add"} ${p.model_number} ${selected.includes(p.slug) ? "from" : "to"} sample list`} aria-pressed={selected.includes(p.slug)} onClick={() => toggle(p.slug)}>{selected.includes(p.slug) ? "✓" : "+"}</button><button className={s.quick} onClick={() => openQuick(p)}>Quick view <span>↗</span></button></div>
+          <div className={s.productImage}><a href={`${live}/products/${p.slug}`} aria-label={`View ${p.product_name}`}><Image src={p.image_url} alt={`${p.product_name}, original ${p.model_number} photograph with complete logo`} fill sizes="(max-width:700px) 46vw, 23vw" /><Image src={p.gallery_images[1] || p.image_url} alt="" fill sizes="(max-width:700px) 46vw, 23vw" className={s.alternate} /></a><button className={s.save} aria-label={`${selected.includes(p.slug) ? "Remove" : "Add"} ${p.model_number} ${selected.includes(p.slug) ? "from" : "to"} sample list`} aria-pressed={selected.includes(p.slug)} onClick={() => toggle(p.slug)}>{selected.includes(p.slug) ? "✓" : "+"}</button><button className={s.quick} onClick={() => openQuick(p)}>Quick view</button></div>
           <div className={s.meta}><span>{p.material_label}</span><span>{p.model_number}</span></div><h3><a href={`${live}/products/${p.slug}`}>{p.product_name}</a></h3><p>{p.fit} · {p.rise}</p><button className={s.cardAction} onClick={() => toggle(p.slug)}>{selected.includes(p.slug) ? "✓ Added to sample list" : "+ Add to sample list"}</button>
         </article>)}</div>
         <div className={s.browseAll}><a className={s.outlineButton} href={`${live}/products/womens-panties`}>Discover all women’s styles ↗</a><p>Available colors, quantities and customization are confirmed for your brief.</p></div>
@@ -81,7 +81,7 @@ export default function CollectionPreview({ products }: { products: CatalogProdu
         <div className={s.heading}><div><p className={s.eyebrow}>GOOD DESIGN STARTS WITH THE FEELING</p><h2 id="material-title">A world of <em>softness.</em></h2></div><a className={s.textLink} href={`${live}/fabrics`}>Explore fabrics & finishes ↗</a></div>
         <div className={s.materialGrid}>{materialStories.map(story => <a href={live + story.href} className={s.materialStory} key={story.category}>
           <div className={s.materialPhoto}><Image src={`/media/preview/${story.image}`} alt={story.alt} fill sizes="(max-width:700px) 78vw, 29vw" /></div>
-          <div className={s.materialDetails}><p className={s.eyebrow}>{story.category}</p><h3>{story.name}<span aria-hidden="true">↗</span></h3><p>{story.description}</p></div>
+          <div className={s.materialDetails}><p className={s.eyebrow}>{story.category}</p><h3>{story.name}</h3><p>{story.description}</p></div>
         </a>)}</div>
         <p className={s.materialNote}>Material mood imagery. Explore each collection for actual styles and specifications.</p>
       </section>
@@ -93,7 +93,7 @@ export default function CollectionPreview({ products }: { products: CatalogProdu
     </main>
     <footer className={s.footer}><div><a href="#preview-main" className={s.logo}>DIYASI</a><p>Intimates, thoughtfully made.<br />Yiwu, China. For your next collection.</p></div><div><h3>Explore</h3><a href={`${live}/products`}>The collection</a><a href={`${live}/oem-odm`}>Private label</a><a href={`${live}/news`}>News & journal</a></div><div><h3>Let’s create together</h3><a href="mailto:imbella.vicky@diyasidress.com">imbella.vicky@diyasidress.com</a><a href={`${live}/contact`}>Request samples ↗</a><a href={`${live}/privacy-policy`}>Privacy policy</a></div><div className={s.previewNote}>首页视觉预览 · 品牌面料与包装为 AI 概念图，商品照片来自真实目录。<a href={live}>查看当前正式网站 ↗</a></div></footer>
     <div className={s.mobileBar}><a href="#collection">Browse styles</a><button onClick={() => sampleDialog.current?.showModal()}>Sample list <span>{selected.length}</span> ↗</button></div>
-    <dialog ref={quickDialog} className={s.dialog} aria-labelledby="quick-title"><button className={s.close} aria-label="Close quick view" onClick={() => quickDialog.current?.close()}><Icon kind="close" /></button>{quick && <div className={s.quickContent}><div className={s.quickGallery}><div className={s.quickPhoto}><Image src={quick.gallery_images[photo]} alt={`${quick.product_name}, photo ${photo + 1}`} fill sizes="(max-width:700px) 85vw, 45vw" /></div><div className={s.photoControls}><button aria-label="Previous photo" onClick={() => setPhoto((photo - 1 + quick.gallery_images.length) % quick.gallery_images.length)}>←</button><span>{photo + 1} / {quick.gallery_images.length}</span><button aria-label="Next photo" onClick={() => setPhoto((photo + 1) % quick.gallery_images.length)}>→</button></div></div><div className={s.quickInfo}><p className={s.eyebrow}>{quick.model_number} · {quick.material_label}</p><h2 id="quick-title">{quick.product_name}</h2><p>{quick.description}</p><dl><dt>Composition</dt><dd>{quick.fabric}</dd><dt>Fit</dt><dd>{quick.fit} · {quick.rise}</dd><dt>Sizes</dt><dd>{quick.size}</dd><dt>Starting quantity</dt><dd>{quick.moq}</dd></dl><button className={s.button} onClick={() => toggle(quick.slug)}>{selected.includes(quick.slug) ? "✓ Added — remove from list" : "Add to sample list +"}</button><a href={`${live}/products/${quick.slug}`} className={s.textLink}>Full details & size guide ↗</a></div></div>}</dialog>
+    <dialog ref={quickDialog} className={s.dialog} aria-labelledby="quick-title"><button className={s.close} aria-label="Close quick view" onClick={() => quickDialog.current?.close()}><Icon kind="close" /></button>{quick && <div className={s.quickContent}><ProductGallery key={quick.slug} productName={quick.product_name} images={quick.gallery_images} compact /><div className={s.quickInfo}><p className={s.eyebrow}>{quick.model_number} · {quick.material_label}</p><h2 id="quick-title">{quick.product_name}</h2><p>{quick.description}</p><dl><dt>Composition</dt><dd>{quick.fabric}</dd><dt>Fit</dt><dd>{quick.fit} · {quick.rise}</dd><dt>Sizes</dt><dd>{quick.size}</dd><dt>Starting quantity</dt><dd>{quick.moq}</dd></dl><button className={s.button} onClick={() => toggle(quick.slug)}>{selected.includes(quick.slug) ? "✓ Added — remove from list" : "Add to sample list +"}</button><a href={`${live}/products/${quick.slug}`} className={s.textLink}>Full details & size guide ↗</a></div></div>}</dialog>
     <dialog ref={sampleDialog} className={`${s.dialog} ${s.sampleDialog}`} aria-labelledby="sample-title"><button className={s.close} aria-label="Close sample list" onClick={() => sampleDialog.current?.close()}><Icon kind="close" /></button><p className={s.eyebrow}>YOUR NEXT COLLECTION</p><h2 id="sample-title">Your sample shortlist.</h2>{chosen.length ? <><p>{chosen.length} selected {chosen.length === 1 ? "style" : "styles"}. A starting point for our conversation.</p><div className={s.sampleItems}>{chosen.map(p => <div key={p.slug}><Image src={p.image_url} alt={p.product_name} width={82} height={100} /><div><span>{p.model_number}</span><h3>{p.product_name}</h3><button onClick={() => toggle(p.slug)}>Remove</button></div></div>)}</div><a className={s.button} href={whatsapp} target="_blank" rel="noopener noreferrer">Discuss these styles on WhatsApp ↗</a><p className={s.fineprint}>Your message will include the selected model numbers and product links. Confirm sample costs, colors and quantities with our team.</p></> : <div className={s.empty}><Icon kind="bag" /><p>A considered collection starts with one style.</p><button className={s.button} onClick={() => { sampleDialog.current?.close(); document.getElementById("featured")?.scrollIntoView({ behavior: "smooth" }); }}>Explore the edit ↗</button></div>}</dialog>
   </div>;
 }
