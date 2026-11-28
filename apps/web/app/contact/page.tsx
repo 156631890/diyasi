@@ -84,7 +84,7 @@ export default function ContactPage() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            View location ↗
+            View location
           </a>
           <div className="d-source-links">
             <h3>Before you begin</h3>
@@ -94,9 +94,9 @@ export default function ContactPage() {
               their own requirements.
             </p>
             <Link href="/resources/private-label-underwear-moq-guide">
-              Underwear MOQ explained ↗
+              Underwear MOQ explained
             </Link>
-            <Link href="/resources/underwear-sampling-lead-time-guide">Underwear sampling lead time guide ↗</Link>
+            <Link href="/resources/underwear-sampling-lead-time-guide">Underwear sampling lead time guide</Link>
           </div>
         </aside>
         <Suspense fallback={<p>Loading your project form…</p>}>

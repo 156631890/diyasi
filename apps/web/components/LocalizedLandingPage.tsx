@@ -193,7 +193,7 @@ export default function LocalizedLandingPage({
         <h2 className="card-title-standard">{buyingGuide.title}</h2>
         <p className="page-reference-body mt-4">{buyingGuide.body}</p>
         <nav aria-label="Guías de compra relacionadas" className="mt-5 flex flex-wrap gap-5">
-          {buyingGuide.links.map(({ label, href }) => <Link key={href} href={href} className="text-sm underline">{label} ↗</Link>)}
+          {buyingGuide.links.map(({ label, href }) => <Link key={href} href={href} className="text-sm underline">{label}</Link>)}
         </nav>
       </section>}
       <section className="page-section">
@@ -203,7 +203,7 @@ export default function LocalizedLandingPage({
         <div className="mt-4 grid gap-3">
           {page.faqs.map((faq) => (
             <details key={faq.question} className="card p-5">
-              <summary className="cursor-pointer font-bold text-[#1d2521]">
+              <summary className="d-disclosure font-bold text-[#1d2521]">
                 {faq.question}
               </summary>
               <p className="page-reference-body mt-3">{faq.answer}</p>

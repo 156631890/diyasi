@@ -83,7 +83,7 @@ export default async function NewsDetailPage({ params }: Props) {
             {article.sections.map((section, index) => <a key={section.title} href={`#section-${index + 1}`}>{section.title}</a>)}
             {article.downloads && <a href="#research-downloads">Download the data</a>}
           </nav>
-          <Link href="/news" className="d-text-link">All news &amp; insights ↗</Link>
+          <Link href="/news" className="d-text-link">All news &amp; insights</Link>
         </aside>
         <article className="d-article-body">
           <p className="d-article-answer">{article.intro}</p>
@@ -107,42 +107,42 @@ export default async function NewsDetailPage({ params }: Props) {
                   <tbody>{section.rows.slice(1).map((row) => <tr key={row[0]}>{row.map((cell, cellIndex) => cellIndex === 0 ? <th scope="row" key={cell}>{cell}</th> : <td key={cell}>{cell}</td>)}</tr>)}</tbody>
                 </table>
               </div>}
-              {section.sources && <p className="d-insight-sources">Sources: {section.sources.map(({ label, href }, sourceIndex) => <span key={href}>{sourceIndex > 0 && " · "}<a href={href} target="_blank" rel="noopener noreferrer">{label} ↗</a></span>)}</p>}
+              {section.sources && <p className="d-insight-sources">Sources: {section.sources.map(({ label, href }, sourceIndex) => <span key={href}>{sourceIndex > 0 && " · "}<a href={href} target="_blank" rel="noopener noreferrer">{label}</a></span>)}</p>}
             </section>
           ))}
           {article.downloads && <section className="d-source-links" id="research-downloads">
             <h2>Download the data</h2>
-            {article.downloads.map(({ label, href }) => <a key={href} href={href} download>{label} ↓</a>)}
+            {article.downloads.map(({ label, href }) => <a key={href} href={href} download>{label}</a>)}
           </section>}
           {newsWorksheets[article.slug] && <ProcurementWorksheet sheet={newsWorksheets[article.slug]} />}
           <section className="d-reading">
             <h2>Put your research to work</h2>
-            {reading.map(({ label, href }) => <Link key={href} className="d-text-link" href={href}>{label} ↗</Link>)}
+            {reading.map(({ label, href }) => <Link key={href} className="d-text-link" href={href}>{label}</Link>)}
           </section>
           <section className="d-source-links">
             <h2>Product sources</h2>
             <p>Product examples refer to the linked DIYASI source specifications. Confirm the final materials, measurements and availability for your selected sample.</p>
-            {sources.map(({ label, url }) => <a href={url} key={url} target="_blank" rel="noopener noreferrer">{label} ↗</a>)}
+            {sources.map(({ label, url }) => <a href={url} key={url} target="_blank" rel="noopener noreferrer">{label}</a>)}
           </section>
           {article.references && article.references.length > 0 && <section className="d-source-links">
             <h2>Further references</h2>
-            {article.references.map(({ label, href }) => <a href={href} key={href} target="_blank" rel="noopener noreferrer">{label} ↗</a>)}
+            {article.references.map(({ label, href }) => <a href={href} key={href} target="_blank" rel="noopener noreferrer">{label}</a>)}
           </section>}
           {article.faq && <ContentFaq items={article.faq} />}
           <section className="d-service-cta">
             <h2>A starting point for your collection.</h2>
             <p>Share your selected model numbers, intended market and sample requirements with the DIYASI team.</p>
-            <Link href="/contact" className="d-button">Discuss your collection ↗</Link>
+            <Link href="/contact" className="d-button">Discuss your collection</Link>
           </section>
           <RelatedManufacturers slugs={article.relatedManufacturers} />
         </article>
       </div>
       <section className="d-section d-related">
-        <div className="d-section-heading"><h2>The styles in this story</h2><Link href="/products" className="d-text-link">Explore the collection ↗</Link></div>
+        <div className="d-section-heading"><h2>The styles in this story</h2><Link href="/products" className="d-text-link">Explore the collection</Link></div>
         <div className="d-product-grid">{related.map((product) => <ProductCard key={product.slug} product={product} />)}</div>
       </section>
       <section className="d-section d-reading">
-        <div className="d-section-heading"><h2>More from DIYASI</h2><Link href="/news" className="d-text-link">All news ↗</Link></div>
+        <div className="d-section-heading"><h2>More from DIYASI</h2><Link href="/news" className="d-text-link">All news</Link></div>
         <div className="d-news-grid">{newsArticles.filter((other) => other.slug !== article.slug).slice(0, 3).map((other) => <NewsCard key={other.slug} article={other} />)}</div>
       </section>
     </main>

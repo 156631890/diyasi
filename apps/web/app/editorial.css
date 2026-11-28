@@ -596,18 +596,33 @@ em {
   font-weight: 500;
   line-height: 1.6;
 }
-.d-accordions summary::-webkit-details-marker {
+.d-disclosure {
+  cursor: pointer;
+  list-style: none;
+  position: relative;
+  padding-inline-end: 32px;
+}
+.d-accordions summary::-webkit-details-marker,
+.d-disclosure::-webkit-details-marker {
   display: none;
 }
-.d-accordions summary:after {
+.d-accordions summary:after,
+.d-disclosure::after {
   content: "+";
   position: absolute;
   right: 4px;
-  top: 18px;
   font-size: 19px;
   font-weight: 300;
 }
-.d-accordions details[open] > summary:after {
+.d-accordions summary:after {
+  top: 18px;
+}
+.d-disclosure::after {
+  top: 50%;
+  transform: translateY(-50%);
+}
+.d-accordions details[open] > summary:after,
+details[open] > .d-disclosure::after {
   content: "−";
 }
 .d-accordions details > p {
@@ -1077,7 +1092,7 @@ em {
 .d-source-details > summary {
   cursor: pointer;
   font-size: 12px;
-  padding: 22px 0;
+  padding-block: 22px;
 }
 .d-source-details > summary > span {
   font-size: 10px;

@@ -102,8 +102,7 @@ export default function SiteFooter({ initialLang }: { initialLang: SiteLang | "r
           href={localizedHref("/contact")}
           className="d-button d-button-light"
         >
-          {ru ? "Обсудить коллекцию" : spanish ? "Creemos tu colección" : "Let’s make it yours"}{" "}
-          <span aria-hidden="true">↗</span>
+          {ru ? "Обсудить коллекцию" : spanish ? "Creemos tu colección" : "Let’s make it yours"}
         </Link>
       </section>
       <div className="d-footer-grid">
@@ -140,21 +139,21 @@ export default function SiteFooter({ initialLang }: { initialLang: SiteLang | "r
             target="_blank"
             rel="noopener noreferrer"
           >
-            {ru ? "Сайт производителя DIYASI (EN)" : spanish ? "Sitio del fabricante DIYASI (EN)" : "DIYASI manufacturer site"} ↗
+            {ru ? "Сайт производителя DIYASI (EN)" : spanish ? "Sitio del fabricante DIYASI (EN)" : "DIYASI manufacturer site"}
           </a>
           <a
             href={companyInfo.linkedin}
             target="_blank"
             rel="noopener noreferrer"
           >
-            LinkedIn ↗
+            LinkedIn
           </a>
           <a
             href={companyInfo.facebook}
             target="_blank"
             rel="noopener noreferrer"
           >
-            Facebook ↗
+            Facebook
           </a>
         </div>
       </div>

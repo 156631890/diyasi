@@ -20,7 +20,7 @@ export default function NewsCard({ article }: { article: NewsArticle }) {
       </div>
       <h3><Link href={href}>{article.title}</Link></h3>
       <p>{article.description}</p>
-      <Link href={href} className="d-text-link">Read the story ↗</Link>
+      <Link href={href} className="d-text-link">Read the story</Link>
     </article>
   );
 }

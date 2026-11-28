@@ -42,7 +42,7 @@ export default function NewsPage() {
           <p className="d-eyebrow">From the people behind your collection</p>
           <h1>Underwear industry insights &amp; buying guides</h1>
           <p>Understand the data behind sourcing decisions. Explore materials supply, apparel returns and textile policy, then use real DIYASI model comparisons and buyer worksheets to prepare your next collection.</p>
-          <Link href="/resources" className="d-text-link">Underwear sourcing guides ↗</Link>
+          <Link href="/resources" className="d-text-link">Underwear sourcing guides</Link>
         </div>
       </header>
       <section className="d-section d-industry-insights" aria-labelledby="industry-insights-heading">
@@ -55,7 +55,7 @@ export default function NewsPage() {
           <h2 id="latest-news-heading">Underwear fabrics, fit and sample approval notes</h2>
           <p className="d-fineprint">Company news · Collection notes · Buying notes</p>
         </div>
-        {sourcingTopics.map(topic=><section key={topic.id} id={topic.id}><div className="d-section-heading"><h2>{topic.title}</h2><Link href={`/manufacturers/${topic.manufacturer}`} className="d-text-link">Related manufacturing route ↗</Link></div><p>{topic.description}</p><div className="d-news-grid">
+        {sourcingTopics.map(topic=><section key={topic.id} id={topic.id}><div className="d-section-heading"><h2>{topic.title}</h2><Link href={`/manufacturers/${topic.manufacturer}`} className="d-text-link">Related manufacturing route</Link></div><p>{topic.description}</p><div className="d-news-grid">
           {newsArticles.filter(article=>!article.insight && article.sourcingTopic === topic.id).map((article) => <NewsCard key={article.slug} article={article} />)}
         </div></section>)}
       </section>

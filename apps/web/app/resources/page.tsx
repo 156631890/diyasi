@@ -32,13 +32,13 @@ export default function ResourcesPage() {
             fabrics, sizing, labels and sample approval. Use the checklists to
             prepare a brief and compare supplier quotations.
           </p>
-          <Link href="/news" className="d-text-link">Company news &amp; collection notes ↗</Link>
+          <Link href="/news" className="d-text-link">Company news &amp; collection notes</Link>
           <p><Link href="/guides">Start with the buying guides</Link> · <Link href="/resources/unit-cost-custom-underwear-manufacturing#cost-calculator">Calculate landed unit cost</Link> · <Link href="/resources/us-eu-underwear-size-labeling-preparation-startup-brands#model-size-reference">Check model size references</Link></p>
           <p><Link href="/buying-questions">Find answers to 100 underwear buying questions</Link></p>
         </div>
       </section>
       <section className="d-section">
-        {sourcingTopics.map(topic=><section key={topic.id} id={topic.id}><div className="d-section-heading"><h2>{topic.title}</h2><Link href={`/manufacturers/${topic.manufacturer}`} className="d-text-link">Related manufacturing route ↗</Link></div><p>{topic.description}</p><div className="d-journal-grid">
+        {sourcingTopics.map(topic=><section key={topic.id} id={topic.id}><div className="d-section-heading"><h2>{topic.title}</h2><Link href={`/manufacturers/${topic.manufacturer}`} className="d-text-link">Related manufacturing route</Link></div><p>{topic.description}</p><div className="d-journal-grid">
           {activeResourceArticles.filter(a=>a.sourcingTopic === topic.id).map((a) => (
             <article className="d-journal-card" key={a.slug}>
               <div>
@@ -57,7 +57,7 @@ export default function ResourcesPage() {
               </h2>
               <p>{a.desc}</p>
               <Link href={"/resources/" + a.slug} className="d-text-link">
-                Read the guide ↗
+                Read the guide
               </Link>
             </article>
           ))}

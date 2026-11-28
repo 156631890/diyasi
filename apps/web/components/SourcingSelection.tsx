@@ -23,7 +23,7 @@ export default function SourcingSelection({ selection }: { selection: Selection 
         </table>
       </div>
       <p>{selection.note}</p>
-      <Link href="/contact#quote-form" className="d-button">Request Samples &amp; a Wholesale Quote ↗</Link>
+      <Link href="/contact#quote-form" className="d-button">Request Samples &amp; a Wholesale Quote</Link>
     </section>
   );
 }

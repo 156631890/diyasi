@@ -12,7 +12,7 @@ export default function BuyerGuidance({ guide }: { guide: BuyingGuide }) {
       <div>
         <ul>{guide.checks.map((check) => <li key={check}>{check}</li>)}</ul>
         <nav aria-label="Related buying guidance">
-          {guide.links.map((link) => <Link key={link.href} className="d-text-link" href={link.href}>{link.label} ↗</Link>)}
+          {guide.links.map((link) => <Link key={link.href} className="d-text-link" href={link.href}>{link.label}</Link>)}
         </nav>
       </div>
     </section>

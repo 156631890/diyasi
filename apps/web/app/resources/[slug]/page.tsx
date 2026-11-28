@@ -124,7 +124,7 @@ export default async function ResourceDetailPage({ params }: Props) {
             ))}
           </nav>
           <Link className="d-text-link" href="/products">
-            Explore the collection ↗
+            Explore the collection
           </Link>
         </aside>
         <article className="d-article-body">
@@ -134,12 +134,12 @@ export default async function ResourceDetailPage({ params }: Props) {
               {relatedBuyingQuestions[slug].label}
             </Link></p>
           )}
-          {a.slug === "yiwu-underwear-manufacturer" && <p><Link href="/manufacturers">Compare manufacturing and sourcing routes ↗</Link></p>}
+          {a.slug === "yiwu-underwear-manufacturer" && <p><Link href="/manufacturers">Compare manufacturing and sourcing routes</Link></p>}
           {a.slug === "private-label-underwear-manufacturer" && (
             <p>
               Ready to develop your collection?{" "}
               <Link href="/oem-odm" className="d-text-link">
-                Explore private-label underwear manufacturing ↗
+                Explore private-label underwear manufacturing
               </Link>
             </p>
           )}
@@ -170,7 +170,7 @@ export default async function ResourceDetailPage({ params }: Props) {
               <h2>{s.title}</h2>
               <p>{s.text}</p>
               {s.references?.map(([label, href]) => (
-                <p key={href}><a href={href} className="d-text-link">{label} ↗</a></p>
+                <p key={href}><a href={href} className="d-text-link">{label}</a></p>
               ))}
               {"rows" in s && s.rows && (
                 <div
@@ -228,15 +228,15 @@ export default async function ResourceDetailPage({ params }: Props) {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                {label} ↗
+                {label}
               </a>
             ))}
           </section>
-          {a.slug==="unit-cost-custom-underwear-manufacturing" && <p><Link href="/guides/underwear-manufacturing-cost">Need to plan the budget before requesting prices? Read the cost planning guide ↗</Link></p>}
-          {a.slug==="private-label-underwear-moq-guide" && <p><Link href="/guides/underwear-moq-explained">How garment and component minimums work ↗</Link></p>}
-          {a.slug==="waistband-customization-mens-boxer-briefs-private-label" && <p><Link href="/resources/custom-waistband-underwear-manufacturer">Choose a waistband branding method before approval ↗</Link></p>}
-          {a.slug==="underwear-manufacturer-for-startup-brands" && <p><Link href="/guides/starting-an-underwear-brand">Still choosing your brand direction? Start with the launch planning guide ↗</Link></p>}
-          {a.slug==="traceless-vs-seamless-underwear-yoga-brands" && <p><Link href="/resources/seamless-vs-no-show-underwear">Seamless and no-show: terms and clothing visibility ↗</Link> · <Link href="/resources/gusset-construction-womens-underwear-comfort-qc">Gusset materials and attachment checklist ↗</Link></p>}
+          {a.slug==="unit-cost-custom-underwear-manufacturing" && <p><Link href="/guides/underwear-manufacturing-cost">Need to plan the budget before requesting prices? Read the cost planning guide</Link></p>}
+          {a.slug==="private-label-underwear-moq-guide" && <p><Link href="/guides/underwear-moq-explained">How garment and component minimums work</Link></p>}
+          {a.slug==="waistband-customization-mens-boxer-briefs-private-label" && <p><Link href="/resources/custom-waistband-underwear-manufacturer">Choose a waistband branding method before approval</Link></p>}
+          {a.slug==="underwear-manufacturer-for-startup-brands" && <p><Link href="/guides/starting-an-underwear-brand">Still choosing your brand direction? Start with the launch planning guide</Link></p>}
+          {a.slug==="traceless-vs-seamless-underwear-yoga-brands" && <p><Link href="/resources/seamless-vs-no-show-underwear">Seamless and no-show: terms and clothing visibility</Link> · <Link href="/resources/gusset-construction-womens-underwear-comfort-qc">Gusset materials and attachment checklist</Link></p>}
           {a.slug === "bikini-vs-brazilian-underwear" && (
             <>
               <p>
@@ -262,7 +262,7 @@ export default async function ResourceDetailPage({ params }: Props) {
           <div className="d-section-heading">
             <h2>Styles to start with</h2>
             <Link href="/products" className="d-text-link">
-              Explore all styles ↗
+              Explore all styles
             </Link>
           </div>
           <div className="d-product-grid">
@@ -280,7 +280,7 @@ export default async function ResourceDetailPage({ params }: Props) {
               key={r.href}
               href={r.href}
             >
-              {r.label} ↗
+              {r.label}
             </Link>
           ))}
       </section>

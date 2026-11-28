@@ -157,7 +157,7 @@ export default function CatalogPage({
             {collection?.eyebrow ?? "The DIYASI wardrobe"}
           </p>
           <h1>{title}</h1>
-          {collection && <p><Link className="d-text-link" href={`/manufacturers/${collectionManufacturers[collection.slug] ?? "custom-underwear-manufacturer"}`}>Planning a brand order? Review the manufacturing brief ↗</Link></p>}
+          {collection && <p><Link className="d-text-link" href={`/manufacturers/${collectionManufacturers[collection.slug] ?? "custom-underwear-manufacturer"}`}>Planning a brand order? Review the manufacturing brief</Link></p>}
           <p>
             {collection?.description ??
               "Compare 45 women's and men's underwear styles from DIYASI in Yiwu, China. Choose cotton, lace or laser-cut seamless construction, check each model's measurements and materials, then request samples and a written wholesale quotation. Listed styles start at 120 pieces per style; confirm your size/color mix and customization requirements."}
@@ -207,7 +207,7 @@ export default function CatalogPage({
               placeholder="Find your perfect starting point…"
             />
             <button type="submit" aria-label="Search the collection">
-              Search <span aria-hidden="true">↗</span>
+              Search
             </button>
           </div>
           <label className="d-sort">
@@ -245,7 +245,7 @@ export default function CatalogPage({
           <nav className="d-pagination" aria-label="Product catalogue pages">
             {page > 1 && (
               <Link href={hrefForPage(page - 1)} rel="prev">
-                ← Previous
+                Previous
               </Link>
             )}
             {Array.from({ length: totalPages }, (_, i) => (
@@ -260,7 +260,7 @@ export default function CatalogPage({
             ))}
             {page < totalPages && (
               <Link href={hrefForPage(page + 1)} rel="next">
-                Next ↗
+                Next
               </Link>
             )}
           </nav>
@@ -306,7 +306,7 @@ export default function CatalogPage({
             production.
           </p>
           <Link href="/oem-odm" className="d-text-link">
-            Private-label underwear manufacturing & customization ↗
+            Private-label underwear manufacturing & customization
           </Link>
         </section>
         {page === 1 && !q && <ContentFaq items={collection ? collectionBuyingGuides[collection.slug].faq ?? catalogueFaq : catalogueFaq} />}

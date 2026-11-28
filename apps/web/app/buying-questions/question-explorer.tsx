@@ -112,7 +112,7 @@ export default function QuestionExplorer({ topics, buyers, sources }: {
           <h2 id={group.id}>{group.title}</h2>
           {group.questions.map((item) => (
             <details className={styles.question} key={item.id} hidden={!shown.has(item.id)}>
-              <summary><h3>{item.question}</h3></summary>
+              <summary className="d-disclosure"><h3>{item.question}</h3></summary>
               <div className={styles.answer} id={item.id}>
                 <p className={styles.context}>{item.scene} · {buyers[item.buyer]}</p>
                 {item.answer.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}

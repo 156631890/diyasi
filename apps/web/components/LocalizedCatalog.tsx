@@ -23,7 +23,7 @@ export default function LocalizedCatalog({locale, englishPath}: {locale:CatalogL
           <Link href={`/products/${p.slug}`}><Image className="aspect-[4/3] w-full object-contain bg-white" src={p.image_url} alt={localizedProductName(p,locale)} width={480} height={360} /></Link>
           <div className="grid gap-3 p-5"><h3 className="font-semibold">{localizedProductName(p,locale)}</h3><p className="text-sm leading-6">{localizedFabric(p.fabric,locale)}</p>
             <ProductPricing product={p} locale={locale} />
-            <Link className="text-sm underline" href={`/products/${p.slug}`}>{ru ? "Полная карточка (EN)" : "Ficha completa (EN)"} ↗</Link>
+            <Link className="text-sm underline" href={`/products/${p.slug}`}>{ru ? "Полная карточка (EN)" : "Ficha completa (EN)"}</Link>
             <SampleButton productId={p.slug} />
           </div>
         </article>)}

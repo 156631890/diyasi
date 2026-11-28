@@ -161,7 +161,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
             </div>
           </dl>
           <a className="d-button d-button-wide" href="#product-inquiry">
-            Request a sample & quotation <span aria-hidden="true">↗</span>
+            Request a sample & quotation
           </a>
           <div className="d-detail-sample"><SampleButton productId={p.slug} /></div>
           <Link
@@ -170,7 +170,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
               "/contact?source=product&productId=" + encodeURIComponent(p.slug)
             }
           >
-            Talk about this style ↗
+            Talk about this style
           </Link>
           <div className="d-accordions">
             <details open>
@@ -236,11 +236,11 @@ export default async function ProductPage({ params, searchParams }: Props) {
                       objectFit: "contain",
                     }}
                   />
-                  <span className="d-text-link">Open full-size chart ↗</span>
+                  <span className="d-text-link">Open full-size chart</span>
                 </a>
               )}
               <Link href="/resources/us-eu-underwear-size-labeling-preparation-startup-brands">
-                How to confirm sizes for your market ↗
+                How to confirm sizes for your market
               </Link>
             </details>
             <details><summary>Branding, samples and delivery</summary>
@@ -252,7 +252,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
       </section>
       {p.detail_images.length > 0 && (
         <details className="d-source-details">
-          <summary>
+          <summary className="d-disclosure">
             More style photographs & construction details{" "}
             <span>{p.detail_images.length} images</span>
           </summary>
@@ -297,7 +297,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
       }} />
       {related.length>0 && <section className="d-section"><h2>Compare {p.model_number} with related catalogue models</h2><p>These are published model specifications, not interchangeable fit approvals. Compare coverage and components together, then use the linked photographs and source charts to select samples.</p>
         <div className="d-table-scroll" tabIndex={0} role="region" aria-label={p.model_number+" model comparison"}><table><thead><tr><th scope="col">Model</th><th scope="col">Fit / rise</th><th scope="col">Composition</th><th scope="col">Listed sizes</th></tr></thead><tbody>
-          {[p,...related.slice(0,2)].map(model=><tr key={model.slug}><th scope="row">{model.slug===p.slug?model.model_number:<Link href={"/products/"+model.slug}>{model.model_number} ↗</Link>}</th><td>{model.fit} · {model.rise}</td><td>{model.fabric}</td><td>{model.size.replace(/^Standard American \/ European [Ss]ize\s*-\s*/, "")}</td></tr>)}
+          {[p,...related.slice(0,2)].map(model=><tr key={model.slug}><th scope="row">{model.slug===p.slug?model.model_number:<Link href={"/products/"+model.slug}>{model.model_number}</Link>}</th><td>{model.fit} · {model.rise}</td><td>{model.fabric}</td><td>{model.size.replace(/^Standard American \/ European [Ss]ize\s*-\s*/, "")}</td></tr>)}
         </tbody></table></div>
       </section>}
       <section className="d-product-enquiry" id="product-inquiry">
@@ -332,7 +332,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
               <h2>You may also love</h2>
             </div>
             <Link href={"/products/" + parent.slug} className="d-text-link">
-              Explore the collection ↗
+              Explore the collection
             </Link>
           </div>
           <div className="d-product-grid">

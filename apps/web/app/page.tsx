@@ -61,7 +61,7 @@ export default function HomePage() {
       <section className="d-section d-home-news">
         <div className="d-section-heading">
           <div><p className="d-eyebrow">The latest from DIYASI</p><h2>News &amp; insights.</h2></div>
-          <Link href="/news" className="d-text-link">Explore all news ↗</Link>
+          <Link href="/news" className="d-text-link">Explore all news</Link>
         </div>
         <div className="d-news-grid">
           {newsArticles.slice(0, 3).map((article) => <NewsCard key={article.slug} article={article} />)}
@@ -76,7 +76,7 @@ export default function HomePage() {
             <em>you might wonder.</em>
           </h2>
           <Link href="/contact" className="d-text-link">
-            Ask us something ↗
+            Ask us something
           </Link>
         </div>
         <div className="d-accordions">

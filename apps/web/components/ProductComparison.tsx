@@ -152,7 +152,7 @@ export default function ProductComparison({
         </div>
         <div style={{display: "flex", flexWrap: "wrap", gap: "1rem", alignItems: "center", marginBottom: "1rem"}}>
           <label><input type="checkbox" checked={differences} onChange={e=>setDifferences(e.target.checked)}/> {t("Show different values only")}</label>
-          <button type="button" className="d-button" disabled={!selected.length} onClick={()=>downloadCsv(makeCsv([["Model", "Product", "Fabric", "Fit", "Rise", "Listed sizes", "Listed starting quantity", "Reference unit price (USD)", "Price checked", "Product URL", "Status"], ...selected.map(p=>[p.model_number, p.product_name, p.fabric, p.fit, p.rise, p.size, p.moq, p.price_text, p.price_checked_at, `${SITE_ORIGIN}/products/${p.slug}`, "Comparison draft; confirm final unit price, measurements, sample costs, size/color mix, MOQ, customization, shipping and taxes; no enquiry submitted"])]), "diyasi-style-comparison.csv")}>{t("Download comparison (CSV)")} ↓</button>
+          <button type="button" className="d-button" disabled={!selected.length} onClick={()=>downloadCsv(makeCsv([["Model", "Product", "Fabric", "Fit", "Rise", "Listed sizes", "Listed starting quantity", "Reference unit price (USD)", "Price checked", "Product URL", "Status"], ...selected.map(p=>[p.model_number, p.product_name, p.fabric, p.fit, p.rise, p.size, p.moq, p.price_text, p.price_checked_at, `${SITE_ORIGIN}/products/${p.slug}`, "Comparison draft; confirm final unit price, measurements, sample costs, size/color mix, MOQ, customization, shipping and taxes; no enquiry submitted"])]), "diyasi-style-comparison.csv")}>{t("Download comparison (CSV)")}</button>
         </div>
         <div
           className="d-table-scroll"

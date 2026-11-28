@@ -70,7 +70,7 @@ export default function SampleList({ products, children }: { products: SamplePro
   const showMobileBar = pathname === "/" || pathname === "/products" || pathname.startsWith("/products/");
   return <SampleContext.Provider value={{ selected, chosen, toggle, open }}>
     {children}
-    {showMobileBar && <div className={s.mobileBar}><Link href="/products">Browse styles</Link><button onClick={open}>Sample list <span>{selected.length}</span> ↗</button></div>}
+    {showMobileBar && <div className={s.mobileBar}><Link href="/products">Browse styles</Link><button onClick={open}>Sample list <span>{selected.length}</span></button></div>}
     <dialog ref={dialog} className={s.dialog} aria-labelledby="sample-list-title">
       <button className={s.close} type="button" aria-label={ru ? "Закрыть список" : spanish ? "Cerrar lista" : "Close sample list"} onClick={() => dialog.current?.close()}>×</button>
       <p className="d-eyebrow">{ru ? "ВАША СЛЕДУЮЩАЯ КОЛЛЕКЦИЯ" : spanish ? "TU PRÓXIMA COLECCIÓN" : "YOUR NEXT COLLECTION"}</p><h2 id="sample-list-title">{ru ? "Ваш список образцов." : spanish ? "Tu lista de muestras." : "Your sample shortlist."}</h2>
@@ -79,11 +79,11 @@ export default function SampleList({ products, children }: { products: SamplePro
         <p>{ru ? `Выбрано моделей: ${chosen.length}.` : spanish ? `${chosen.length} modelos seleccionados.` : `${chosen.length} selected ${chosen.length === 1 ? "style" : "styles"}. A starting point for our conversation.`}</p>
         <ul className={s.items}>{chosen.map(p => <li key={p.slug}><Image src={p.image_url} alt={displayName(p)} width={82} height={100} /><div><span>{p.model_number}</span><h3><Link href={`/products/${p.slug}`} onClick={() => dialog.current?.close()}>{displayName(p)}{locale !== "en" ? " (EN)" : ""}</Link></h3><button type="button" aria-label={`${ru ? "Удалить" : ru ? "Удалить" : spanish ? "Eliminar" : "Remove"} ${p.model_number}`} onClick={() => toggle(p.slug)}>{ru ? "Удалить" : spanish ? "Eliminar" : "Remove"}</button></div></li>)}</ul>
         <SampleBrief products={chosen} spanish={spanish} ru={ru}/>
-        <Link className="d-button d-button-wide" href={`${localeHref(locale,"/contact")}?samples=1&from=${encodeURIComponent(pathname)}#quote-form`} onClick={() => { dialog.current?.close(); trackAnalyticsEvent("sample_inquiry_started"); }}>{ru ? "Запросить эти образцы" : spanish ? "Solicitar estas muestras" : "Request these samples"} <span>↗</span></Link>
-        <a className={s.whatsapp} href={whatsapp} target="_blank" rel="noopener noreferrer" onClick={() => trackAnalyticsEvent("whatsapp_started")}>{ru ? "Написать в WhatsApp" : spanish ? "Hablar por WhatsApp" : "Discuss on WhatsApp"} ↗</a>
+        <Link className="d-button d-button-wide" href={`${localeHref(locale,"/contact")}?samples=1&from=${encodeURIComponent(pathname)}#quote-form`} onClick={() => { dialog.current?.close(); trackAnalyticsEvent("sample_inquiry_started"); }}>{ru ? "Запросить эти образцы" : spanish ? "Solicitar estas muestras" : "Request these samples"}</Link>
+        <a className={s.whatsapp} href={whatsapp} target="_blank" rel="noopener noreferrer" onClick={() => trackAnalyticsEvent("whatsapp_started")}>{ru ? "Написать в WhatsApp" : spanish ? "Hablar por WhatsApp" : "Discuss on WhatsApp"}</a>
         <button className={s.clear} type="button" onClick={() => { save([]); setNotice(""); }}>{ru ? "Очистить список" : spanish ? "Vaciar lista" : "Clear sample list"}</button>
         <p className={s.note}>{ru ? "Список сохраняется в этом браузере, если доступно хранилище. Уточните стоимость и количество у команды." : spanish ? "Guardado en este navegador cuando el almacenamiento está disponible. Confirma costes y cantidades con nuestro equipo." : "Saved in this browser when storage is available. Confirm sample costs, colors and quantities with our team."}</p>
-      </> : <div className={s.empty}><p>{ru ? "Начните с выбора модели." : spanish ? "Empieza seleccionando un modelo." : "A considered collection starts with one style."}</p><Link className="d-button" href={localeHref(locale,"/products")!} onClick={() => dialog.current?.close()}>{ru ? "Посмотреть модели" : spanish ? "Explorar modelos" : "Explore the collection"} ↗</Link></div>}
+      </> : <div className={s.empty}><p>{ru ? "Начните с выбора модели." : spanish ? "Empieza seleccionando un modelo." : "A considered collection starts with one style."}</p><Link className="d-button" href={localeHref(locale,"/products")!} onClick={() => dialog.current?.close()}>{ru ? "Посмотреть модели" : spanish ? "Explorar modelos" : "Explore the collection"}</Link></div>}
     </dialog>
   </SampleContext.Provider>;
 }

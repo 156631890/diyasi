@@ -137,8 +137,8 @@
 }
 
 .question summary {
-  cursor: pointer;
-  padding: 0.75rem 0.55rem;
+  padding-block: 0.75rem;
+  padding-inline-start: 0.55rem;
   color: var(--brand-strong);
 }
 

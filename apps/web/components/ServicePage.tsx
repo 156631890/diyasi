@@ -29,7 +29,7 @@ export default function ServicePage({
           <p>{page.description}</p>
           {page.ctaLabel && (
             <Link href="/contact#quote-form" className="d-button">
-              {page.ctaLabel} ↗
+              {page.ctaLabel}
             </Link>
           )}
         </div>
@@ -71,7 +71,7 @@ export default function ServicePage({
               )}
               {s.link && (
                 <Link className="d-text-link" href={s.link[1]}>
-                  {s.link[0]} ↗
+                  {s.link[0]}
                 </Link>
               )}
             </section>
@@ -113,7 +113,7 @@ export default function ServicePage({
             </p>
             {page.sources.map(([label, url]) => (
               <a href={url} key={url} target="_blank" rel="noopener noreferrer">
-                {label} ↗
+                {label}
               </a>
             ))}
           </aside>
@@ -145,8 +145,8 @@ export default function ServicePage({
       </div>
       <section className="d-section d-reading">
         <h2>Plan your next sourcing step</h2>
-        {path==="/oem-odm" && <Link href="/manufacturers" className="d-text-link">Choose a manufacturing brief by product and order type ↗</Link>}
-        {serviceRelatedLinks[path]?.map(({ label, href }) => <Link key={href} href={href} className="d-text-link">{label} ↗</Link>)}
+        {path==="/oem-odm" && <Link href="/manufacturers" className="d-text-link">Choose a manufacturing brief by product and order type</Link>}
+        {serviceRelatedLinks[path]?.map(({ label, href }) => <Link key={href} href={href} className="d-text-link">{label}</Link>)}
       </section>
       <section className="d-service-cta">
         <p className="d-eyebrow">Let’s create together</p>
@@ -156,7 +156,7 @@ export default function ServicePage({
           we’ll help you work through the details.
         </p>
         <Link href="/contact#quote-form" className="d-button">
-          {page.ctaLabel ?? "Start a conversation"} ↗
+          {page.ctaLabel ?? "Start a conversation"}
         </Link>
       </section>
     </main>
