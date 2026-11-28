@@ -29,6 +29,7 @@ export async function GET() {
       ["Collections", "/products"],
       ["Manufacturing services", "/manufacturers"],
       ["Buying guides", "/guides"],
+      ["Underwear buying and sourcing questions", "/buying-questions"],
       ["Private label & OEM", "/oem-odm"],
       ["Factory & quality", "/factory"],
       ["Materials", "/fabrics"],

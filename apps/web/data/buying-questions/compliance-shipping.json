@@ -1,0 +1,141 @@
+[
+  {
+    "id": "us-fiber-label",
+    "buyer": "importer",
+    "scene": "Preparing an adult underwear label for the US",
+    "question": "What information should a US importer verify before approving an underwear fiber label?",
+    "answer": [
+      "For a covered textile product, review how the label identifies fiber content, country of origin and the responsible business under the applicable US rules. Obtain component-level composition and check how separate parts, including any gusset or lining, should be declared on that design. Review care instructions under the separate FTC care rule.",
+      "Check both the artwork and a physical proof against records for the finished garment. Keep the revision and written approval with the purchase order. Confirm the correct wording and placement for the actual style with the responsible importer before bulk printing."
+    ],
+    "sources": [
+      "us-label",
+      "ftc-fiber",
+      "ftc-care"
+    ]
+  },
+  {
+    "id": "eu-fiber-label",
+    "buyer": "importer",
+    "scene": "Preparing EU fiber-composition artwork",
+    "question": "How should an EU underwear importer check fiber names and language before printing labels?",
+    "answer": [
+      "Use the applicable version of Regulation (EU) No 1007/2011 to check approved fiber names and the way the blend is declared. Review any separate components, special listings or exceptions for the actual article. Determine the languages needed in the countries where you will offer it.",
+      "Ask for documents that identify each component and its verified composition. Compare the market-specific artwork and product listing against those records. Keep a signed proof with the material spec, and open a fresh review if the supplier changes a fabric, lining or trim affecting declarations."
+    ],
+    "sources": [
+      "eu-textile",
+      "eu-guide"
+    ]
+  },
+  {
+    "id": "adult-clothing-flammability",
+    "buyer": "importer",
+    "scene": "Organizing US product-safety evidence",
+    "question": "How can an importer determine what US flammability evidence an adult underwear style needs?",
+    "answer": [
+      "Start by giving your compliance specialist or lab the sample, component list, fabric weights and intended use. Review scope, any applicable testing exemption and supporting records under 16 CFR part 1610 and CPSC guidance. Consumer age and how the item is marketed may trigger a different assessment.",
+      "Ask which material, colors and components the evidence covers and what changes require follow-up. Save that determination alongside reports and declarations that apply to the actual style. A fabric composition description by itself leaves several facts about coverage and exemptions unresolved."
+    ],
+    "sources": [
+      "cpsc",
+      "cfr-flam"
+    ]
+  },
+  {
+    "id": "chemical-report-matching",
+    "buyer": "quality",
+    "scene": "Reviewing a report sent by a material supplier",
+    "question": "How do I tell whether a restricted-substances report applies to my specific underwear order?",
+    "answer": [
+      "Match the report's sample ID, fiber, finish and color to the garment's bill of materials. Check the date, method, limits and substances against your destination and retailer requirements. The tested swatch may be a different fabric lot or lack the print, lace, elastic or other trim that will be shipped.",
+      "Ask your lab or importer which unrepresented components and colorways need evidence, with scope confirmed in writing. Retain the underlying report tied to the component version. Treat a material or finishing change as a reason to revisit applicability."
+    ],
+    "sources": [
+      "eu-reach",
+      "fabrics"
+    ]
+  },
+  {
+    "id": "oeko-tex-scope-check",
+    "buyer": "importer",
+    "scene": "Verifying a supplier's textile certificate",
+    "question": "What should I check before mentioning OEKO-TEX STANDARD 100 on an underwear listing?",
+    "answer": [
+      "Use the official Label Check with the number on the document. Ask for the current scope, product class and certificate holder, then match the covered article to the actual materials, colors and production process. A certificate for a swatch or supplier does not by itself establish coverage for an assembled garment.",
+      "Ask the certifier or authorized holder to confirm that the exact article and your proposed label use are covered. Retain the proof tied to the SKU. If coverage is incomplete, describe only the verified details within the permitted claim and branding rules."
+    ],
+    "sources": [
+      "oeko"
+    ]
+  },
+  {
+    "id": "customs-code-underwear",
+    "buyer": "importer",
+    "scene": "Estimating duty before placing a purchase order",
+    "question": "What details does a customs broker need to classify underwear for import?",
+    "answer": [
+      "Give the broker a technical description, intended wearer, whether the garment is knitted or woven, its component fibers and its actual construction. Include front and back photos, pack contents and country-of-origin information. Bras, swimwear, shapewear and underwear can raise different classification questions, even if a supplier puts them on one line sheet.",
+      "Request a written code and rate basis for the destination and date of entry, then compare it to the invoice description. Use that record for costing and have new styles or mixed sets reviewed before assuming the same code covers them."
+    ],
+    "sources": [
+      "hts",
+      "taric"
+    ]
+  },
+  {
+    "id": "ddp-vs-fca-vs-fob",
+    "buyer": "importer",
+    "scene": "Comparing freight terms in two quotes",
+    "question": "How do I compare DDP, FCA and FOB quotes for a first underwear import?",
+    "answer": [
+      "Ask both suppliers for the rule, version and exact named place. List who arranges pickup, main carriage, insurance if needed, destination clearance and onward delivery, and where risk transfers. Check mode suitability with your forwarder. FOB is for sea or inland waterway transport, while FCA can be used with multiple modes.",
+      "For DDP, confirm who can actually handle import formalities in the destination and what documents you will receive. Build a comparison to the same warehouse point using written costs. Review payment and title separately in the sales agreement."
+    ],
+    "sources": [
+      "incoterms"
+    ]
+  },
+  {
+    "id": "invoice-packing-list-check",
+    "buyer": "importer",
+    "scene": "Reconciling documents before dispatch",
+    "question": "What should match across the commercial invoice, packing list and underwear purchase order?",
+    "answer": [
+      "Match the purchase order and the shipment using style references, quantities, pack units and the commercial description. Check currency and values on the invoice and carton IDs, weights and dimensions on the packing list. Agree with your broker how classification and origin details should be shown.",
+      "For partial shipments, keep ordered, current shipment and remaining balances separate. Reconcile a sample of actual cartons to the manifest and have the supplier correct conflicting versions before pickup. Send one document package to the parties handling transport and import."
+    ],
+    "sources": [
+      "packing",
+      "incoterms"
+    ]
+  },
+  {
+    "id": "carton-volume-freight-quote",
+    "buyer": "importer",
+    "scene": "Getting a reliable freight estimate from samples",
+    "question": "How do I get a freight quote for underwear when the factory has not packed the full order yet?",
+    "answer": [
+      "Ask for a representative packed carton with the intended retail packaging, carton dimensions, gross weight and unit count. Split the estimate by pack type or garment mix when sizes and boxes change the quantities. Tell the forwarder whether you are estimating or have confirmed final measurements.",
+      "Ask how that service bills volume or weight and which pickup, handling and clearance fees are included. Update the estimate using final carton measurements and shipment addresses before booking. Keep room in the landed cost calculation for a change in carton count or chargeable weight."
+    ],
+    "sources": [
+      "packing",
+      "landed"
+    ]
+  },
+  {
+    "id": "traceability-private-label",
+    "buyer": "importer",
+    "scene": "Setting up records before selling a private-label lot",
+    "question": "How can a small underwear importer trace a customer complaint back to the production lot?",
+    "answer": [
+      "Give each sellable variant a stable identifier and ask the factory to document production and material lots. Decide where lot information can be captured on a product, retail pack or shipment record, using the approach that meets your market's requirements. Map each incoming carton to the relevant lot.",
+      "Keep enough links between the order, artwork, testing and sales records to identify affected units if a problem appears. Practice tracing one mock complaint to the source lot and matching inventory. Ask the importer to verify any market-specific marking and record-retention duties."
+    ],
+    "sources": [
+      "packing",
+      "eu-guide"
+    ]
+  }
+]

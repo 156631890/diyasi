@@ -34,6 +34,7 @@ export default function ResourcesPage() {
           </p>
           <Link href="/news" className="d-text-link">Company news &amp; collection notes ↗</Link>
           <p><Link href="/guides">Start with the buying guides</Link> · <Link href="/resources/unit-cost-custom-underwear-manufacturing#cost-calculator">Calculate landed unit cost</Link> · <Link href="/resources/us-eu-underwear-size-labeling-preparation-startup-brands#model-size-reference">Check model size references</Link></p>
+          <p><Link href="/buying-questions">Find answers to 100 underwear buying questions</Link></p>
         </div>
       </section>
       <section className="d-section">

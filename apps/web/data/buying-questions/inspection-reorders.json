@@ -1,0 +1,139 @@
+[
+  {
+    "id": "underwear-aql-setup",
+    "buyer": "quality",
+    "scene": "Setting final inspection before the PO",
+    "question": "How do I set up a sampling inspection for a bulk underwear order?",
+    "answer": [
+      "Define the lot, inspection stage and defect classes before the order. Agree with the inspector which sampling plan, inspection level, acceptance settings and measurement tolerances apply. Define what counts as a mismatch, including open seams, wrong material, missing label information and wrong pack counts. Use photos to calibrate interpretation.",
+      "Use randomly selected units from the actual lot and check enough sizes and colors for the planned assessment. If a defect requires immediate hold or a specific test, document the rule separately. A sampling pass has limited coverage, so keep your approved production checks as well."
+    ],
+    "sources": [
+      "factory",
+      "manufacturing"
+    ]
+  },
+  {
+    "id": "seam-opening-after-wear",
+    "buyer": "quality",
+    "scene": "Diagnosing popped seams in a stretch style",
+    "question": "How can I investigate underwear seams that look fine on the table but open during wear?",
+    "answer": [
+      "Identify the seam and the direction in which it is loaded. Check the inside for skipped stitches, uneven seam allowance and thread breaks. Compare extension with the approved sample and look at whether the body or the seam reaches its limit first. Note if the problem follows a particular size or batch.",
+      "Repeat the condition consistently on retained units before and after a care-label wash. Ask a lab or inspector to define a suitable seam performance check when the result needs to be enforceable. Pause the affected lot until the source and remedy are agreed."
+    ],
+    "sources": [
+      "factory",
+      "fabrics"
+    ]
+  },
+  {
+    "id": "bulk-measurement-tolerance",
+    "buyer": "quality",
+    "scene": "Finding a few out-of-tolerance sizes in final inspection",
+    "question": "What should I do when bulk underwear measurements are outside the approved tolerance?",
+    "answer": [
+      "Check the measuring setup first. Make sure the sample is laid flat without pulling and measured at the same reference points, with elastic tested as specified. Record by size, color, carton and point. A repeated directional error may point to cutting or stitching variation.",
+      "Compare the results with signed tolerances and discuss whether screening, rework or another accepted remedy is possible. Keep revised measurements and a physical check after repair. If you accept a limited exception, identify which SKUs and quantities it covers and whether size information needs to change."
+    ],
+    "sources": [
+      "sizes",
+      "factory"
+    ]
+  },
+  {
+    "id": "bulk-shade-variation",
+    "buyer": "quality",
+    "scene": "Receiving a repeat shade that looks different under store light",
+    "question": "How do I decide whether shade variation between underwear cartons is acceptable?",
+    "answer": [
+      "Compare bulk pieces against the approved physical shade under agreed light sources and against neighboring parts on the same garment. Check whether the difference follows a dye lot, component or carton and record all affected identifiers. Some variation may become visible only when pieces are displayed next to each other.",
+      "Use the written shade acceptance rules and a retained reference. If you separate lots into different channels or rework affected units, track that decision in carton records and make sure displayed assortment photos remain accurate. Ask for new approvals when the material changes."
+    ],
+    "sources": [
+      "fabrics",
+      "factory"
+    ]
+  },
+  {
+    "id": "broken-needle-control",
+    "buyer": "quality",
+    "scene": "Reviewing a sewing supplier's controls",
+    "question": "What evidence should I request when a garment factory reports a broken sewing needle?",
+    "answer": [
+      "Ask for the time, line, machine, affected work and recovered fragments. The supplier's procedure should explain which units are isolated and what action it takes if a fragment cannot be accounted for. Review its detection and release method with your inspector against the requirements for the intended product and channel.",
+      "Keep disposition tied to the affected units and time window. Written release should identify who checked and what was found. A general statement about inspection gives you little basis for deciding whether to accept an affected lot."
+    ],
+    "sources": [
+      "factory"
+    ]
+  },
+  {
+    "id": "inspection-before-carton-seal",
+    "buyer": "quality",
+    "scene": "Checking finished goods and freight counts",
+    "question": "When should final inspection take place if cartons are needed for reconciliation?",
+    "answer": [
+      "Schedule the inspection once the required share of the agreed lot is finished and packed, with access to representative cartons. Confirm with the inspector how units will be selected, where cartons can be opened and how they will be resealed or marked afterward. Review final packing before release.",
+      "Tie inspection, carton IDs and the latest packing list to the same lot. If the factory finishes more units or changes carton contents after inspection, ask which checks need repeating. Reconcile the final dispatch quantities to the accepted purchase order before booking pickup."
+    ],
+    "sources": [
+      "packing",
+      "factory"
+    ]
+  },
+  {
+    "id": "reorder-stockout-trigger",
+    "buyer": "retail",
+    "scene": "Planning replenishment for fast-moving colors",
+    "question": "When should I reorder underwear after a small first run starts selling?",
+    "answer": [
+      "Track recent sell-through by style, size and color. Estimate the stock needed during the time from reorder approval to warehouse availability and add a buffer for uncertainty. Subtract units you already expect to receive and consider stockouts that suppressed observed sales.",
+      "Check whether the materials and packaging are still available before translating the forecast into an order. Ask for the actual reorder minimum and schedule. Rebalance sizes with repeated strong sales and low return rates while preserving the assortment commitments you made to your buyers."
+    ],
+    "sources": [
+      "reorder"
+    ]
+  },
+  {
+    "id": "reorder-unapproved-substitution",
+    "buyer": "brand",
+    "scene": "Checking repeat fabric after the original lot runs out",
+    "question": "How do I make sure a reorder still fits when a supplier proposes a substitute fabric?",
+    "answer": [
+      "Request the proposed material ID, composition, weight, stretch, recovery and shade against the original. Ask for the reason for substitution and a sample in the final material. Use a retained garment and the sequence of fit and wash checks that proved the first lot.",
+      "Check packaging claims and legal labeling if the composition or care changes. Put a new revision on the order when accepting a substitute and record which SKUs or lots it affects. Require written approval before the supplier uses it, even if the quote price stays the same."
+    ],
+    "sources": [
+      "reorder",
+      "fabrics"
+    ]
+  },
+  {
+    "id": "bulk-shortage-remedy",
+    "buyer": "importer",
+    "scene": "Discovering missing sizes at receiving",
+    "question": "How should I document shortages when delivered underwear cartons do not match the packing list?",
+    "answer": [
+      "Record carton condition, label, seal status and weight where available. Photograph the opening and count actual units by style, shade and size. Separate cases of missing pieces from wrong assortments or duplicate carton labels. Compare with your order, packing list and carrier records.",
+      "Notify the relevant party within the agreed claim window and provide the carton-specific discrepancy rather than an order-wide estimate. Agree in writing on correction, replacement or credit and update the inventory only for verified units received. Keep records so the next shipment can be reconciled against the same data."
+    ],
+    "sources": [
+      "packing"
+    ]
+  },
+  {
+    "id": "defect-rework-reinspection",
+    "buyer": "quality",
+    "scene": "Deciding whether repaired garments can ship",
+    "question": "How do I validate underwear rework after a failed final inspection?",
+    "answer": [
+      "Capture the original defect, affected lot and repair method. Review the repaired location for fresh damage such as needle holes, a distorted edge or reduced seam allowance. Verify the item still meets the spec after the repair. Separate unworked, repaired and rejected units until the checks are complete.",
+      "Ask the inspector for a reinspection scope that accounts for which pieces were affected and how they were contained. Reconcile revised good quantities into the packing list and retain the decision record. Keep the root cause and preventive actions for the next order."
+    ],
+    "sources": [
+      "factory",
+      "manufacturing"
+    ]
+  }
+]

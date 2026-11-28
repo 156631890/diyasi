@@ -1,0 +1,141 @@
+[
+  {
+    "id": "underwear-tech-pack",
+    "buyer": "brand",
+    "scene": "Briefing a factory from an original design",
+    "question": "What should a starter underwear tech pack include so the factory can quote it accurately?",
+    "answer": [
+      "Provide front, back and inside drawings with a revision number. List material and trim by component, call out seams and gusset layers, add measurement points and tolerances, and show the label and artwork positions. Include target sizes, expected quantities by color and the country where the garment will sell.",
+      "Separate decisions that are fixed from choices the supplier can propose. Ask it to quote assumptions, development charges and material minimums individually. Review the first sample against the same document and keep the measurements and comments in the next revision rather than starting a separate, conflicting brief."
+    ],
+    "sources": [
+      "manufacturing",
+      "sampling"
+    ]
+  },
+  {
+    "id": "catalogue-vs-original-development",
+    "buyer": "brand",
+    "scene": "Deciding how much to customize a first run",
+    "question": "Should my first underwear line use an existing pattern or pay for a new one?",
+    "answer": [
+      "Use a catalogue base when its fit and construction already meet the customer need and the changes are mainly branding or packaging. Review the exact sample, then ask which changes keep the order on that base. A new silhouette, gusset position or grade may require pattern work and separate approvals.",
+      "Compare the two approaches on total development cost, minimums and time to approve. Ask in writing who controls any new pattern, which materials can be reordered, and what triggers a new minimum. Spend development time on the features customers actually need to experience."
+    ],
+    "sources": [
+      "moq",
+      "oem"
+    ]
+  },
+  {
+    "id": "sample-types-before-bulk",
+    "buyer": "brand",
+    "scene": "Scheduling sample approvals",
+    "question": "What is the difference between a fit sample and a pre-production sample for underwear?",
+    "answer": [
+      "Use the fit sample to resolve pattern, proportions, comfort and movement. Record any substitute fabrics or trims if a prototype was made before production materials arrived. Use the pre-production sample to check the garment against the final spec with the intended production materials, construction, label and relevant packing.",
+      "Document what each approval releases. You can approve pattern fit while holding bulk cutting until the final fabric and trims pass. Keep the signed physical sample alongside dated photos and the final measurement sheet. Identifying the approved revision protects both sides when bulk looks different."
+    ],
+    "sources": [
+      "sampling",
+      "manufacturing"
+    ]
+  },
+  {
+    "id": "fit-comments-to-factory",
+    "buyer": "brand",
+    "scene": "Sending corrections after a fit session",
+    "question": "How do I write useful fit comments when an underwear sample feels off but looks right?",
+    "answer": [
+      "Pair each observation with a location and an action. For example, record that the back leg creeps during steps on testers with a given hip and thigh range. Add the reference measurement and mark the point on a photo or sketch. Then ask the patternmaker to propose a specific correction.",
+      "Identify areas that already fit and should stay at their approved dimensions. Use one comment sheet for the current sample, with sizes and care status stated. Ask the sample room to return photos and measurements of the changed points and recheck with the same testers."
+    ],
+    "sources": [
+      "sampling",
+      "sizes"
+    ]
+  },
+  {
+    "id": "lab-dip-approval",
+    "buyer": "quality",
+    "scene": "Matching a lingerie range to a brand color",
+    "question": "How do I approve underwear color when the body, lace and elastic take dye differently?",
+    "answer": [
+      "Review physical color submissions in agreed lighting, using the fabric structure and finish planned for each part. Assess the main fabric, lace, elastic and liner together. Different surfaces can look different even when they are a close instrument match. Decide which parts may contrast on purpose.",
+      "Keep an approved reference for each component and indicate whether you are approving the shade only or also the material. Compare the bulk swatches from each dye lot against the reference. A phone photo helps locate the problem, while the physical standard anchors acceptance."
+    ],
+    "sources": [
+      "fabrics",
+      "sampling"
+    ]
+  },
+  {
+    "id": "sample-lead-time-deadline",
+    "buyer": "importer",
+    "scene": "Planning around a seasonal launch date",
+    "question": "How can I estimate underwear sample lead time when the launch date is fixed?",
+    "answer": [
+      "Work backward from the date the stock must be available in the receiving warehouse. Reserve time for quality checks, packing, transport and clearance, then put production and material booking on the calendar. Separate the factory's first sample date from courier delivery, fit review and any revision.",
+      "Ask which materials or artwork approvals must be ready before the supplier starts counting. Put named owners and dates against those dependencies. Keep an earlier deadline for the decisions that can still change. If the timetable fails, reduce development complexity or adjust the launch scope while you have options."
+    ],
+    "sources": [
+      "sampling"
+    ]
+  },
+  {
+    "id": "golden-sample-retention",
+    "buyer": "quality",
+    "scene": "Handing over a signed sample to inspection",
+    "question": "What should I retain as the approved reference for an underwear production order?",
+    "answer": [
+      "Retain a dated garment with its model, size, material references and spec revision. Attach the approved measurements and photos of inside construction, elastic ends, logo placement and gusset finish. Keep a separately approved packaging sample if it uses different materials or requires its own acceptance.",
+      "Give the factory and inspector a matching reference or a reliable copy of the approval sheet. Seal or tag the garment to avoid mistaking it for a sales sample. Record where written tolerances apply and which visual differences require a fresh decision."
+    ],
+    "sources": [
+      "sampling",
+      "manufacturing"
+    ]
+  },
+  {
+    "id": "substitute-material-sampling",
+    "buyer": "brand",
+    "scene": "Starting fit work before final materials arrive",
+    "question": "When is it safe to fit an underwear sample made from substitute fabric?",
+    "answer": [
+      "Use the substitute to check the basic silhouette and assembly when its weight, stretch direction and recovery are close enough for that work. List every temporary fabric or trim on the sample ticket. Treat any measurements or fit judgments affected by the substitute as provisional.",
+      "Before approving bulk, repeat the critical fit and wash checks with the real body fabric, gusset, elastic and finish. Watch areas where components meet, since a softer replacement can hide poor edge behavior. Keep the development sample separate from the approved production reference."
+    ],
+    "sources": [
+      "sampling",
+      "fabrics"
+    ]
+  },
+  {
+    "id": "prototype-vs-photo",
+    "buyer": "brand",
+    "scene": "Sourcing from a reference image",
+    "question": "What can a factory quote from an underwear photo if I do not have a pattern yet?",
+    "answer": [
+      "Ask for a provisional quote with a clear list of assumptions. A picture can show layout and visual proportions, while fabric stretch, inner seams, gusset dimensions and the size grade usually need more information. Provide your own design drawings or authorized reference material along with target market and fit.",
+      "Ask which features can be matched with an existing base and what requires new development. Approve an agreed pattern direction and materials before treating price and lead time as firm. Quote development and revisions separately so suppliers' assumptions stay visible."
+    ],
+    "sources": [
+      "oem",
+      "manufacturing"
+    ]
+  },
+  {
+    "id": "sample-rejection-decision",
+    "buyer": "quality",
+    "scene": "Deciding whether a failed sample needs another round",
+    "question": "When should I ask for a revised underwear sample before authorizing bulk production?",
+    "answer": [
+      "Request a physical revision when the failure affects fit, durability, a required component, label placement or an agreed visible quality. Compare the issue with the specification and state what must change and how it will be checked. A corrected drawing alone rarely proves a change in elastic tension or wash behavior.",
+      "For a minor document error that has no effect on the item or pack, correct the revision and confirm it in writing. Keep unresolved issues open until the actual sample passes or the buyer accepts a documented deviation with a clear scope."
+    ],
+    "sources": [
+      "sampling",
+      "manufacturing"
+    ]
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "id": "style-color-fabric-moq",
+    "buyer": "brand",
+    "scene": "Comparing minimums across suppliers",
+    "question": "How can one underwear quote have separate minimums for style, color, fabric and packaging?",
+    "answer": [
+      "The sewing order, dye lot, sourced fabric and branded trim can each have their own minimum. Ask the supplier to list the unit, threshold and inventory commitment for each. A style total may meet the sewing minimum while each color is below the dye minimum or the packaging order requires more sleeves than garments.",
+      "Send a quantity matrix by style, shade and size. Request a version that uses available materials and a version with custom materials. Compare the usable stock and any leftover inputs you would own, including storage or reuse terms."
+    ],
+    "sources": [
+      "moq"
+    ]
+  },
+  {
+    "id": "moq-mixed-sizes",
+    "buyer": "retail",
+    "scene": "Asking for a small multi-size order",
+    "question": "How do I confirm whether an underwear minimum can be split across sizes?",
+    "answer": [
+      "Ask the supplier to confirm the minimum at both the style and color level and whether each size has its own minimum or fixed pack multiple. Put your requested size quantities in a row for each color. Ask for a revised table that shows which cells can be accepted.",
+      "Separately confirm how the factory handles labels and packing when a single size is ordered in small quantities. Ask whether you can change the ratio before production and which date closes that option. Use the accepted matrix in the order, not only a verbal yes."
+    ],
+    "sources": [
+      "moq"
+    ]
+  },
+  {
+    "id": "comparable-supplier-quotes",
+    "buyer": "brand",
+    "scene": "Shortlisting two quotes at different unit prices",
+    "question": "How can I compare two underwear factory quotes when one includes labels and the other does not?",
+    "answer": [
+      "Give both suppliers the same style, material, size matrix and packing requirements. Ask for currency, quote expiry, delivery term and named place. Request separate lines for labels, cartons, development, testing, inspection and transport. Confirm whether prices apply to the same quantity and grade.",
+      "Put both onto a cost per sellable unit basis at the same receiving point. List any unpriced requirement and ask for a written quote before comparing it. Review sample approval and bulk quality terms too, because a lower garment price can shift cost into rework or replacement."
+    ],
+    "sources": [
+      "cost"
+    ]
+  },
+  {
+    "id": "landed-cost-sellable-units",
+    "buyer": "importer",
+    "scene": "Working out the cost of stock received",
+    "question": "How do I calculate landed cost per sellable underwear unit for a first import?",
+    "answer": [
+      "Add the costs your business actually bears to the agreed receiving point, such as goods, packaging, freight, insurance, duty, brokerage and local delivery. Clarify how recoverable taxes are treated with your accountant. Keep one-time development spend visible, whether you include it in first-order economics or track it separately.",
+      "Divide by expected sellable retail units. A three-piece pack sold together counts as one retail unit if that is how your model is priced. Show the effect of rejects or repacking in a separate scenario, and update the calculation with invoices after delivery."
+    ],
+    "sources": [
+      "landed"
+    ]
+  },
+  {
+    "id": "printed-elastic-minimum",
+    "buyer": "brand",
+    "scene": "Choosing branded waistband options",
+    "question": "What can I do when a custom underwear waistband minimum is larger than my garment order?",
+    "answer": [
+      "Ask what sets the minimum, such as yarn colors, elastic width, printing setup or order length. Convert the quoted length to estimated finished garments after sizes, joins and waste. Ask who owns the excess, how it will be stored, and whether future dye or supplier changes affect reuse.",
+      "Price an available elastic with a separate brand label and compare the sample appearance with custom elastic. Have the quote separate recurring garment cost from the extra trim purchase. Use your repeat-order plan to judge whether holding the leftover trim is worthwhile."
+    ],
+    "sources": [
+      "packaging",
+      "moq"
+    ]
+  },
+  {
+    "id": "budget-fewer-skus",
+    "buyer": "retail",
+    "scene": "Reducing a first collection budget",
+    "question": "Should I cut colors, styles or sizes first to make a small underwear order viable?",
+    "answer": [
+      "Check which variable causes the binding minimum. Dropping a custom color can remove a dye commitment. Dropping a second silhouette can remove development and setup. Dropping a size may save little unless sizes have their own minimum and can leave a gap for customers you planned to serve.",
+      "Start with the customer group and a size range that can actually fit it. Compare one shared color or material across styles with a narrower assortment that uses an already available fabric. Get both quantities priced and pick the option that protects the core customer decision."
+    ],
+    "sources": [
+      "moq",
+      "reorder"
+    ]
+  },
+  {
+    "id": "sample-fee-and-credit",
+    "buyer": "brand",
+    "scene": "Comparing development quotes",
+    "question": "What should be included in an underwear sample charge and any bulk credit?",
+    "answer": [
+      "Ask the factory to separate pattern work, materials, sewing, packaging mock-ups, revisions and courier charges. Identify whether the fee covers one sample, one size set or a stated number of revisions. Confirm what changes move the request into a new charge.",
+      "If the fee can be credited on bulk, request the eligible amount, threshold, currency and expiry in writing. Ask how the credit appears on the invoice and what happens if the order is split. Compare suppliers on the cost of getting an approved sample, including delivery."
+    ],
+    "sources": [
+      "sampling",
+      "cost"
+    ]
+  },
+  {
+    "id": "split-shipment-cost",
+    "buyer": "importer",
+    "scene": "Covering a launch while bulk goods travel",
+    "question": "When does it make sense to ship part of an underwear order by air?",
+    "answer": [
+      "Compare the lost availability cost with the incremental landed cost of the early units. Pick styles and sizes that protect preorders or fulfill a credible launch forecast. Confirm carton weights, volume, duties and the warehouse date for both lots. Small split shipments can carry duplicate clearance or minimum charges.",
+      "Agree how the supplier will label and count the two lots and which documents accompany each. Confirm whether the factory can release the chosen SKUs together. Recover enough sellable stock for the early window and plan replenishment from the slower shipment."
+    ],
+    "sources": [
+      "landed",
+      "incoterms"
+    ]
+  },
+  {
+    "id": "payment-milestones",
+    "buyer": "importer",
+    "scene": "Deciding what evidence to request before paying",
+    "question": "How should I tie underwear order payment milestones to sample and production approvals?",
+    "answer": [
+      "Write down what each payment authorizes, the amount and currency, and the evidence it requires. A deposit might follow the signed manufacturing spec and accepted quantity matrix. A later payment might follow final inspection, carton reconciliation and a documented resolution of any holds.",
+      "Confirm the payment recipient through an established contact and have changes independently confirmed. Include dispute, rework and delay terms in the actual agreement. Check which stage transfers possession or risk separately, because those questions are governed by the contract and agreed delivery term."
+    ],
+    "sources": [
+      "manufacturing"
+    ]
+  },
+  {
+    "id": "reorder-price-change",
+    "buyer": "retail",
+    "scene": "Checking why a repeat style costs more",
+    "question": "How do I verify why the price of an unchanged underwear style went up on reorder?",
+    "answer": [
+      "Ask for a side-by-side comparison of the old and new offers. Match quantity, size and color mix, component costs, packaging, currency and delivery term. Check whether the original included a one-time allowance or used stock materials that are unavailable on reorder.",
+      "Request a quote on the unchanged approved specification and a separately priced alternative if material costs changed. Sample any alternative against the retained garment and check whether it would alter product labeling. Use the confirmed sellable-unit landed cost in your retail margin decision."
+    ],
+    "sources": [
+      "cost",
+      "reorder"
+    ]
+  }
+]

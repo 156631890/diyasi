@@ -1,0 +1,140 @@
+[
+  {
+    "id": "seamless-with-cotton-gusset",
+    "buyer": "shopper",
+    "scene": "Comparing invisible lines with a preferred gusset",
+    "question": "Can underwear have a seamless finish and a cotton gusset at the same time?",
+    "answer": [
+      "Yes, some constructions can combine a smooth outer edge with a cotton gusset lining. Seamless can refer to the knitted body, side joins or leg finish, depending on the listing. The material touching the body at the gusset is a separate detail. A liner may still have a stitched or bonded perimeter, even when the leg edge is smooth.",
+      "DIYASI’s DYS302 thong is one documented example. Its listing describes an 80% polyamide, 20% spandex body and a 100% cotton gusset with stitching. Ask for an inside close-up and separate fiber declarations for any other style. Examine the liner edge and test the leg outline under your intended outer clothing."
+    ],
+    "sources": [
+      "noshow",
+      "gusset",
+      "dys302"
+    ],
+    "aliases": [
+      "is a seamless finish worth losing the cotton gusset for?"
+    ]
+  },
+  {
+    "id": "seamless-vs-no-show",
+    "buyer": "retail",
+    "scene": "Writing product filters for fitted clothing",
+    "question": "What should a lingerie buyer call seamless versus no-show underwear?",
+    "answer": [
+      "Use seamless to describe a specific part of the construction and say which seams or edges the term refers to. Use no-show as a statement about how visible the garment is under stated conditions. A knitted body can still have a visible waistband or gusset join. A stitched style with flat edges may show less under a particular garment.",
+      "Test under typical outer fabrics, including a thin knit or a fitted skirt, with the wearer standing and sitting. Describe the actual finish and what was checked. Use the line sheet to separate knitted, bonded and laser-cut features."
+    ],
+    "sources": [
+      "noshow"
+    ]
+  },
+  {
+    "id": "laser-cut-edge-durability",
+    "buyer": "quality",
+    "scene": "Approving raw or bonded edges",
+    "question": "How can a quality team check laser-cut underwear edges before a bulk order?",
+    "answer": [
+      "Identify whether the leg openings are raw cut, folded and bonded, or joined with another finish. Inspect both sides of the sample for uneven cutting, a hardened edge, adhesive squeeze-out or early peeling. Test extension and recovery at the leg opening with the same setup on each sample.",
+      "Wash and dry according to the intended care instructions, then reinspect under light tension and after resting. Record the style, color and material lot so you can compare results with the first bulk units. Keep a retained sample and agree what edge failures require sorting or rework."
+    ],
+    "sources": [
+      "seamless",
+      "noshow"
+    ]
+  },
+  {
+    "id": "dark-leggings-underwear-lines",
+    "buyer": "online",
+    "scene": "Building a no-show recommendation",
+    "question": "How do I choose underwear that shows fewer lines under dark gym leggings?",
+    "answer": [
+      "Compare the leg edge, side join and waistband under the actual leggings while standing, bending and squatting. Light from the side can reveal a ridge that disappears in a straight-on photo. Select a size that stays close to the skin without digging in or folding when the leggings shift.",
+      "Try one low-profile brief and one minimal-coverage style so customers can choose the coverage they prefer. Record the leggings fabric and stretch condition. Say which edge was least visible in that check and include fit advice, since the same pair can look different under thinner or lighter leggings."
+    ],
+    "sources": [
+      "noshow"
+    ]
+  },
+  {
+    "id": "seamless-knit-zone-placement",
+    "buyer": "brand",
+    "scene": "Developing ribbed or zoned seamless styles",
+    "question": "How do I keep support zones in the right place across seamless garment sizes?",
+    "answer": [
+      "Mark the beginning and end of each zone on a diagram, then measure its location relative to the waist, hip or underbust. Check both width and height on the relaxed garment. A zone can stretch to the intended circumference and still land above or below the correct body point on the next size.",
+      "Review a size set on the intended bodies. Record zone position, stretch and recovery at the transition between knit structures. Agree tolerances at each key location and keep approved size samples, particularly if the knit program or yarn changes."
+    ],
+    "sources": [
+      "seamless"
+    ]
+  },
+  {
+    "id": "sports-bra-support-test",
+    "buyer": "brand",
+    "scene": "Launching sports bras for yoga and running",
+    "question": "How do I decide whether a sports bra belongs in a yoga or running range?",
+    "answer": [
+      "Define the movement and wearer size range before choosing a support description. Compare band stability, cup coverage, strap movement and comfort in the actual activity. A bra that feels firm at rest can allow substantial movement during a run, while a low-impact design may offer the mobility a yoga customer wants.",
+      "Run distinct fit sessions for the activities with more than one size and note the amount and direction of movement. Include ease of getting the bra on and off. Label intended activities conservatively and support the description with recorded fit observations."
+    ],
+    "sources": [
+      "sportsbra"
+    ]
+  },
+  {
+    "id": "removable-vs-fixed-bra-pads",
+    "buyer": "retail",
+    "scene": "Reducing complaints about folded bra pads",
+    "question": "How should I choose removable, fixed or no pads for a small sports bra range?",
+    "answer": [
+      "Decide what the pad must do, such as add coverage or support the shape. Removable pads let wearers choose, but their pockets, openings and pad shape must keep them in place. Fixed pads avoid separate handling while adding a stitched or bonded area that may dry or feel different. An unpadded sample helps you assess coverage from the fabric alone.",
+      "Put each option through a care-label wash and movement session. Check folding, shifting, drying, outline and reinsertion. Specify the pad shape, thickness and method of attachment for bulk, then explain the chosen construction on the listing."
+    ],
+    "sources": [
+      "sportsbra"
+    ]
+  },
+  {
+    "id": "swimwear-lined-opacity",
+    "buyer": "brand",
+    "scene": "Choosing colors and lining for swim bottoms",
+    "question": "How do I check swimwear opacity and lining fit when fabric is wet?",
+    "answer": [
+      "Make a sample in each higher-risk fabric and color combination, including light shades and prints with white areas. Examine opacity under daylight and backlight with the garment both dry and wet, stretched to the intended wearing dimensions. Check seam and lining show-through when the wearer moves.",
+      "Record whether the sample needs a lining color change, more coverage or a revised fabric. Observe if the wet lining bags away from the shell or pulls the edges inward. Agree the lining, stretch direction and edge construction on the final sample before placing fabric orders."
+    ],
+    "sources": [
+      "swim",
+      "fabrics"
+    ]
+  },
+  {
+    "id": "shapewear-roll-down",
+    "buyer": "brand",
+    "scene": "Testing a high-waist shapewear prototype",
+    "question": "What checks help compare high-waist shapewear that rolls down when sitting?",
+    "answer": [
+      "Mark the top edge position on testers before wear and after sitting, walking and bending. Compare the torso length, rear rise, grip at the top edge and distribution of fabric tension. Check whether movement starts at the top edge or whether the whole garment slides from the hip or seat.",
+      "Trial one change at a time, such as a shorter torso or a different edge finish, and recheck the same sizes. Ask about pressure and ease of putting it on. Describe smoothing or shaping in terms observed during fit and keep any compression claim tied to verified measurements."
+    ],
+    "sources": [
+      "shape"
+    ]
+  },
+  {
+    "id": "leggings-squat-opacity",
+    "buyer": "quality",
+    "scene": "Qualifying light and dark yoga leggings",
+    "question": "How do I test a leggings fabric for opacity before ordering multiple colors?",
+    "answer": [
+      "Stretch the intended garment to the wearing dimensions at the seat and thigh. Check a standing view and a squat under consistent lighting, using a contrast layer beneath the fabric. Repeat for each planned shade on the actual garment construction. A swatch held up to the light lacks the strain and seam placement of a finished piece.",
+      "Record size, color, lighting and placement. Check after several care-label washes because a shift in fit can affect opacity. If a color fails, compare a different fabric or adjust the pattern, then repeat the same test before using coverage wording."
+    ],
+    "sources": [
+      "yoga",
+      "fabrics"
+    ]
+  }
+]

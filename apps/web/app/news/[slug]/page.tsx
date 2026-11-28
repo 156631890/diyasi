@@ -87,6 +87,11 @@ export default async function NewsDetailPage({ params }: Props) {
         </aside>
         <article className="d-article-body">
           <p className="d-article-answer">{article.intro}</p>
+          {article.slug === "womens-boyshorts-vs-long-leg-underwear" && (
+            <p><Link href="/buying-questions#boyshort-stretch-fit" className="d-text-link">
+              Compare boyshort stretch and fit on samples
+            </Link></p>
+          )}
           {article.dataScope && <aside className="d-insight-scope" aria-label="Research scope"><strong>Data &amp; scope</strong><p>{article.dataScope}</p></aside>}
           <figure className="d-article-photo">
             <Image src={article.coverImage} alt={article.coverAlt} width={900} height={700} sizes="(max-width:800px) 88vw,750px" priority />

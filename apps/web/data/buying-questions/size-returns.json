@@ -1,0 +1,146 @@
+[
+  {
+    "id": "womens-boyshort-size",
+    "buyer": "shopper",
+    "scene": "Choosing a size from an online chart",
+    "question": "How do I choose the right size for women's boyshorts if my waist and hips point to different sizes?",
+    "answer": [
+      "Measure your waist and fullest hip where the brand's chart tells you to measure. Find the exact style and check whether the chart gives body dimensions or flat garment dimensions. For fitted legs, ask for the leg-opening measurement and where it lands if thigh fit has caused problems before.",
+      "Use the size that serves the tightest fit point, then confirm whether the waist still holds at that size. If the chart leaves two plausible options, ask the seller for a style-specific fit note and check the return conditions before ordering. Avoid using a different brand's letter size as your measurement."
+    ],
+    "sources": [
+      "boyshorts",
+      "sizes"
+    ],
+    "aliases": [
+      "how do i choose the right size for women's boy shorts?"
+    ]
+  },
+  {
+    "id": "uk-eu-mens-size",
+    "buyer": "importer",
+    "scene": "Selling the same men's SKU in the UK and EU",
+    "question": "Are men's underwear size guides consistent between UK and EU sizing?",
+    "answer": [
+      "You can encounter different size labels and measurement ranges across brands. UK listings may use waist inches and EU listings may use centimetres, numbers or letters. Converting the unit does not resolve differences in the body ranges or fit the supplier uses.",
+      "Ask for the tested body waist and hip ranges for each SKU and its finished measurements at agreed points. Convert inches and centimetres on the same approved chart, then map label names per channel. Try actual sizes around overlap points before printing dual-market labels or relying on a generic conversion chart."
+    ],
+    "sources": [
+      "sizes",
+      "men"
+    ],
+    "aliases": [
+      "are men's underwear size guides consistent between uk and eu sizing?"
+    ]
+  },
+  {
+    "id": "body-vs-garment-chart",
+    "buyer": "online",
+    "scene": "Replacing a confusing product size chart",
+    "question": "How can I keep customers from mistaking flat underwear dimensions for body measurements?",
+    "answer": [
+      "Give the two charts separate headings. The buying chart should tell shoppers where to measure on the body and which measurement determines the size when points disagree. A garment spec should state that measurements are taken flat and relaxed unless another method is specified. Include a line drawing of the reference points.",
+      "If showing both, label examples such as relaxed half-waist width versus body waist circumference. Avoid doubling a flat measurement and presenting it as a fit range. Verify the listing against approved samples and check that labels in images and text match."
+    ],
+    "sources": [
+      "sizes"
+    ]
+  },
+  {
+    "id": "plus-size-grading",
+    "buyer": "brand",
+    "scene": "Extending a core underwear range",
+    "question": "What should I check before simply grading my underwear pattern up to larger sizes?",
+    "answer": [
+      "Fit multiple sizes with testers whose waist, hip and thigh measures match your target ranges. Check front and back rise, gusset position, leg shape and elastic tension. Proportions can change across sizes, so the style that fits the middle of the range may need different increments at one end.",
+      "Ask the patternmaker for a point-by-point grading table and review first and last sizes as well as a middle size. Record where the sample changes need to happen. Approve revised grading and a size set before releasing labels or committing fabric."
+    ],
+    "sources": [
+      "sizes",
+      "sampling"
+    ]
+  },
+  {
+    "id": "sizing-negative-ease",
+    "buyer": "brand",
+    "scene": "Deciding how snug a new style should be",
+    "question": "How can I set underwear measurements when the garment needs to be smaller than the body?",
+    "answer": [
+      "Start with the body measurement range for the intended fit and the fabric's measured stretch and recovery. Compare the expected worn circumference to the relaxed garment circumference at each point. The amount by which the garment is smaller can vary between the waist, hip and leg if the fabrics and trims behave differently.",
+      "Use a fit sample to check motion, pressure and whether the garment returns to shape. Record the measurement method, stretch direction and care cycle. Define acceptable finished measurements rather than applying one percentage across the entire pattern or every production size."
+    ],
+    "sources": [
+      "sizes",
+      "fabrics"
+    ]
+  },
+  {
+    "id": "size-set-priorities",
+    "buyer": "quality",
+    "scene": "Testing a graded first production run",
+    "question": "Which underwear sizes should I use for a size-set fit check?",
+    "answer": [
+      "Begin with the base size, both ends of the range and any size where fabric, elastic width or grading rules change. Choose testers or forms matching the intended body measurements. Review the key points on the garment relaxed as well as the fit after movement. A good base size does not reveal a large-size rise problem.",
+      "Use the same point definitions for the measurement sheet and the fitting. Record sewing deviations apart from pattern issues. Keep the signed set and make a corrected sample for any size whose fit problem could carry into nearby sizes."
+    ],
+    "sources": [
+      "sizes",
+      "manufacturing"
+    ]
+  },
+  {
+    "id": "measurements-after-wash",
+    "buyer": "quality",
+    "scene": "Investigating size claims for washed stock",
+    "question": "How can I tell if underwear size complaints come from shrinkage or from the original fit?",
+    "answer": [
+      "Find an unworn retained unit from the same SKU and lot if available. Compare it with the finished size spec using the original measuring method. Measure a second unit, launder it under the intended instructions and remeasure after it has rested. Keep washed and unwashed results separate.",
+      "Compare the affected customer sizes and use the same care conditions for any follow-up trials. If the original garment missed spec, focus on cutting or sewing variation. If the shift occurs after washing, work on materials, finishing or validated care wording."
+    ],
+    "sources": [
+      "sizes",
+      "fabrics"
+    ]
+  },
+  {
+    "id": "return-reason-coding",
+    "buyer": "online",
+    "scene": "Learning from repeated fit returns",
+    "question": "Which return reasons should I track to find the cause of underwear fit complaints?",
+    "answer": [
+      "Use distinct choices for waist too tight, poor waistband hold, leg tightness, insufficient rise, coverage and fabric or seam discomfort. Allow a short free-text note. Retain the purchased SKU, size and color with the reason so issues can be tied to a style or batch.",
+      "Compare return rates using units sold as the denominator for each size and consider returns linked to exchange or unopened multipacks separately. Look at a few actual cases before editing the chart. Recurring rear coverage complaints may call for pattern work, while a broad wrong-size pattern may suggest unclear chart instructions."
+    ],
+    "sources": [
+      "sizes"
+    ]
+  },
+  {
+    "id": "size-ratio-first-order",
+    "buyer": "retail",
+    "scene": "Planning stock with little sales history",
+    "question": "How do I choose a first underwear size ratio without buying equal quantities of every size?",
+    "answer": [
+      "Ask which sizes customers request in the closest existing product or gather size intent from your own audience. Translate that information into a proposed size mix and check the supplier minimums. If you test two different cuts, set separate ratios because their fit and audience may shift demand.",
+      "Watch early availability as well as sales. A sold-out size cannot keep generating purchases even if demand continues. Review size returns, missed sales and delivery time together before reordering. Keep a minimum display stock for slower sizes if your channel needs a full range."
+    ],
+    "sources": [
+      "moq",
+      "reorder"
+    ]
+  },
+  {
+    "id": "same-label-different-fit",
+    "buyer": "retail",
+    "scene": "Making a multi-brand fit comparison",
+    "question": "How should a boutique explain two underwear brands that fit differently in the same marked size?",
+    "answer": [
+      "Check each brand's intended body-measurement range and compare samples using the same flat measurement points. Look at rise, hip width, leg opening and elastic behavior as well as the printed size. Different fit targets can produce two different garments under the same letter.",
+      "Write a short style-specific fit note backed by fit checks, and keep a link to the correct chart beside each listing. When helping someone switch brands, use the customer's body measurements and their known fit issue to select a size. Keep the manufacturer's printed size visible for picking and exchanges."
+    ],
+    "sources": [
+      "sizes",
+      "women"
+    ]
+  }
+]

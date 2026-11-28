@@ -1,0 +1,153 @@
+[
+  {
+    "id": "trunks-vs-boxer-briefs",
+    "buyer": "retail",
+    "scene": "Selecting two men's leg lengths",
+    "question": "What is the difference between men's trunks and boxer briefs when length names vary by market?",
+    "answer": [
+      "Trunks commonly end higher on the thigh than boxer briefs in the same range. Size labels and product names are a poor basis for a cross-supplier comparison. Ask for the inside-leg length, front and back rise, and relaxed leg opening in a named sample size. Confirm what any regional term like Brazilian trunk means on that specific line sheet.",
+      "Choose the length based on where the hem lands on customers. Photograph both cuts side by side and use the measured inseam in each listing. Check movement in the intended trousers, since additional length can either improve hold or add bunching."
+    ],
+    "sources": [
+      "trunks"
+    ],
+    "aliases": [
+      "brazilian trunks vs boxer briefs",
+      "boxer briefs vs trunks",
+      "trunks vs boxer briefs",
+      "boxer brief vs trunk",
+      "trunk vs boxer brief",
+      "trunks boxer briefs difference",
+      "trunks or boxer briefs"
+    ]
+  },
+  {
+    "id": "active-leg-ride-up",
+    "buyer": "brand",
+    "scene": "Developing an active boxer brief",
+    "question": "How do I test whether men's boxer-brief legs will ride up on cyclists or gym customers?",
+    "answer": [
+      "Measure the leg opening at the actual hem position on the tester's thigh, then compare the relaxed garment with its stretched fit there. Keep a record of fabric recovery, hem construction and how much the fabric moves at the crotch. A longer inseam changes the contact zone, so length and opening tension should be tested together.",
+      "Use the intended activity in the fit session, such as repeated cycling or squats with shorts over the underwear. Mark where the hem starts and measure where it finishes. Repeat after washing before deciding whether to change the inseam, opening or knit."
+    ],
+    "sources": [
+      "trunks",
+      "men"
+    ]
+  },
+  {
+    "id": "male-pouch-coverage",
+    "buyer": "brand",
+    "scene": "Approving a new pouch pattern",
+    "question": "What should a men's underwear brand check when choosing between a flat front and a contoured pouch?",
+    "answer": [
+      "Compare the shape and seam placement with the actual garment worn. A contoured panel can add room at the front. Look at depth, curve, seam allowances and how the pouch joins the body. Underwear that appears roomy when flat can pull the leg openings inward once worn.",
+      "Ask wearers to sit, walk and climb stairs in both samples. Note pressure, unwanted movement and any seam rub separately. If choosing the contoured option, define the pouch pattern revision and retain the sample. Base product wording on observed fit and construction."
+    ],
+    "sources": [
+      "men"
+    ]
+  },
+  {
+    "id": "working-fly-vs-faux",
+    "buyer": "retail",
+    "scene": "Specifying fly features on a line sheet",
+    "question": "How can I stop a men's underwear supplier from replacing a functional fly with a decorative one?",
+    "answer": [
+      "Identify the required construction on a front and inside drawing. For a working fly, show the opening direction, overlap depth and the visible stitch path. Ask for a short video demonstrating access in the sample, plus a photo of the reverse side. A stitched front seam can resemble a fly when photographed from one angle.",
+      "Check the position during wear and whether the opening gaps or twists after washing. Add the approved construction to the purchase order and inspect it on packed production units. Call it a functional fly on the listing only after the garment passes that check."
+    ],
+    "sources": [
+      "men"
+    ]
+  },
+  {
+    "id": "loose-boxers-vs-boxer-briefs",
+    "buyer": "retail",
+    "scene": "Buying separates for lounging and daily wear",
+    "question": "What are the practical differences between loose boxers and boxer briefs for a store assortment?",
+    "answer": [
+      "Compare how the fabric sits around the leg and seat. Loose boxers are cut with room for movement, often in a woven or relaxed fabric. Fitted boxer briefs follow the leg contour and can occupy less room under narrow trousers. Fabric weight, front rise and fly construction also affect how each style feels.",
+      "Check loose boxers under the intended outerwear for fabric bunching and seated waistband tension. Fit the boxer brief while walking and bending to see how the hems return. Merchandise them by clothing and activity so customers can judge from the conditions they actually wear."
+    ],
+    "sources": [
+      "men",
+      "trunks"
+    ],
+    "aliases": [
+      "boxers vs trunks",
+      "trunk vs boxers",
+      "trunks vs boxer"
+    ]
+  },
+  {
+    "id": "wide-waistband-roll",
+    "buyer": "brand",
+    "scene": "Fixing a wide elastic waistband",
+    "question": "What should I change first when a men's underwear waistband rolls down during wear?",
+    "answer": [
+      "Observe whether the upper edge curls at rest, flips when sitting, or stretches out during wear. Check the band width, relaxed measurement, recovery after extension, waist seam and the front rise on the affected sizes. A wider band can still roll when its top and bottom edges are pulled unevenly.",
+      "Keep the body pattern unchanged while trialling elastic options if the fit points already match. If rolling only appears during deep bends, test rise and placement as well. Compare after a care-label wash and write the approved elastic and attachment method into the material list."
+    ],
+    "sources": [
+      "men",
+      "sampling"
+    ]
+  },
+  {
+    "id": "underwear-for-larger-thighs",
+    "buyer": "brand",
+    "scene": "Extending a fitted men's range",
+    "question": "How can I fit boxer briefs for larger thighs without loosening the whole waistband?",
+    "answer": [
+      "Collect waist, seat and thigh circumferences at stated points for the target size range. Examine where the leg ends and how much it has to stretch there. Increasing the complete garment size to solve a tight hem can leave the waist loose while the thigh still feels compressed.",
+      "Request a separate change to the thigh width or hem opening while preserving the waist target. Fit testers at more than one point in the size range and check fit after cycling or stairs. Add a leg-opening measurement and tolerance to the graded sheet so production can verify the shape."
+    ],
+    "sources": [
+      "trunks",
+      "sizes"
+    ]
+  },
+  {
+    "id": "mens-brief-rise",
+    "buyer": "retail",
+    "scene": "Planning low-rise styles for fitted trousers",
+    "question": "How can I specify low-rise men's briefs that still have enough back coverage when bending?",
+    "answer": [
+      "Give the supplier separate front and back rise measurements with a drawing of the reference points. Approve the back panel depth on a fit sample, since the waistband can sit low at the front while the back needs extra length for seated coverage. Check the leg curve and the width where the cups or panels join.",
+      "Use the buyer's intended trousers during fitting. Ask testers to reach down and sit, then record where the back edge ends relative to the trouser waist. Keep model photos and dimensions together so the merchandising team can accurately describe the cut."
+    ],
+    "sources": [
+      "men"
+    ]
+  },
+  {
+    "id": "sports-underwear-seams",
+    "buyer": "brand",
+    "scene": "Checking men's underwear for use under gym shorts",
+    "question": "Which seam and hem details do I check in men's performance underwear under gym shorts?",
+    "answer": [
+      "Inspect the interior along the inner thigh, front panel and leg hem. Map rough edges and thick intersections against the movements the garment will face. An apparently flat seam can still form a firm overlap where two seams meet. Use dark and light shorts to check the outline and any fabric transfer.",
+      "For each trial, keep the same length and fabric while changing the seam or hem finish. Log movement, friction points and edge curl after exercise and after washing. Carry the chosen stitch construction and thread into the final specification."
+    ],
+    "sources": [
+      "men",
+      "fabrics"
+    ]
+  },
+  {
+    "id": "mens-multipack-assortment",
+    "buyer": "retail",
+    "scene": "Planning a first men's underwear multipack",
+    "question": "How should I build a men's underwear multipack without mixing up cuts or sizes at packing?",
+    "answer": [
+      "Select a defined consumer unit and specify whether every piece is the same cut, size and color or follows a fixed assortment. Give the supplier a pack sheet with the model, color and size of each component, plus photos of the order in which the pieces should be folded and inserted.",
+      "Approve one assembled sample and scan its retail barcode. Set aside a retained pack for comparison at inspection. If a color combination changes, check with your trading partner whether it becomes a different retail trade item. Keep carton quantity and consumer pack count in separate fields."
+    ],
+    "sources": [
+      "men",
+      "packing",
+      "gs1"
+    ]
+  }
+]

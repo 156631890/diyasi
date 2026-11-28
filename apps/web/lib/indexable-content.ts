@@ -20,6 +20,12 @@ const reviewedAt = "2026-09-17";
 const seoUpdatedAt = "2026-09-22";
 const collectionUpdatedAt = "2026-09-27";
 const keywordUpdatedAt = "2026-10-07";
+const buyingQuestionsEntry: IndexableContentEntry = {
+  path: "/buying-questions",
+  lastModified: "2026-11-28",
+  changeFrequency: "monthly",
+  priority: 0.7,
+};
 // Preserve release dates already recorded for these static pages. Do not derive
 // dates from whichever keywords happen to be present or from the build clock.
 const staticPageDates: Readonly<Record<string, string>> = {
@@ -177,6 +183,7 @@ const contentRepairPaths = new Set([
 ]);
 export const indexableContent = {
   entries: [
+    buyingQuestionsEntry,
     ...pageEntries.map((entry) => ({
       ...entry,
       lastModified: allLocalizedPages[entry.path] ? "2026-11-15" : staticPageDates[entry.path] ?? (
@@ -196,6 +203,7 @@ export const indexableContent = {
     ...productEntries,
   ].map(entry=>contentRepairPaths.has(entry.path)?{...entry,lastModified:"2026-11-17"}:entry) as IndexableContentEntry[],
   paths: [
+    buyingQuestionsEntry,
     ...pageEntries,
     ...collectionEntries,
     { path: "/manufacturers", lastModified: keywordReleaseDate, changeFrequency: "monthly", priority: 0.9 },

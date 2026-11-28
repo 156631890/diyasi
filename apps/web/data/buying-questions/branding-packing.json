@@ -1,0 +1,138 @@
+[
+  {
+    "id": "tagless-vs-sewn-label",
+    "buyer": "brand",
+    "scene": "Choosing an inside branding method",
+    "question": "How should I choose between a printed tagless label and a sewn label for underwear?",
+    "answer": [
+      "Compare a sewn label and a print on the exact finished fabric and shade. Look at legibility at rest and at wear stretch. Check that the sewn edges do not rub and that the print stays readable after the intended wash and dry routine. A transferred label can lose contrast or crack when the fabric stretches.",
+      "Identify which content must appear permanently for the market and which marketing copy can use the retail pack. Approve placement and minimum readable text on the smallest size and darkest shade, then give inspection a readable reference."
+    ],
+    "sources": [
+      "packaging",
+      "ftc-care"
+    ]
+  },
+  {
+    "id": "waistband-logo-registration",
+    "buyer": "quality",
+    "scene": "Approving jacquard or printed logos on elastic",
+    "question": "How do I prevent a branded underwear waistband logo from being cut off at the join?",
+    "answer": [
+      "Measure the logo repeat and identify which part of the print can meet the join. Include the waistband circumference, overlap or seam allowance and intended center placement on the spec for each size. Some sizes can place a different part of the repeat next to the seam.",
+      "Ask for samples from the smallest and largest sizes and inspect at rest and stretched. Agree an acceptable gap or offset near the join and confirm the cutting direction. Photograph examples and ask production to check the first units before committing to the whole lot."
+    ],
+    "sources": [
+      "packaging"
+    ]
+  },
+  {
+    "id": "retail-gtin-size-color",
+    "buyer": "online",
+    "scene": "Building SKU and barcode records",
+    "question": "Does every underwear size and color need its own barcode when I sell online and in stores?",
+    "answer": [
+      "If you are using the GS1 system, assign a distinct GTIN to each separately sold size and color variant. Keep an internal SKU and link it to the GTIN in a single master table. Identify which physical unit is offered to customers, since an individual piece and a fixed multipack are different trade items when sold separately.",
+      "Provide the approved mapping to the label printer and warehouse. Scan the sample at the same level the retailer receives or sells and compare the result with the expected style, shade and size. Check platform requirements before printing a run."
+    ],
+    "sources": [
+      "gs1",
+      "packing"
+    ]
+  },
+  {
+    "id": "shelf-ready-underwear-pack",
+    "buyer": "retail",
+    "scene": "Fitting an underwear pack onto shop fixtures",
+    "question": "What should I measure before paying for a hanger pack or drawer box for underwear?",
+    "answer": [
+      "Measure the retail shelf depth or peg position and decide how much of the pack must remain visible. Ask for a dieline and test it with the actual garment folded in the approved way. Check the largest size and bulkiest style, since the empty box dimensions can hide a closure or stacking problem.",
+      "Use a mock-up to confirm whether price, size and color are visible where staff and shoppers need them. Test the hanging slot or bottom closure under normal store handling. Approve final dimensions with the finished units before printing the full packaging order."
+    ],
+    "sources": [
+      "packaging"
+    ]
+  },
+  {
+    "id": "packaging-change-season",
+    "buyer": "retail",
+    "scene": "Changing a sleeve without changing the garment",
+    "question": "How can I roll out updated underwear packaging without mixing old and new versions in one shipment?",
+    "answer": [
+      "Assign each artwork a revision and agree the first purchase order, lot or carton where the change applies. Confirm remaining old packaging stock and whether it may be used for approved channels. If the consumer unit changes, review retailer and GS1 identification rules before retaining the existing identifier.",
+      "Send an image of each permitted version to the supplier and warehouse. Only mix versions if your channel accepts it and you have a traceable rule for recording them. Reconcile counts and make sure online photos and retailer specs reflect the packs they will actually receive."
+    ],
+    "sources": [
+      "packaging",
+      "packing"
+    ]
+  },
+  {
+    "id": "polybag-vs-paper-sleeve",
+    "buyer": "brand",
+    "scene": "Comparing two lower-volume retail pack formats",
+    "question": "Is a paper sleeve or a polybag better for a first underwear line?",
+    "answer": [
+      "Choose based on the job the package needs to do. A sleeve makes branding and shelf handling easy, while a bag can help keep a folded garment contained through handling. Compare total packaging weight, garment movement, abrasion on ink and the protection your storage and shipping process needs.",
+      "Pack several finished pieces, handle and stack them as the warehouse would, then check both the pack and garment. Include the relevant packaging marking requirements in that review. Price the materials and assembly together before approving a size and construction."
+    ],
+    "sources": [
+      "packaging"
+    ]
+  },
+  {
+    "id": "mixed-carton-size-control",
+    "buyer": "quality",
+    "scene": "Packing assorted underwear sizes for wholesale",
+    "question": "How do I prevent size mistakes when a wholesale carton contains several underwear SKUs?",
+    "answer": [
+      "Give packers a worksheet with one row per model, color and size, and distinguish units from retail multipacks. Separate or mark inner bundles and apply the approved product identifier at the unit level. Mixed outer cartons should carry the agreed carton ID and contents marking.",
+      "At inspection, select packed cartons and reconcile the actual pieces by SKU to the carton detail and order totals. Confirm the packing list uses those same identifiers. Stop release for unexplained differences and record any authorized substitutions or partial quantities before the warehouse plans its receipts."
+    ],
+    "sources": [
+      "packing"
+    ]
+  },
+  {
+    "id": "bilingual-label-artwork",
+    "buyer": "importer",
+    "scene": "Preparing one care label for multiple markets",
+    "question": "How do I plan a multilingual underwear label when the smallest sizes have almost no room?",
+    "answer": [
+      "Confirm the required information, languages and placement for each target market with the importer before shrinking the layout. Make a copy deck with the verified composition and care wording. Keep type sizes and line breaks legible on the actual material and ask which content can move to another permitted format.",
+      "Print or weave a proof at actual dimensions and attach it to the smallest garment. Check it for reading, comfort and care durability. If one label cannot meet the requirements, approve separate versions and give packing a clear country-to-artwork mapping."
+    ],
+    "sources": [
+      "eu-textile",
+      "ftc-care"
+    ]
+  },
+  {
+    "id": "gift-set-components",
+    "buyer": "retail",
+    "scene": "Building a fixed lingerie gift set",
+    "question": "How should I spec and inspect a lingerie gift set with two different garments?",
+    "answer": [
+      "Create a kit sheet with each required component, its source SKU and size, the packing order, and the consumer set identifier. Say whether components may vary by color or whether all sets must match the photographed assortment. Identify any information that must still be present on the individual garments.",
+      "Approve the fully assembled set and verify that warehouse staff can pick it using the set barcode. Randomly open packed units to check size combinations and contents. Reconcile the bill of materials against the finished set count to find shortages before dispatch."
+    ],
+    "sources": [
+      "packing",
+      "gs1"
+    ]
+  },
+  {
+    "id": "photo-color-vs-pack-name",
+    "buyer": "online",
+    "scene": "Keeping color names consistent across listings and cartons",
+    "question": "How do I prevent underwear shade names from diverging between photos, labels and inventory?",
+    "answer": [
+      "Assign a stable internal shade code to the approved physical swatch and map the factory name, retail color name and variant identifier to it. Photograph the actual fabric under controlled lighting. Keep the swatch reference available when a photographer or printer receives color instructions.",
+      "Before releasing artwork, compare proofs and inventory upload files with that mapping. Scan a sample and check that it opens the intended photo and product record. A marketing name can change without losing traceability if the physical shade and the linked records remain correctly identified."
+    ],
+    "sources": [
+      "packing",
+      "fabrics"
+    ]
+  }
+]

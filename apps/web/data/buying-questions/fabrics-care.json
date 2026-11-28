@@ -1,0 +1,171 @@
+[
+  {
+    "id": "cotton-gusset-meaning",
+    "buyer": "online",
+    "scene": "Writing a fiber claim from a sample sheet",
+    "question": "What does 100% cotton gusset mean if the main underwear fabric contains nylon or elastane?",
+    "answer": [
+      "It generally describes the named gusset component. A garment can use a cotton layer at the crotch and a different blend in the main body. A multi-layer gusset may have a cotton face and another backing, so ask the supplier which layer the statement refers to. Confirm this against the bill of materials.",
+      "Keep the parts separate on the product page, for example by using separate Body and Gusset lining fields with verified percentages. Ask the importer to review the actual labeling treatment for the destination market. The supplier's wording on a catalog image is a starting point for verification."
+    ],
+    "sources": [
+      "gusset",
+      "ftc-fiber",
+      "eu-textile"
+    ],
+    "aliases": [
+      "100 cotton gusset meaning",
+      "100% cotton gusset meaning"
+    ]
+  },
+  {
+    "id": "cotton-blend-vs-pure",
+    "buyer": "brand",
+    "scene": "Choosing fabric for an everyday brief",
+    "question": "How should a new brand compare all-cotton underwear with a cotton-elastane blend?",
+    "answer": [
+      "Request samples in the same silhouette and check the body, binding and gusset separately. Record thickness, extension across the grain and shape after release. The fabric weight and knit structure can change feel and fit as much as the percentage on the fiber sheet. Check how the waist and leg edges are stabilized.",
+      "Launder both samples using the planned instructions, then remeasure the waist, hip and rise. Have testers wear the pieces during a normal day and log bagging and edge pressure. Pick the fabric that meets the intended fit and put its approved composition on the spec."
+    ],
+    "sources": [
+      "fabrics",
+      "cotton"
+    ]
+  },
+  {
+    "id": "modal-vs-cotton",
+    "buyer": "brand",
+    "scene": "Comparing knits for travel underwear",
+    "question": "What should I compare between modal-blend and cotton-blend underwear samples besides softness?",
+    "answer": [
+      "Ask for comparable garment weights, knit structures and fiber declarations. Compare drying in the same environment and inspect how each garment looks and feels after laundering. A soft hand on a new swatch can change with finishing and care. Compare the amount of cling and shape recovery on the full garment.",
+      "Test a sample with the intended travel routine, such as hand washing and air drying. Record temperature, drying time and any distortion. Use the result to choose a construction, then request the verified generic fiber wording and care instructions for your target market."
+    ],
+    "sources": [
+      "fabrics"
+    ]
+  },
+  {
+    "id": "fabric-gsm-feel",
+    "buyer": "brand",
+    "scene": "Shortlisting fabrics by weight",
+    "question": "How should an underwear brand compare seamless fabrics for softness and weight?",
+    "answer": [
+      "Compare finished swatches side by side with the same conditioning. Feel the inside surface and the edge at rest and under wear stretch. GSM, or grams per square metre, gives mass per area. Knit structure, finishing and thickness can make two fabrics of the same GSM feel different.",
+      "Ask for the finished fabric weight, stretch direction and permissible variation. Fit sewn samples under the intended clothing and check the hand after the same care cycle. Keep the approved material identifier and swatch so repeat orders can be compared to the fabric that passed."
+    ],
+    "sources": [
+      "fabrics"
+    ],
+    "aliases": [
+      "how to compare seamless underwear fabrics for softness?"
+    ]
+  },
+  {
+    "id": "shrinkage-home-laundry",
+    "buyer": "quality",
+    "scene": "Approving a washable cotton style",
+    "question": "How can I measure underwear shrinkage after the care-label wash?",
+    "answer": [
+      "Agree on the wash and dry settings and how the garment will be conditioned before measuring. Mark fixed points on the sample, record its flat width and length, and repeat after laundering without stretching it back into shape. Compute the change as the new measurement minus the original, divided by the original, multiplied by 100.",
+      "Track width and length separately and look for twisted seams or uneven change between body and trim. Repeat where different colors or lots may behave differently. Agree acceptable changes at each fit-critical point and keep dated before-and-after measurements."
+    ],
+    "sources": [
+      "fabrics",
+      "ftc-care"
+    ]
+  },
+  {
+    "id": "color-transfer-under-white",
+    "buyer": "quality",
+    "scene": "Checking dark underwear sent with pale stock",
+    "question": "How do I check whether black or red underwear will transfer color onto pale garments?",
+    "answer": [
+      "Ask a lab about appropriate dry and wet rubbing and washing tests for the intended fabric and market. A controlled comparison on representative material can help identify whether transfer comes from the body dye, print, lace or elastic. Include dark shades and combinations that will touch light material.",
+      "As a packing check, put the actual colored garment in its approved packaging with any light components, then inspect contact points. A passing result for one fabric does not cover later dye lots or different trims. Tie reports to the colorway and agree how a changed material triggers a new check."
+    ],
+    "sources": [
+      "fabrics"
+    ]
+  },
+  {
+    "id": "lace-snag-and-recovery",
+    "buyer": "quality",
+    "scene": "Sampling a stretch lace collection",
+    "question": "How should a quality team compare lace snagging and recovery across colorways?",
+    "answer": [
+      "Start by inspecting large open motifs, color changes at stretch and any loose yarn ends. Extend the same marked span on each sample under a consistent pull and record how much it returns after resting. Keep the lace construction and dye lot in the trial records.",
+      "Use a wear and wash trial to compare snagging at the garment areas that contact clothing or fasteners. Agree with the supplier which damage counts as a fail and keep photos of reference results. If a lab method is part of the order, ask which samples and conditions it covers."
+    ],
+    "sources": [
+      "lace",
+      "fabrics"
+    ]
+  },
+  {
+    "id": "gusset-attachment-durability",
+    "buyer": "quality",
+    "scene": "Diagnosing a lifting or puckered liner",
+    "question": "How can I check whether a stitched or bonded gusset will stay flat after washing?",
+    "answer": [
+      "Photograph the inside before washing and document the type of attachment. On stitched samples, check for skipped stitches and uneven tension. On bonded samples, check the edge for incomplete contact or excess adhesive. Compare the stretch of the liner and body because they may pull against one another.",
+      "After the intended wash and dry cycle, check the same points for lift, puckering and curling while relaxed and lightly stretched. Record the affected location and size. Agree whether detached edges, exposed adhesive or a liner that rubs require rework or rejection."
+    ],
+    "sources": [
+      "gusset"
+    ]
+  },
+  {
+    "id": "care-for-elastic-and-bonding",
+    "buyer": "brand",
+    "scene": "Creating care instructions for a mixed-material style",
+    "question": "How do I choose underwear wash instructions that protect elastic, print and bonded edges?",
+    "answer": [
+      "Test the finished garment using the care conditions you want to recommend. Include both fabric and trims in the review. Garment failure may first appear as stretched elastic, loss of print adhesion, changed cup shape or bonded edges opening. The body fabric's swatch performance alone misses those interfaces.",
+      "Record the detergent, cycle and drying method you used. Compare the measurements and appearance before and after the agreed cycles and test the instruction as written. Bring the results to the team that owns your market's care label requirements, then sync wording across packaging and listings."
+    ],
+    "sources": [
+      "ftc-care",
+      "fabrics"
+    ]
+  },
+  {
+    "id": "gusset-lined-vs-open",
+    "buyer": "shopper",
+    "scene": "Reading a garment listing before choosing a style",
+    "question": "What is an underwear gusset, and what do lined and open gusset mean?",
+    "answer": [
+      "The gusset is the crotch panel, or insert, between the leg openings. It can have an extra inside layer called a lining. A supplier may use open gusset for a garment with a crotch opening, while a liner left unattached at one end can look open even though the main panel is continuous.",
+      "Ask for an inside photo and a construction drawing. Confirm whether the body is continuous, where the liner is attached and which surface touches the skin. For a wholesale listing, specify the actual construction and list the liner fiber separately if verified."
+    ],
+    "sources": [
+      "gusset"
+    ],
+    "aliases": [
+      "gusset area underwear",
+      "gusset clothing underwear",
+      "gusset definition underwear",
+      "gusset in underwear",
+      "gusset lined",
+      "gusset lining",
+      "gusset lining meaning",
+      "gusset meaning",
+      "gusset meaning in shapewear",
+      "gusset meaning underwear",
+      "gusset of underwear",
+      "gusset underwear",
+      "gusset underwear meaning",
+      "lined gusset",
+      "lined gusset meaning",
+      "open gusset underwear meaning",
+      "panty gusset",
+      "underwear gusset",
+      "what is a gusset",
+      "what is a gusset in underpants",
+      "what is a gusset on panties",
+      "what is an open gusset in panties",
+      "what is gusset",
+      "what is the gusset of underwear"
+    ]
+  }
+]

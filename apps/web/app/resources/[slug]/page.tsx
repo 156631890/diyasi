@@ -16,6 +16,12 @@ import { resourceRelatedLinks } from "@/lib/buyer-guidance";
 import { absoluteUrl, buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
+const relatedBuyingQuestions: Record<string, { id: string; label: string }> = {
+  "bikini-vs-brazilian-underwear": { id: "bikini-vs-brazilian", label: "Compare back coverage across suppliers" },
+  "seamless-vs-no-show-underwear": { id: "seamless-with-cotton-gusset", label: "Check whether seamless underwear can have a cotton gusset" },
+  "gusset-construction-womens-underwear-comfort-qc": { id: "cotton-gusset-meaning", label: "Check what a 100% cotton gusset claim covers" },
+  "underwear-sampling-lead-time-guide": { id: "sample-lead-time-deadline", label: "Plan sample approvals around a fixed launch date" },
+};
 export function generateStaticParams() {
   return resourceArticles.map((a) => ({ slug: a.slug }));
 }
@@ -123,6 +129,11 @@ export default async function ResourceDetailPage({ params }: Props) {
         </aside>
         <article className="d-article-body">
           <p className="d-article-answer">{a.answer}</p>
+          {relatedBuyingQuestions[slug] && (
+            <p><Link className="d-text-link" href={`/buying-questions#${relatedBuyingQuestions[slug].id}`}>
+              {relatedBuyingQuestions[slug].label}
+            </Link></p>
+          )}
           {a.slug === "yiwu-underwear-manufacturer" && <p><Link href="/manufacturers">Compare manufacturing and sourcing routes ↗</Link></p>}
           {a.slug === "private-label-underwear-manufacturer" && (
             <p>
