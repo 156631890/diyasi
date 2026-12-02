@@ -90,7 +90,7 @@ export default async function NewsDetailPage({ params }: Props) {
           {article.slug === "womens-boyshorts-vs-long-leg-underwear" && (
             <p><Link href="/buying-questions#boyshort-stretch-fit" className="d-text-link">
               Compare boyshort stretch and fit on samples
-            </Link></p>
+            </Link>{" · "}<a href="#boyshort-fit-record" className="d-text-link">Fill in the sample fit sheet</a></p>
           )}
           {article.dataScope && <aside className="d-insight-scope" aria-label="Research scope"><strong>Data &amp; scope</strong><p>{article.dataScope}</p></aside>}
           <figure className="d-article-photo">

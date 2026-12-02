@@ -29,10 +29,10 @@ const buyingQuestionsEntry: IndexableContentEntry = {
 // Preserve release dates already recorded for these static pages. Do not derive
 // dates from whichever keywords happen to be present or from the build clock.
 const staticPageDates: Readonly<Record<string, string>> = {
-  "/": "2026-11-26",
+  "/": "2026-12-02",
   "/products": "2026-11-15",
-  "/products/seamless-underwear": "2026-11-25",
-  "/oem-odm": "2026-11-15",
+  "/products/seamless-underwear": "2026-12-02",
+  "/oem-odm": "2026-12-02",
   "/resources": "2026-10-31",
   "/about": "2026-10-07",
   "/factory": "2026-10-07",
@@ -178,7 +178,7 @@ const contentRepairPaths = new Set([
   ...Object.values(allLocalizedPages).filter(page=>page.englishPath.startsWith("/products/")).map(page=>page.path),
   "/es/empaque-personalizado","/ru/packaging","/es/fabricante-ropa-interior-china","/ru/private-label",
   "/manufacturers","/resources",
-  "/products/womens-panties","/products/cotton-underwear","/products/lace-underwear","/oem-odm",
+  "/products/womens-panties","/products/cotton-underwear","/products/lace-underwear",
   "/guides/underwear-manufacturing-cost","/guides/underwear-moq-explained","/guides/starting-an-underwear-brand",
 ]);
 export const indexableContent = {

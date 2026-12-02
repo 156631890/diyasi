@@ -3266,8 +3266,8 @@
   },
   {
     "slug": "womens-boyshorts-vs-long-leg-underwear",
-    "title": "How Should Women’s Boyshorts Fit? Stretch and Coverage",
-    "description": "Check women’s boyshort fit at the waist and leg openings, compare stretch and ride-up, and see how three DIYASI cotton styles differ in coverage.",
+    "title": "Women's Boyshorts: How to Compare Stretch, Fit and Size",
+    "description": "Compare boyshort fit using three DIYASI size charts. Check waist and hip ranges, measure leg-opening stretch and record ride-up on a downloadable fit sheet.",
     "category": "Buying notes",
     "coverModel": "DYS214",
     "coverAlt": "Rear view of a pale pink DIYASI DYS214 cotton boyshort showing the back coverage and leg openings",
@@ -3277,7 +3277,7 @@
       "DYS215",
       "DYS210"
     ],
-    "intro": "Women’s boyshorts should sit flat at the waist and upper thigh without pinching, gaping or needing to be pulled back into place after walking or sitting. To compare two pairs, use the same wearer and intended size. Check leg-opening stretch and how the opening returns to shape when released. A long-leg brief typically covers more of the thigh, so check where its hem lands as well as how it feels.",
+    "intro": "Start with the waist and hip ranges for each model, then try the garments on the same wearer. A medium DYS214 boyshort lists hips of 101.6 to 106.7 cm, while the medium DYS215 boxer lists 97.7 to 102.8 cm. To compare stretch and fit, measure the leg opening relaxed, extended and again after rest. During wear, check whether the hem stays in place when walking and sitting.",
     "sections": [
       {
         "title": "Compare three cotton silhouettes",
@@ -3312,7 +3312,44 @@
         "title": "How to compare boyshort size and leg coverage",
         "paragraphs": [
           "Ask for front rise, back rise, side length, inseam where applicable, and relaxed leg-opening measurements. Mark the measurement endpoints on a drawing. A longer side can result from a higher waist, a longer leg, or both; side length alone cannot tell the buyer which change has been made.",
-          "Start with the wearer’s waist and hip measurements and check whether the selected model’s size chart lists body or garment dimensions. If body measurements fall between sizes, try both adjacent sizes when available. Check which gives enough room at the seat without a loose waist or tight leg. On each sample, measure the leg opening flat and relaxed, and record whether the finished specification uses flat width or circumference."
+          "Start with the wearer’s waist and hip measurements and check whether the selected model’s size chart lists body or garment dimensions. If body measurements fall between sizes, try both adjacent sizes when available. Check which gives enough room at the seat without a loose waist or tight leg. On each sample, measure the leg opening flat and relaxed, and record whether the finished specification uses flat width or circumference.",
+          "The chart figures below are wearer sizing references in centimetres. For example, a 105 cm hip is within the M range on DYS214 and DYS210 and the L range on DYS215. Check the waist range as well before selecting samples. The long-leg and boyshort charts list the same M ranges, although the leg patterns differ. Measure the garments themselves for leg width, inseam and recovery."
+        ],
+        "rows": [
+          [
+            "Catalogue model and cut",
+            "M waist (cm)",
+            "M hip (cm)"
+          ],
+          [
+            "DYS214 | regular-rise boyshort",
+            "74.9 to 80",
+            "101.6 to 106.7"
+          ],
+          [
+            "DYS215 | wide-waistband boxer",
+            "72.3 to 77.4",
+            "97.7 to 102.8"
+          ],
+          [
+            "DYS210 | high-waist long-leg brief",
+            "74.9 to 80",
+            "101.6 to 106.7"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "DYS214 original size chart",
+            "href": "/media/catalog/4e1ccc90187800e36ac9.jpg"
+          },
+          {
+            "label": "DYS215 original size chart",
+            "href": "/media/catalog/8b38d9242dc779208b55.jpg"
+          },
+          {
+            "label": "DYS210 original size chart",
+            "href": "/media/catalog/7f92f7cf73d9d454f445.jpg"
+          }
         ]
       },
       {
@@ -3379,7 +3416,7 @@
       }
     ],
     "publishedAt": "2026-09-22T16:14:08+08:00",
-    "updatedAt": "2026-11-25",
+    "updatedAt": "2026-12-02",
     "faq": [
       [
         "How do I compare boyshort and long-leg coverage?",

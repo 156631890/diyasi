@@ -41,10 +41,10 @@ export const servicePages: Record<string, ServicePageContent> = {
         body: "Choose from our current cotton, lace and seamless underwear catalogue. Compare the silhouette, composition and source size range before narrowing the sample selection.",
         items: [
           "Define your intended wearer and market.",
-          "Select model numbers and a quantity range.",
+          "Shortlist model numbers, sizes and your expected quantity per style.",
           "Confirm available colors, sizes and stock.",
         ],
-        link: ["Explore the collections", "/products"],
+        link: ["Choose a catalogue style for your private label", "/manufacturers/private-label-underwear-manufacturer"],
       },
       {
         title: "Give it your signature",
@@ -73,6 +73,7 @@ export const servicePages: Record<string, ServicePageContent> = {
           "Set an inspection and packing plan.",
           "Agree delivery terms and production milestones.",
         ],
+        link: ["Browse catalogue styles for the first production run", "/products"],
       },
       {
         title: "Custom underwear manufacturing: choose the order route",

@@ -157,7 +157,18 @@ export default function CatalogPage({
             {collection?.eyebrow ?? "The DIYASI wardrobe"}
           </p>
           <h1>{title}</h1>
-          {collection && <p><Link className="d-text-link" href={`/manufacturers/${collectionManufacturers[collection.slug] ?? "custom-underwear-manufacturer"}`}>Planning a brand order? Review the manufacturing brief</Link></p>}
+          {collection && (
+            <p>
+              <Link className="d-text-link" href={`/manufacturers/${collectionManufacturers[collection.slug] ?? "custom-underwear-manufacturer"}`}>
+                {collection.slug === "seamless-underwear"
+                  ? "Develop a seamless underwear sample with DIYASI"
+                  : "Planning a brand order? Review the manufacturing brief"}
+              </Link>
+              {collection.slug === "seamless-underwear" && (
+                <> · <Link className="d-text-link" href="/resources/gusset-construction-womens-underwear-comfort-qc">Compare bonded and stitched cotton gussets</Link></>
+              )}
+            </p>
+          )}
           <p>
             {collection?.description ??
               "Compare 45 women's and men's underwear styles from DIYASI in Yiwu, China. Choose cotton, lace or laser-cut seamless construction, check each model's measurements and materials, then request samples and a written wholesale quotation. Listed styles start at 120 pieces per style; confirm your size/color mix and customization requirements."}

@@ -2097,15 +2097,16 @@
   },
   {
     "slug": "gusset-construction-womens-underwear-comfort-qc",
-    "title": "What Is a Gusset in Underwear? Fabric & Construction",
+    "title": "What Is a Gusset? Cotton Linings in Seamless Underwear",
     "category": "Fit & quality",
     "publishedAt": "2026-04-13",
-    "desc": "Learn what an underwear gusset is, why the lining can look like a pocket, and how to compare cotton composition, stitching, bonding and fit.",
+    "desc": "Seamless underwear can have a cotton gusset. Compare two laser-cut briefs with 100% cotton linings, see how each lining is attached and choose a sample.",
     "models": [
-      "DYS201",
-      "DYS323"
+      "DYS323",
+      "DYS314",
+      "DYS201"
     ],
-    "answer": "A gusset is an added piece of fabric used in garment construction. In underwear, the term commonly refers to the panel or lining at the crotch, which can have a different material from the surrounding body. Some linings have an open edge that looks like a pocket; the opening is a construction detail rather than a storage feature. To compare underwear gussets, check the actual lining composition, coverage, placement and attachment instead of assuming the whole garment uses the same fabric.",
+    "answer": "A gusset is the panel at the crotch of a pair of underwear. You can have a smooth leg edge and a cotton lining in the same garment. DIYASI DYS323 has laser-cut edges and a bonded 100% cotton gusset. DYS314 also has a 100% cotton gusset, sewn into a high-waist full brief. Look at the lining specification and an inside photograph when choosing a sample.",
     "sections": [
       {
         "title": "Where is the gusset, and why does it look like a pocket?",
@@ -2143,8 +2144,8 @@
         ]
       },
       {
-        "title": "Separate material from assembly",
-        "text": "A cotton-lined gusset can be stitched, bonded or attached using a combination of methods. Ask for an inside photograph and the component specification. Look for exposed adhesive, bulky seams or uneven edges rather than judging only the outside of the garment.",
+        "title": "Can seamless underwear have a cotton gusset?",
+        "text": "Yes. The leg edge and the way the lining is attached are separate choices. DYS323 and DYS314 both list an 80% polyamide, 20% spandex body with a 100% cotton gusset. Choose DYS323 to inspect a bonded lining on a low-rise Brazilian brief, or DYS314 to inspect a stitched lining on a high-rise full brief. Their coverage differs, so a fit difference between these samples cannot be attributed to bonding alone. For a private-label comparison, request the same cut and size with both attachment options and confirm feasibility.",
         "rows": [
           [
             "Check",
@@ -2169,6 +2170,16 @@
           [
             "After washing",
             "Shrinkage, bond integrity and seam condition"
+          ]
+        ],
+        "references": [
+          [
+            "DYS323 bonded Brazilian brief: specification and sample options",
+            "/products/bonded-brazilian-seamless-brief-dys323"
+          ],
+          [
+            "DYS314 stitched-gusset full brief: specification and sample options",
+            "/products/seamless-high-waist-full-brief-dys314"
           ]
         ]
       },
@@ -2257,8 +2268,9 @@
         "https://www.oeko-tex.com/en/our-standards/oeko-tex-standard-100"
       ]
     ],
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-02",
     "relatedManufacturers": [
+      "seamless-underwear-manufacturer",
       "mens-underwear-manufacturer",
       "custom-underwear-manufacturer"
     ],

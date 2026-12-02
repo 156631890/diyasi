@@ -1,6 +1,22 @@
 import type { Worksheet } from "@/components/ProcurementWorksheet";
 const base={columns:["Field","What to record","Your entry"] as [string,string,string],download:"Download completed worksheet (CSV)",privacy:"Entries stay in this page until you leave or reload. Download a copy to keep them; this worksheet does not submit an enquiry.",placeholder:"Enter your requirement"};
 export const newsWorksheets: Record<string, Worksheet> = {
+  "womens-boyshorts-vs-long-leg-underwear": {
+    ...base,
+    id: "boyshort-fit-record",
+    title: "Record your boyshort fit comparison",
+    intro: "Use one sheet per physical sample. Compare the records side by side after trying each garment on the same wearer under the same conditions.",
+    placeholder: "Enter your observation",
+    fields: [
+      ["Sample", "Model, marked size, revision and wash state"],
+      ["Size selection", "Waist and hip in cm, chart used and selected size"],
+      ["Relaxed leg opening", "Flat width in cm and the measuring points"],
+      ["Extended leg opening", "Width in cm at the same points, applied load and hold time"],
+      ["After release", "Rest interval and remeasured flat width in cm"],
+      ["During wear", "Hem position before and after walking and sitting, pressure at the opening and seat coverage"],
+      ["Sampling decision", "Keep the size, try an adjacent size or request a specific pattern change"],
+    ],
+  },
   "us-underwear-label-evidence": {
     ...base,
     id: "us-underwear-label-approval",
