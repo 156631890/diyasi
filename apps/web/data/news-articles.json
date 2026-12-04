@@ -3857,6 +3857,41 @@
           "Can I copy another brand's size labels? Size labels do not supply a measurement specification. Define your intended customer measurements and develop the fit with the factory.",
           "Does a tech pack eliminate sampling? No. It makes the request measurable; samples show whether the proposed materials and construction deliver the intended result."
         ]
+      },
+      {
+        "title": "Put the target, allowed interval and observed value on one row",
+        "paragraphs": [
+          "Use a measurement worksheet that keeps the point code, drawing reference, measuring method, unit, target, agreed tolerance and observed sample value together. Include the sample identifier and size. Do not put an observed value in the target column to make the result appear to match, and do not copy a body measurement into a finished-garment row.",
+          "The table below is fictional arithmetic for one flat, relaxed width measured in centimetres. A target of 30.0 cm with an explicitly agreed tolerance of ±0.5 cm creates an interval from 29.5 to 30.5 cm. The figures are not DIYASI model measurements, a recommended fit, or an industry-wide tolerance. The actual method and permitted variation must be agreed for the selected style and measuring point."
+        ],
+        "rows": [
+          [
+            "Illustrative record",
+            "Target and agreed interval",
+            "Observed value",
+            "Result for this point only"
+          ],
+          [
+            "Sample A; same stated method",
+            "30.0 cm; 29.5–30.5 cm",
+            "30.4 cm",
+            "Within the illustrative interval"
+          ],
+          [
+            "Sample B; same stated method",
+            "30.0 cm; 29.5–30.5 cm",
+            "30.7 cm",
+            "Outside the illustrative interval; review required"
+          ]
+        ]
+      },
+      {
+        "title": "Resolve a measuring disagreement before changing the specification",
+        "paragraphs": [
+          "If two people obtain different values, first check that they measured the same specimen, size, endpoints and garment condition. Confirm whether the number is a half width or circumference and whether the method is relaxed or uses an agreed stretch procedure. Preserve both readings with their method notes. Do not average measurements made under different conditions and call the average a pass.",
+          "Keep the original target and agreed interval visible while the sample is reviewed. Record whether the next action is a repeat measurement, a corrected measurement method, a revised sample or a proposed specification change. A changed target should be an explicit, versioned decision rather than a way to erase an out-of-range result.",
+          "One measurement inside its interval establishes only that point under the recorded method. It does not approve every size, fabric component, construction detail or production batch. Continue to use the size-set and pre-production references linked below, and define the relevant acceptance checks with the supplier before treating the complete garment as approved."
+        ]
       }
     ],
     "reading": [
@@ -3878,7 +3913,7 @@
       }
     ],
     "publishedAt": "2026-09-22T16:14:08+08:00",
-    "updatedAt": "2026-10-07",
+    "updatedAt": "2026-12-04T10:00:00+08:00",
     "faq": [
       [
         "What should an underwear measurement tech pack include?",

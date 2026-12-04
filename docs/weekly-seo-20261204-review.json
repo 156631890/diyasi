@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-04",
+  "reviewMode": "automated",
+  "publicationAuthority": "用户持续授权全部自有站自动审稿、修正和上线。",
+  "baseCommit": "4e4e8c03401b6688b6115a59e3b0d862b8a6de05",
+  "rollbackDeployment": "dpl_CZ7qEjE8teAYKSReuZPkLoFgyDrQ",
+  "articles": [
+    {
+      "url": "https://www.yiwudiyasidress.com/news/underwear-tech-pack-measurement-specification",
+      "title": "Underwear Tech Pack: Measurements, Materials & Revisions",
+      "changeType": "substantive_update",
+      "languageVariant": false,
+      "reviewMode": "automated",
+      "stage": "prepublication_passed",
+      "checks": {
+        "readerTaskAndUsefulness": "逐篇核对来源与最终全文，保持原主题；新增可执行的步骤、对照或边界。",
+        "factsAndUnits": "重要主张对应现站/官方来源；新算例标明假设并复算，未补造规格或测试。",
+        "scopeAndDuplication": "与现文及直接相关页对照，不以仅改日期计数；译文合计一个主题。",
+        "finalPage": "最终HTML、canonical、索引指令、schema、日期、内链与桌面/手机/NoJS通过。",
+        "businessPath": "原业务入口可达；未发真实询盘、邮件、付款或AI调用。"
+      },
+      "sourceReview": {
+        "id": "www.yiwudiyasidress.com::underwear-tech-pack-measurement-specification",
+        "domain": "www.yiwudiyasidress.com",
+        "url": "https://www.yiwudiyasidress.com/news/underwear-tech-pack-measurement-specification",
+        "current_title": "Underwear Tech Pack: Measurements, Materials & Revisions",
+        "source_file": "E:\\CodexWork\\weekly-seo-20261204\\www.yiwudiyasidress.com\\apps\\web\\data\\news-articles.json",
+        "operation": "append_substantive_sections_to_existing_article",
+        "insertion_anchor": "该slug.sections在Make each measurement reproducible之后追加；保留后续components/revision/FAQ",
+        "format": "NewsSourceArticle.sections array",
+        "metadata_action": "保留现有title/description/intro与历史verification；不把文档审查写成软件或硬件运行成功。",
+        "date_changes": "保留publishedAt=2026-09-22T16:14:08+08:00，仅实质更新updatedAt；news page自动写可见更新/OpenGraph/Article，indexable-content读取updatedAt映射sitemap。",
+        "checks": [
+          "npm run test --workspace apps/web -- tests/news.test.ts",
+          "npm run lint",
+          "npm test",
+          "npm run build"
+        ],
+        "source_basis": [
+          "现文测量点/平铺/松弛/公差/样品版本要求；新增30.0±0.5算例明确假设。"
+        ],
+        "implementation_notes": [
+          "本篇updatedAt=2026-12-04，保留原publishedAt。产品DYS223/DYS301/M005原文不变，新例不归属于任何实际款。"
+        ],
+        "content_by_language": {
+          "en": [
+            {
+              "title": "Put the target, allowed interval and observed value on one row",
+              "paragraphs": [
+                "Use a measurement worksheet that keeps the point code, drawing reference, measuring method, unit, target, agreed tolerance and observed sample value together. Include the sample identifier and size. Do not put an observed value in the target column to make the result appear to match, and do not copy a body measurement into a finished-garment row.",
+                "The table below is fictional arithmetic for one flat, relaxed width measured in centimetres. A target of 30.0 cm with an explicitly agreed tolerance of ±0.5 cm creates an interval from 29.5 to 30.5 cm. The figures are not DIYASI model measurements, a recommended fit, or an industry-wide tolerance. The actual method and permitted variation must be agreed for the selected style and measuring point."
+              ],
+              "rows": [
+                [
+                  "Illustrative record",
+                  "Target and agreed interval",
+                  "Observed value",
+                  "Result for this point only"
+                ],
+                [
+                  "Sample A; same stated method",
+                  "30.0 cm; 29.5–30.5 cm",
+                  "30.4 cm",
+                  "Within the illustrative interval"
+                ],
+                [
+                  "Sample B; same stated method",
+                  "30.0 cm; 29.5–30.5 cm",
+                  "30.7 cm",
+                  "Outside the illustrative interval; review required"
+                ]
+              ]
+            },
+            {
+              "title": "Resolve a measuring disagreement before changing the specification",
+              "paragraphs": [
+                "If two people obtain different values, first check that they measured the same specimen, size, endpoints and garment condition. Confirm whether the number is a half width or circumference and whether the method is relaxed or uses an agreed stretch procedure. Preserve both readings with their method notes. Do not average measurements made under different conditions and call the average a pass.",
+                "Keep the original target and agreed interval visible while the sample is reviewed. Record whether the next action is a repeat measurement, a corrected measurement method, a revised sample or a proposed specification change. A changed target should be an explicit, versioned decision rather than a way to erase an out-of-range result.",
+                "One measurement inside its interval establishes only that point under the recorded method. It does not approve every size, fabric component, construction detail or production batch. Continue to use the size-set and pre-production references linked below, and define the relevant acceptance checks with the supplier before treating the complete garment as approved."
+              ]
+            }
+          ]
+        },
+        "draft_status": "complete_increment_ready_for_automated_review",
+        "target_modified_date": "2026-12-04",
+        "source_sha256_at_draft_check": "1ae7e4a3504dcac7c64f905d172f1fca32ffb04ecbe327b4b7807702d59d7282"
+      },
+      "sources": [
+        "https://www.diyasiunderwear.com/custom-logo-cotton-panties-oem-manufacturer--low-moq-100-pcs-for-boutique--influencer-brands",
+        "https://www.diyasiunderwear.com/v-waist-seamless-low-rise-thong-traceless-womens-intimates-oem-manufacturer--diyasi-factory",
+        "https://www.diyasiunderwear.com/factory-direct-wholesale-custom-recycled-polyester-mens-boxer-briefs---5-inseam-underwear",
+        "https://diyasiapparel.com/product/factory-direct-wholesale-custom-recycled-polyester-men-s-boxer-briefs-5-inseam-underwear/",
+        "https://www.diyasiunderwear.com/",
+        "https://www.linkedin.com/company/111228105/",
+        "https://www.facebook.com/profile.php?id=61586239027302",
+        "https://wa.me/8618042579030",
+        "https://www.linkedin.com/company/111228105/",
+        "https://www.facebook.com/profile.php?id=61586239027302"
+      ],
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261204\\pending-verification\\www.yiwudiyasidress.com-news-underwear-tech-pack-measurement-specification-local.html",
+      "sha256": "af3faf8c33471451246d9138c66a7175b4748616fe63342afd6eeb0bc589b4ce",
+      "technicalEvidence": "E:\\CodexWork\\weekly-seo-20261204\\pending-verification\\pending-local.json"
+    }
+  ],
+  "validationNotes": "lint、19个测试文件和生产构建通过。新增测量目标/区间/观察值工作表；30±0.5为29.5至30.5，30.4/30.7结果已复算。全为假设，不冒充产品参数。",
+  "sourceHashes": {
+    "apps/web/data/news-articles.json": "4dd7cc4ae560813f4e2844b9ed156007121d7911e3507606edd6f3bbe99e546d"
+  }
+}
