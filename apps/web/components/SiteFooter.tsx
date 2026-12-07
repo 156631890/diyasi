@@ -26,15 +26,17 @@ export default function SiteFooter({ initialLang }: { initialLang: SiteLang | "r
     "Sourcing guides": "Guías para compradores",
     "News & insights": "Noticias y novedades",
     "About DIYASI": "Sobre DIYASI",
-    "Our story": "Nuestra historia",
+    "Company": "Empresa",
     "Responsible choices": "Decisiones responsables",
-    "Contact the atelier": "Contactar al equipo",
+    "Samples & quotes": "Muestras y cotización",
     Privacy: "Privacidad",
     "Samples & returns": "Muestras y devoluciones",
   };
   const localizedHref = (path: string) =>
     localeHref(locale, path) ?? path;
   Object.assign(russianLabels, {
+    "Company": "Компания",
+    "Samples & quotes": "Образцы и расчет",
     "Buying questions": "Вопросы о закупке",
     "Shapewear feasibility": "Разработка корректирующего белья",
     "Swimwear feasibility": "Разработка купальников",
@@ -71,12 +73,12 @@ export default function SiteFooter({ initialLang }: { initialLang: SiteLang | "r
       ],
     },
     {
-      title: "About DIYASI",
+      title: "Company",
       links: [
-        ["Our story", "/about"],
+        ["About DIYASI", "/about"],
         ["News & insights", "/news"],
         ["Responsible choices", "/sustainability"],
-        ["Contact the atelier", "/contact"],
+        ["Samples & quotes", "/contact"],
         ["Privacy", "/privacy-policy"],
         ["Samples & returns", "/return-policy"],
       ],

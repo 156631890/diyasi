@@ -9,9 +9,9 @@ import { productByModel } from "@/lib/collections";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Underwear Manufacturer in China | Private Label OEM",
+  title: "DIYASI | Underwear Manufacturer & Private Label OEM",
   description:
-    "Yiwu underwear manufacturer for low MOQ private-label OEM. Start from 120 pieces per catalogue style; 5–7 day sample guidance, subject to brief review.",
+    "DIYASI manufactures underwear in Yiwu, China. Browse cotton, lace and seamless styles; confirm private-label options, samples and a written quote.",
   path: "/",
 });
 const faqs = [
@@ -50,11 +50,13 @@ export default function HomePage() {
             "Send your target market, model numbers, quantity and branding brief to request sample costs and a written quotation.",
           ],
           links: [
-            { label: "Compare wholesale underwear styles", href: "/products" },
-            { label: "Compare first-order private-label options", href: "/manufacturers/private-label-underwear-manufacturer#first-private-label-order" },
-            { label: "Compare OEM, ODM and catalogue order routes", href: "/oem-odm" },
-            { label: "Review factory photographs and quality checks", href: "/factory" },
-            { label: "Request samples and a quotation", href: "/contact#quote-form" },
+            { label: "Underwear catalogue", href: "/products" },
+            { label: "Private label & OEM", href: "/oem-odm" },
+            { label: "Low MOQ orders", href: "/manufacturers/low-moq-underwear-manufacturer" },
+            { label: "First-order private-label options", href: "/manufacturers/private-label-underwear-manufacturer#first-private-label-order" },
+            { label: "Factory & quality", href: "/factory" },
+            { label: "About DIYASI", href: "/about" },
+            { label: "Samples & quotes", href: "/contact#quote-form" },
           ],
         }} />
       </div>
