@@ -34,7 +34,7 @@ export default function TopNav({ initialLang }: { initialLang: SiteLang | "ru" }
     [customization, t("Private Label", "Marca propia", "Своя марка")],
     [minimumOrder, t("Low MOQ", "Pedido mínimo", "Мин. заказ")],
     ["/manufacturers", t("Manufacturing", "Fabricación (EN)", "Производство (EN)")],
-    [local("/factory"), t("Factory & Quality", "Fábrica y calidad", "Фабрика и качество")],
+    [local("/factory"), t("Factory", "Fábrica", "Фабрика")],
     ["/news", t("Insights", "Artículos (EN)", "Статьи (EN)")],
     [local("/contact"), t("Contact", "Contacto", "Контакты")],
   ];
