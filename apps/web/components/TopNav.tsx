@@ -31,10 +31,10 @@ export default function TopNav({ initialLang }: { initialLang: SiteLang | "ru" }
   const minimumOrder = locale === "en" ? "/manufacturers/low-moq-underwear-manufacturer" : local("/low-moq");
   const links = [
     [local("/products"), t("Products", "Productos", "Каталог")],
-    [customization, t("Customization", "Personalización", "Пошив на заказ")],
-    [minimumOrder, t("MOQ", "Pedido mínimo", "Мин. заказ")],
+    [customization, t("Private Label", "Marca propia", "Своя марка")],
+    [minimumOrder, t("Low MOQ", "Pedido mínimo", "Мин. заказ")],
     ["/manufacturers", t("Manufacturing", "Fabricación (EN)", "Производство (EN)")],
-    [local("/factory"), t("Factory", "Fábrica", "Фабрика")],
+    [local("/factory"), t("Factory & Quality", "Fábrica y calidad", "Фабрика и качество")],
     ["/news", t("Insights", "Artículos (EN)", "Статьи (EN)")],
     [local("/contact"), t("Contact", "Contacto", "Контакты")],
   ];
@@ -77,7 +77,7 @@ export default function TopNav({ initialLang }: { initialLang: SiteLang | "ru" }
           onClick={() => togglePanel("navigation")}>
           <Icon type={panel === "navigation" ? "close" : "menu"} />
         </button>
-        <Link className={s.logo} href={local("/")} aria-label={`DIYASI — ${t("Home", "Inicio", "Главная")}`} onClick={closePanels}>
+        <Link className={s.logo} href={local("/")} aria-label={`DIYASI, ${t("Home", "Inicio", "Главная")}`} onClick={closePanels}>
           DIYASI<span>INTIMATES, THOUGHTFULLY MADE</span>
         </Link>
         <nav className={s.primary} id="d-main-nav" data-open={panel === "navigation"} aria-label={t("Main navigation", "Navegación principal", "Основная навигация")}>

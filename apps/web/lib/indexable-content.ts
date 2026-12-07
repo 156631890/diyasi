@@ -29,15 +29,15 @@ const buyingQuestionsEntry: IndexableContentEntry = {
 // Preserve release dates already recorded for these static pages. Do not derive
 // dates from whichever keywords happen to be present or from the build clock.
 const staticPageDates: Readonly<Record<string, string>> = {
-  "/": "2026-12-02",
+  "/": "2026-12-07",
   "/products": "2026-11-15",
   "/products/seamless-underwear": "2026-12-02",
-  "/oem-odm": "2026-12-02",
+  "/oem-odm": "2026-12-07",
   "/resources": "2026-10-31",
-  "/about": "2026-10-07",
-  "/factory": "2026-10-07",
+  "/about": "2026-12-07",
+  "/factory": "2026-12-07",
   "/fabrics": "2026-10-07",
-  "/packaging": "2026-10-07",
+  "/packaging": "2026-12-07",
   "/sustainability": "2026-10-07",
   "/contact": "2026-10-07",
 };

@@ -24,14 +24,14 @@ export type ServicePageContent = {
 };
 export const servicePages: Record<string, ServicePageContent> = {
   "oem-odm": {
-    title: "OEM vs ODM Underwear Manufacturing",
+    title: "Private Label Underwear: OEM & ODM",
     eyebrow: "Private label & OEM",
-    metaTitle: "OEM vs ODM Underwear Manufacturing | Order Process",
+    metaTitle: "Private Label Underwear: OEM & ODM",
     description:
       "Compare OEM, ODM, white-label and private-label underwear order routes. Define design responsibilities, sample approval, component minimums and production terms.",
     image: "/media/editorial/cotton-lace-story.png",
     imageAlt: "Cotton, lace and fabric details for collection planning",
-    introTitle: "Choose who supplies the design and what needs approval.",
+    introTitle: "OEM vs ODM: who supplies the design and what needs approval?",
     intro:
       "Build your underwear collection from a reviewed catalogue style or an agreed development brief. Compare cotton, lace and seamless options, then confirm fit, materials, labels and packaging with our Yiwu team. Most listed styles start from 120 pieces per style; custom fabrics, colours and components may require different minimums. Request a sample review before confirming production.",
     ctaLabel: "Request Samples & a Quote",
@@ -108,9 +108,9 @@ export const servicePages: Record<string, ServicePageContent> = {
     ],
   },
   about: {
-    title: "DIYASI Yiwu Underwear Manufacturer: Company Profile",
-    eyebrow: "The DIYASI story",
-    metaTitle: "DIYASI Yiwu Underwear Manufacturer: Company Profile",
+    title: "About DIYASI",
+    eyebrow: "About DIYASI",
+    metaTitle: "About Our Yiwu Underwear Company",
     description:
       "Meet DIYASI Yiwu underwear manufacturer and review the company address, catalogue and sourcing evidence. Catalogue MOQ is 120 pieces per style.",
     image: "/media/home/factory-1.jpg",
@@ -189,11 +189,11 @@ export const servicePages: Record<string, ServicePageContent> = {
         caption: "Dispatch area · carton loading for shipment",
       },
     ],
-    title: "How to Check Underwear Quality Stitching and Fit",
-    eyebrow: "Our atelier · Yiwu, China",
-    metaTitle: "How to Check Underwear Quality Stitching and Fit",
+    title: "DIYASI Factory & Quality Control",
+    eyebrow: "Factory & Quality",
+    metaTitle: "Underwear Factory & Quality Control",
     description:
-      "Learn how to check underwear quality stitching with seam, gusset, fit and packing checks. Review DIYASI factory photographs and request order-specific evidence.",
+      "Review DIYASI's underwear factory photographs, quality-control steps and buyer audit guidance. Request current records for your selected style and order.",
     image: "/media/home/factory-2.jpg",
     imageAlt: "DIYASI production and manufacturing workspace",
     introTitle: "Quality starts before the first stitch.",
@@ -333,11 +333,11 @@ export const servicePages: Record<string, ServicePageContent> = {
     ],
   },
   packaging: {
-    title: "Custom Logo Underwear Packaging Manufacturer: Labels",
+    title: "Custom Labels & Underwear Packaging",
     eyebrow: "Labels & packaging",
-    metaTitle: "Custom Logo Underwear Packaging Manufacturer: Labels",
+    metaTitle: "Custom Labels & Underwear Packaging",
     description:
-      "Review a custom logo underwear packaging manufacturer brief with artwork, care labels, waistbands, barcodes and packed-sample approval for your selected style.",
+      "Plan underwear logos, waistbands, care labels and packaging with DIYASI. Confirm artwork, component minimums and the packed sample before production.",
     image: "/media/editorial/cotton-lace-story.png",
     imageAlt: "Material and finishing inspiration for an underwear collection",
     introTitle: "Small details make it your collection.",
