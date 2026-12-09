@@ -3,6 +3,7 @@ import decisions from "@/data/manufacturer-decisions.json";
 export const manufacturerDecisions: Record<string,{heading:string;text:string;rows:string[][];faq:string[]}> = decisions;
 import { catalogProducts } from "./catalog-source";
 import { resourceArticles } from "./resource-articles";
+import { finishedGarmentSpecs } from "./product-source-evidence";
 import { sampleAndLeadTimes } from "./site-info";
 
 export type ManufacturerPage = {slug:string;keyword:string;title:string;h1:string;description:string;intro:string;models:string[];resources:string[];relatedManufacturers:string[];migratedFrom?:string;assessmentOnly?:boolean;updatedAt?:string;focus:{id?:string;title:string;text:string;rows?:string[][];references?:string[][]}[];specificFaq:string[]};
@@ -28,9 +29,12 @@ export function manufacturerSpecifications(page: ManufacturerPage): string[][] {
     ["Category", page.assessmentOnly ? "Development assessment only; manufacturing capability must be confirmed" : page.h1],
     ...models.map(p => [`${p.model_number}: composition`, p.fabric]),
     ...models.map(p => [`${p.model_number}: source size range`, p.size]),
-    ["Fabric weight (gsm)", "No verified model-specific weight published; request a measured specification"],
+    ...models.map(p => {
+      const weight = finishedGarmentSpecs[p.model_number]?.bodyWeightGsm;
+      return [`${p.model_number}: body fabric weight`, weight ? `${weight} g/m² (factory reference)` : "Request the fabric specification for this model"];
+    }),
     ["Colour and process", "Confirm model-specific availability, dye/print method and approved colour reference; do not infer a stock colour count"],
-    ["Minimum quantity", page.assessmentOnly ? "Category-specific MOQ not established; written assessment required" : "Catalogue reference: 120 pieces per style; custom fabric and components reviewed separately"],
+    ["Minimum quantity", page.assessmentOnly ? "Category-specific MOQ not established; written assessment required" : "Ready stock: 100–120 pieces, mixed sizes and colours. Production with stocked materials: 100–120 per style, one colour and size. Own designs: quoted after material review."],
     ["Sampling", page.assessmentOnly ? "Category-specific schedule to be agreed after feasibility review" : "5–7 day catalogue guidance, subject to brief and material review; courier time separate"],
     ["Bulk production", page.assessmentOnly ? "Category-specific production schedule not published" : `${sampleAndLeadTimes.bulkLeadTime}; order-specific confirmation required`],
   ];

@@ -24,7 +24,7 @@ export const productSourceEvidence: Record<string, ProductSourceEvidence> = {
     catalogueNote:
       "Both DIYASI listings describe a 120-piece catalogue minimum with mixed sizes and colors. They disagree on the number of stock colors (11 versus 13), so request a current swatch card and confirm the allocation, logo and packaging minimums in the quotation.",
     sizeChartNote:
-      "The attached manufacturer chart gives wearer waist and hip ranges. It does not provide finished-brief measurements or production tolerances.",
+      "The original catalogue chart gives body waist and hip ranges. Use the separate finished garment table above to compare samples.",
     secondaryHeader: "Hip (cm)",
     sizeRows: womensWaistHipRows,
   },
@@ -34,7 +34,7 @@ export const productSourceEvidence: Record<string, ProductSourceEvidence> = {
     catalogueNote:
       "Both DIYASI listings describe a 120-piece catalogue minimum with mixed sizes and colors. Confirm the selected colors, logo process and any custom-component minimums in the quotation; the listings do not document a bonded-gusset test result.",
     sizeChartNote:
-      "The attached manufacturer chart gives wearer waist and hip ranges. It does not provide finished-brief measurements, bonding tolerances or test results.",
+      "The original catalogue chart gives body waist and hip ranges. Use the separate finished garment table above for garment widths and lengths.",
     secondaryHeader: "Hip (cm)",
     sizeRows: womensWaistHipRows,
   },
@@ -53,6 +53,47 @@ export const productSourceEvidence: Record<string, ProductSourceEvidence> = {
       { size: "XL", waistCm: "100–105", secondaryCm: "35.8" },
       { size: "2XL", waistCm: "110–115", secondaryCm: "36.9" },
       { size: "3XL", waistCm: "120–125", secondaryCm: "38" },
+    ],
+  },
+};
+
+type FinishedGarmentSpec = {
+  bodyWeightGsm?: number;
+  note: string;
+  // Size, flat waist width, flat hip width, side seam length, and rise in cm.
+  rows: [string, number, number, number, number][];
+};
+
+export const finishedGarmentSpecs: Partial<Record<string, FinishedGarmentSpec>> = {
+  DYS323: {
+    bodyWeightGsm: 160,
+    note: "Agree the tolerance for each measurement point on the approved sample, especially the side seam.",
+    rows: [
+      ["S", 30, 32, 7.6, 22.2],
+      ["M", 32, 34, 7.6, 23],
+      ["L", 34, 36, 7.6, 23.8],
+      ["XL", 36, 38, 7.6, 24.6],
+    ],
+  },
+  DYS214: {
+    bodyWeightGsm: 170,
+    note: "The factory sheet includes XS and 2XL in addition to the catalogue sizes S–XL. Ask which sizes are available and agree the tolerance for each point on the sample.",
+    rows: [
+      ["XS", 30, 36, 19, 26],
+      ["S", 32, 38.1, 19.6, 26.8],
+      ["M", 34, 40.2, 20.2, 27.6],
+      ["L", 36, 42.3, 20.8, 28.4],
+      ["XL", 38, 44.4, 21.4, 29.2],
+      ["2XL", 40, 46.5, 22, 30],
+    ],
+  },
+  DYS201: {
+    note: "The factory chart lists a tolerance of ±1 cm at each point. The style’s process video shows machine sewing, thread trimming, pressing and a flat measurement check.",
+    rows: [
+      ["S", 32, 34, 5.7, 19.5],
+      ["M", 34, 36, 6.1, 20.3],
+      ["L", 36, 38, 6.5, 21.1],
+      ["XL", 38, 40, 6.9, 21.9],
     ],
   },
 };

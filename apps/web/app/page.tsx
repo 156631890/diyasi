@@ -23,7 +23,7 @@ const faqs = [
   {
     question: "Can I mix sizes and colors in a 120-piece underwear order?",
     answer:
-      "Most current product specification tables list 120 pieces per style with mixed sizes and colors, subject to confirmation. Custom fabrics, colors, labels and packaging may require different quantities.",
+      "Ready stock starts at 100–120 pieces and may mix available colours and sizes. Production using stocked fabric and trims starts at 100–120 pieces per style in a single colour and size. For your own design, the factory checks fabric and trim minimums before quoting.",
   },
   {
     question: "How do I choose between cotton, lace and seamless underwear?",
@@ -46,7 +46,7 @@ export default function HomePage() {
           intro: "DIYASI is an underwear manufacturer in Yiwu, China, serving brands, retailers and wholesale buyers. Compare cotton, lace, laser-cut seamless and men's catalogue styles, then prepare a private-label or custom manufacturing brief with model numbers, measurements and the proposed order quantity.",
           checks: [
             "Choose cotton, lace or laser-cut seamless styles, or compare men's briefs, trunks and boxer briefs.",
-            "Most listed styles start at 120 pieces per style. Confirm the size/color mix and separate minimums for custom fabric, labels, waistbands and packaging.",
+            "Ready stock starts at 100–120 pieces with mixed sizes and colours. For production with stocked materials, plan 100–120 pieces per style in one colour and size.",
             "Send your target market, model numbers, quantity and branding brief to request sample costs and a written quotation.",
           ],
           links: [

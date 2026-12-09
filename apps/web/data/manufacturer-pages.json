@@ -68,9 +68,9 @@
     "keyword": "low moq underwear manufacturer",
     "title": "Low MOQ Underwear Manufacturer | Small Batches",
     "h1": "Low MOQ Underwear Manufacturer",
-    "description": "Plan a small-batch underwear order with DIYASI. Most catalogue styles start at 120 pieces per style; confirm size, color and custom-component minimums.",
-    "updatedAt": "2026-11-26",
-    "intro": "DIYASI is a Yiwu underwear manufacturer with a catalogue starting reference of 120 pieces per style. A low MOQ underwear manufacturer must still check the proposed size and colour allocation, fabric availability and branded components before accepting an order. The reference is not a promise to divide one quantity across unrelated designs, and it is not a universal minimum for every custom development. Use this page to decide which model to test, how to write an allocation grid and what needs separate quotation. Sample guidance is 5–7 days after brief review, with timing confirmed for the actual project.",
+    "description": "Compare order minimums for finished stock, underwear made with stocked materials and original designs. See when sizes and colours can be mixed.",
+    "updatedAt": "2026-12-09",
+    "intro": "Finished stock orders start at 100–120 pieces and can mix available sizes and colours. When garments are made with stocked fabric and trims, the minimum is 100–120 pieces per style in a single colour and size. Original designs are quoted after the fabric and trim minimums have been checked. Send the model, quantity and requested assortment to confirm availability and timing.",
     "models": [
       "DYS201",
       "DYS224"
@@ -86,22 +86,90 @@
     "migratedFrom": "120-pcs-moq-underwear-manufacturer",
     "focus": [
       {
-        "title": "Count by style before counting by colour",
-        "text": "For a trial assortment, suppose you choose the DYS201 cotton-stretch bikini and the DYS224 combed-cotton thong. If both start at the catalogue reference of 120 pieces per style, that is 240 garments. Three colours in four sizes for each of two styles give 24 SKU combinations. The table shows one possible allocation for each style. The colours are placeholders. Ask the factory to confirm the available colours, the size split and any minimum by colour or fabric before placing an order.",
+        "id": "order-routes",
+        "title": "Which minimum applies to your order?",
+        "text": "Tell the sales team whether the garments already exist or need to be made. Include any branded packaging in the same request.",
         "rows": [
-          ["Proposed split per style", "S", "M", "L", "XL", "Total"],
-          ["Colour A", "8", "12", "12", "8", "40"],
-          ["Colour B", "8", "12", "12", "8", "40"],
-          ["Colour C", "8", "12", "12", "8", "40"],
-          ["Total for one style", "24", "36", "36", "24", "120"]
+          [
+            "Order route",
+            "Starting quantity",
+            "Size and colour allocation"
+          ],
+          [
+            "Buy finished stock",
+            "100–120 pieces",
+            "Mix available sizes and colours. Confirm current stock."
+          ],
+          [
+            "Make a style with stocked fabric and trims",
+            "100–120 pieces per style",
+            "One colour and one size per run. Specify both in the quote request."
+          ],
+          [
+            "Develop your own design",
+            "Quoted per design",
+            "Fabric and trim minimums determine the feasible allocation."
+          ]
+        ]
+      },
+      {
+        "title": "Build a size and colour grid for ready stock",
+        "text": "This example is a proposed ready-stock assortment of 120 DYS201 units. Enter the actual colours, then confirm the available units in each size. For production using stocked materials, request one colour and one size per run.",
+        "rows": [
+          [
+            "Proposed split per style",
+            "S",
+            "M",
+            "L",
+            "XL",
+            "Total"
+          ],
+          [
+            "Colour A",
+            "8",
+            "12",
+            "12",
+            "8",
+            "40"
+          ],
+          [
+            "Colour B",
+            "8",
+            "12",
+            "12",
+            "8",
+            "40"
+          ],
+          [
+            "Colour C",
+            "8",
+            "12",
+            "12",
+            "8",
+            "40"
+          ],
+          [
+            "Total for one style",
+            "24",
+            "36",
+            "36",
+            "24",
+            "120"
+          ]
         ]
       },
       {
         "title": "Identify the component that sets the practical minimum",
-        "text": "State whether you want a catalogue garment with standard packing, a catalogue garment with your branding, or a new development. For a quote on the same 240 garments, ask for a separate line for each custom care label, waistband and printed pack. Confirm whether the minimum applies per artwork, colour or pack size. Record the quantity to buy, the quantity used and the remaining balance. Ask who pays for and holds any surplus. If a component exceeds your trial budget, ask which available label or packing options suit the same sample.",
+        "text": "State whether you want a catalogue garment with standard packing, a catalogue garment with your branding, or a new development. For a quote on the same 120 garments, ask for a separate line for each custom care label, waistband and printed pack. Confirm whether the minimum applies per artwork, colour or pack size. Record the quantity to buy, the quantity used and the remaining balance. Ask who pays for and holds any surplus. If a component exceeds your trial budget, ask which available label or packing options suit the same sample.",
         "references": [
-          ["Compare quotes on the same style and quantity", "/resources/accurate-underwear-yoga-wear-manufacturing-quote"],
-          ["Check the full cost per sellable garment", "/resources/unit-cost-custom-underwear-manufacturing#cost-calculator"]
+          [
+            "Compare quotes on the same style and quantity",
+            "/resources/accurate-underwear-yoga-wear-manufacturing-quote"
+          ],
+          [
+            "Check the full cost per sellable garment",
+            "/resources/unit-cost-custom-underwear-manufacturing#cost-calculator"
+          ]
         ]
       },
       {
@@ -110,8 +178,8 @@
       }
     ],
     "specificFaq": [
-      "Can the order be lower than 120 pieces per style?",
-      "The published catalogue reference is 120 pieces per style. Ask the team to assess a different quantity; this page does not promise acceptance below that reference or apply it to every custom component."
+      "Can I mix sizes and colours in a small order?",
+      "Finished stock orders start at 100–120 pieces and can mix available sizes and colours. When garments are made with stocked fabric and trims, the minimum is 100–120 pieces per style in a single colour and size. Original designs are quoted after the fabric and trim minimums have been checked."
     ]
   },
   {

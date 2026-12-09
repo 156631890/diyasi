@@ -18,7 +18,7 @@ import ContentFaq from "@/components/ContentFaq";
 import buyerNotes from "@/data/product-buyer-notes.json";
 
 import { productBuyingGuide } from "@/lib/buyer-guidance";
-import { productSourceEvidence } from "@/lib/product-source-evidence";
+import { finishedGarmentSpecs, productSourceEvidence } from "@/lib/product-source-evidence";
 import {
   catalogProducts,
   getCatalogProductById,
@@ -71,6 +71,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
   const p = await getCatalogProductById(productId);
   if (!p) notFound();
   const sourceEvidence = productSourceEvidence[p.model_number];
+  const garmentSpec = finishedGarmentSpecs[p.model_number];
   const notes = buyerNotes[p.model_number as keyof typeof buyerNotes];
   const comparison = catalogProducts.find((product) => product.model_number === notes.compareModel)!;
   const guide = productBuyingGuide(p);
@@ -83,10 +84,11 @@ export default async function ProductPage({ params, searchParams }: Props) {
   const facts = [
     ["Style number", p.model_number],
     ["Composition", p.fabric],
+    ...(garmentSpec?.bodyWeightGsm ? [["Body fabric weight (factory reference)", `${garmentSpec.bodyWeightGsm} g/m²`]] : []),
     ["Silhouette", p.fit + " · " + p.rise],
     ["Size range", p.size],
     ["Colors", p.color],
-    ["Starting quantity", p.moq],
+    ["Catalogue quantity reference", p.moq],
     ["Sampling", p.sample_time],
     ["Bulk production", p.production_time],
   ];
@@ -156,7 +158,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
               <dd>{p.material_label}</dd>
             </div>
             <div>
-              <dt>The starting point</dt>
+              <dt>Catalogue quantity reference</dt>
               <dd>{p.moq}</dd>
             </div>
           </dl>
@@ -184,6 +186,26 @@ export default async function ProductPage({ params, searchParams }: Props) {
                 ))}
               </dl>
             </details>
+            {garmentSpec && (
+              <details open>
+                <summary>Finished garment measurements for {p.model_number}</summary>
+                <p>Measure across the garment laid flat. Waist and hip are widths in centimetres. Compare them with a sample in the same size.</p>
+                <div className="d-source-size-scroll">
+                  <table>
+                    <caption>{p.model_number} factory size sheet · cm</caption>
+                    <thead><tr>
+                      <th scope="col">Size</th><th scope="col">Flat waist</th>
+                      <th scope="col">Flat hip</th><th scope="col">Side seam</th>
+                      <th scope="col">Rise</th>
+                    </tr></thead>
+                    <tbody>{garmentSpec.rows.map(([size, waist, hip, side, rise]) => (
+                      <tr key={size}><th scope="row">{size}</th><td>{waist}</td><td>{hip}</td><td>{side}</td><td>{rise}</td></tr>
+                    ))}</tbody>
+                  </table>
+                </div>
+                <p>{garmentSpec.note}</p>
+              </details>
+            )}
             <details>
               <summary>Size guide for {p.model_number}</summary>
               <p>

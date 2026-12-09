@@ -14,6 +14,7 @@ export default function ProductPricing({ product, locale = "en", detailed = fals
     <div className={s.moq}>{copy.moq}: <strong>{product.moq_pieces}</strong> {copy.perStyle}</div>
     {detailed && <>
       <PricingNote locale={locale} />
+      {locale === "en" && <p className={s.note}><a href="/manufacturers/low-moq-underwear-manufacturer">Compare minimums for ready stock, production with stocked materials and custom designs.</a></p>}
       <p className={s.source}><a href={product.source_urls[0]} target="_blank" rel="noopener noreferrer">{copy.source}</a>: <time dateTime={product.price_checked_at}>{product.price_checked_at}</time>.</p>
     </>}
   </div>;

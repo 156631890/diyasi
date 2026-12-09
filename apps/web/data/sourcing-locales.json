@@ -94,8 +94,8 @@
       ],
       "low-moq-underwear-manufacturer": [
         "Fabricante de ropa interior con pedido mínimo bajo",
-        "Prepare una prueba de ropa interior desde la referencia de 120 unidades por modelo y confirme tallas, colores y componentes.",
-        "Un pedido pequeño resulta útil cuando permite probar una propuesta clara sin multiplicar variantes. DIYASI publica una referencia de 120 unidades por modelo de ropa interior; no es una autorización para repartirlas entre cualquier colección. Prepare una tabla por modelo, talla y color. Si cuatro tallas compartieran 120 unidades por igual, serían 30 por talla, pero ese cálculo no confirma una distribución aceptada. Pregunte por materiales disponibles y mínimos de etiquetas o cajas. Valore el desembolso total, incluidas muestras y transporte, antes de decidir si el mínimo se ajusta a su negocio."
+        "Consulte los mínimos de las prendas en stock, la fabricación con materiales disponibles y los diseños propios.",
+        "Para prendas terminadas en stock, el mínimo es de 100 a 120 unidades y se pueden combinar las tallas y colores disponibles. Para fabricar con tejidos y accesorios en stock, se requieren de 100 a 120 unidades por modelo, en un solo color y una sola talla. Para un diseño propio, se cotiza después de comprobar los mínimos de tejidos y accesorios."
       ],
       "custom-underwear-manufacturer": [
         "Fabricante de ropa interior personalizada",
@@ -204,8 +204,8 @@
       ],
       "low-moq-underwear-manufacturer": [
         "Sous-vêtements : fabricant à faible minimum",
-        "Évaluez une petite série à partir du repère de 120 pièces par modèle, avec répartition et accessoires à confirmer.",
-        "Une petite série doit permettre d’apprendre sans multiplier les références difficiles à gérer. DIYASI publie un seuil de catalogue de 120 pièces par modèle, et non pour un mélange libre de collections. Présentez une répartition par taille et coloris. À titre de calcul seulement, 120 pièces réparties également entre quatre tailles donneraient 30 pièces par taille ; ce n’est pas une allocation validée. Comparez le budget total, échantillons et transport compris. Des matières disponibles et un conditionnement simple peuvent être des pistes à étudier, sans garantie d’acceptation d’un minimum inférieur."
+        "Comparez les minimums pour les articles en stock, la confection avec matières disponibles et vos propres modèles.",
+        "Pour les articles finis en stock, le minimum est de 100 à 120 pièces et vous pouvez assortir les tailles et coloris disponibles. Pour une confection avec tissus et fournitures en stock, comptez 100 à 120 pièces par modèle, dans une seule taille et un seul coloris. Pour votre propre création, le devis dépend des minimums des tissus et fournitures."
       ],
       "custom-underwear-manufacturer": [
         "Fabricant de sous-vêtements personnalisés",
@@ -334,8 +334,8 @@
       ],
       "low-moq-underwear-manufacturer": [
         "Unterwäsche mit kleiner Mindestmenge",
-        "Prüfen Sie eine kleine Serie anhand der Katalogreferenz von 120 Stück je Modell und einer bestätigten Größen- und Farbaufteilung.",
-        "Eine kleine Unterwäscheserie sollte eine klare Produktidee testen, ohne zu viele Varianten zu erzeugen. DIYASI nennt im Katalog 120 Stück je Modell, nicht als frei verteilbare Gesamtmenge über mehrere Designs. Legen Sie eine Tabelle nach Größe und Farbe vor. Rein rechnerisch wären 120 Stück bei vier gleich verteilten Größen jeweils 30 Stück; damit ist noch keine Fertigungsaufteilung bestätigt. Berücksichtigen Sie Muster, Zubehör und Transport im Gesamtbudget. Verfügbare Materialien oder einfachere Verpackung sind mögliche Gesprächsthemen, aber keine Zusage für eine niedrigere Mindestmenge."
+        "Vergleichen Sie die Mindestmengen für Lagerware, Fertigung aus Lagermaterial und eigene Entwürfe.",
+        "Bei fertiger Lagerware beträgt die Mindestmenge 100 bis 120 Stück. Verfügbare Größen und Farben lassen sich kombinieren. Bei Fertigung aus vorrätigen Stoffen und Zutaten sind es 100 bis 120 Stück je Modell in einer Farbe und einer Größe. Für eigene Entwürfe prüfen wir vor dem Angebot die Mindestmengen der Stoffe und Zutaten."
       ],
       "custom-underwear-manufacturer": [
         "Individuelle Unterwäsche herstellen lassen",
@@ -464,8 +464,8 @@
       ],
       "low-moq-underwear-manufacturer": [
         "Produttore di intimo con minimo d’ordine ridotto",
-        "Valuta una piccola serie partendo dal riferimento di 120 pezzi per modello, con taglie, colori e accessori da confermare.",
-        "Una piccola serie dovrebbe verificare una proposta chiara senza moltiplicare varianti difficili da gestire. DIYASI pubblica un riferimento di 120 pezzi per modello, non una quantità liberamente distribuibile fra più design. Presenta una tabella per taglia e colore. Come semplice calcolo, 120 pezzi divisi equamente fra quattro taglie darebbero 30 pezzi per taglia; non è una ripartizione già accettata. Considera campioni, componenti e trasporto nel budget complessivo. Materiali disponibili e confezioni semplici sono alternative da discutere, senza presumere che consentano automaticamente un minimo inferiore."
+        "Confronta i minimi per capi pronti, produzione con materiali disponibili e modelli originali.",
+        "Per i capi pronti a magazzino il minimo è di 100–120 pezzi e si possono abbinare taglie e colori disponibili. Per la produzione con tessuti e accessori a magazzino servono 100–120 pezzi per modello, in un solo colore e una sola taglia. Per un disegno originale il preventivo segue la verifica dei minimi di tessuti e accessori."
       ],
       "custom-underwear-manufacturer": [
         "Produttore di intimo personalizzato",

@@ -3,9 +3,9 @@ export const moqRoutes = [
     id: "ready-stock",
     title: "Existing style",
     label: "Catalogue style quantity",
-    value: "Most listed styles: 120 pieces, subject to confirmation",
+    value: "Ready stock: 100–120 pieces",
     summary:
-      "Review the specific style's available sizes, colors and stock before ordering.",
+      "Mix available sizes and colours from finished stock. Confirm the assortment in writing.",
   },
   {
     id: "private-label",
@@ -13,7 +13,7 @@ export const moqRoutes = [
     label: "Private label quantity",
     value: "Confirmed against labels, waistband and packaging",
     summary:
-      "Choose an existing fit and review the minimums for your branding components.",
+      "When the factory makes garments with stocked fabric and trims, allow 100–120 pieces per style in one colour and size. Branding components may have separate minimums.",
   },
   {
     id: "custom-color",

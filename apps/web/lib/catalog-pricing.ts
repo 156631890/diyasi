@@ -5,17 +5,17 @@ export type CataloguePricing = Pick<CatalogProduct, "price_from" | "price_curren
 
 export const pricingCopy = {
   en: {
-    label: "Reference price", unit: "/ piece", moq: "MOQ", perStyle: "pieces / style",
+    label: "Reference price", unit: "/ piece", moq: "Catalogue MOQ", perStyle: "pieces / style",
     terms: "Reference catalogue prices. Confirm the final unit price, size/color mix, custom labels and packaging, sample charges, shipping and taxes in your written quotation.",
     source: "Manufacturer price checked", quote: "Final quotation required.",
   },
   es: {
-    label: "Precio de referencia", unit: "/ unidad", moq: "Pedido mínimo", perStyle: "unidades / modelo",
+    label: "Precio de referencia", unit: "/ unidad", moq: "Mínimo de catálogo", perStyle: "unidades / modelo",
     terms: "Precios de referencia del catálogo. Confirme en la cotización escrita el precio final por unidad, la combinación de tallas y colores, las etiquetas y el empaque personalizados, las muestras, el envío y los impuestos.",
     source: "Precio del fabricante verificado", quote: "Sujeto a cotización final.",
   },
   ru: {
-    label: "Ориентировочная цена", unit: "/ шт.", moq: "Мин. заказ", perStyle: "шт. / модель",
+    label: "Ориентировочная цена", unit: "/ шт.", moq: "Минимум по каталогу", perStyle: "шт. / модель",
     terms: "Ориентировочные цены каталога. Подтвердите в письменном коммерческом предложении окончательную цену за единицу, сочетание размеров и цветов, индивидуальные этикетки и упаковку, стоимость образцов, доставки и налоги.",
     source: "Цена производителя проверена", quote: "Требуется окончательный расчёт.",
   },

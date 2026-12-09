@@ -117,7 +117,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     imageAlt: "DIYASI factory premises in Yiwu",
     introTitle: "Underwear manufacturing in Yiwu since 2003.",
     intro:
-      "YiWu DiYaSi Dress Co., Ltd. is based in Fotang, Yiwu, China. Established in 2003, DIYASI makes underwear, loungewear and knitted activewear for brands and wholesale buyers. This site presents our reviewed underwear collection, with model-specific details to help you plan sampling.",
+      "YiWu DiYaSi Dress Co., Ltd. is based in Fotang, Yiwu, China. The business licence copy dated 26 May 2023 records 27 October 2003 as the incorporation date of 义乌迪亚斯服饰有限公司. DIYASI makes underwear, loungewear and knitted activewear for brands and wholesale buyers. This site presents our reviewed underwear collection, with model-specific details to help you plan sampling.",
     sections: [
       {
         title: "Scale & flexibility",
