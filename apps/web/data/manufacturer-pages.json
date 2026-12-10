@@ -5,8 +5,8 @@
     "title": "Private Label Underwear Manufacturer in China",
     "h1": "Private Label Underwear Manufacturer",
     "description": "Source private-label underwear from DIYASI in Yiwu, China. Start with catalogue styles, then confirm labels, packaging, samples and order-specific minimums.",
-    "updatedAt": "2026-11-26",
-    "intro": "DIYASI is a private label underwear manufacturer in Yiwu, China, working from existing underwear models or a development brief agreed with the buyer. The current catalogue reference is 120 pieces per style, with mixed sizes and colours subject to confirmation. That garment quantity does not automatically cover custom elastic, printed packaging or a new fabric. Start by identifying the base model, what your brand needs to change, and who approves each component. This page separates those decisions so a familiar catalogue design can become a documented branded product, with a physical sample and written quotation before production.",
+    "updatedAt": "2026-12-10",
+    "intro": "DIYASI is a private label underwear manufacturer in Yiwu, China, working from existing underwear models or a development brief agreed with the buyer. Finished stock starts at 100–120 pieces with available sizes and colours mixed. For garments made using stocked materials, the starting quantity is 100–120 pieces per style in one size and colour. That garment quantity does not automatically cover custom elastic, printed packaging or a new fabric. Start by identifying the base model, what your brand needs to change, and who approves each component. This page separates those decisions so a familiar catalogue design can become a documented branded product, with a physical sample and written quotation before production.",
     "models": [
       "DYS201",
       "LS006"
@@ -26,14 +26,36 @@
         "title": "Choose a route for your first private-label order",
         "text": "Use DYS201, a low-rise cotton-stretch bikini, or LS006, a lace-trim Brazilian brief, as a starting reference. Tell us what to keep and what to change. A catalogue sample gives you the original fit and construction. A branded sample shows how your approved logo, labels or packaging work with the selected style. If you need a different fit or fabric, send those changes as a development brief.",
         "rows": [
-          ["First-order route", "Send with your brief", "Confirm before production"],
-          ["Keep the catalogue garment", "DYS201 or LS006, destination, quantity by size and colour", "Approved catalogue fit and size chart, confirmed allocation and written garment quote"],
-          ["Add a label or change the pack", "Base model, logo and placement, care-label copy, pack dimensions and barcode artwork if used", "Branding proof and a physical packed sample. Ask for the minimum, setup charge and balance for each component."],
-          ["Change fit, fabric or construction", "Base model or tech pack, target measurements, body and trim fabrics, and marked changes", "Development sample and dated measurement sheet. Confirm the new minimum, sample fee and schedule in writing."]
+          [
+            "First-order route",
+            "Send with your brief",
+            "Confirm before production"
+          ],
+          [
+            "Keep the catalogue garment",
+            "DYS201 or LS006, destination, quantity by size and colour",
+            "Approved catalogue fit and size chart, confirmed allocation and written garment quote"
+          ],
+          [
+            "Add a label or change the pack",
+            "Base model, logo and placement, care-label copy, pack dimensions and barcode artwork if used",
+            "Branding proof and a physical packed sample. Ask for the minimum, setup charge and balance for each component."
+          ],
+          [
+            "Change fit, fabric or construction",
+            "Base model or tech pack, target measurements, body and trim fabrics, and marked changes",
+            "Development sample and dated measurement sheet. Confirm the new minimum, sample fee and schedule in writing."
+          ]
         ],
         "references": [
-          ["Prepare a comparable first-order quotation", "/resources/accurate-underwear-yoga-wear-manufacturing-quote"],
-          ["Check which changes affect the minimum order", "/manufacturers/low-moq-underwear-manufacturer"]
+          [
+            "Prepare a comparable first-order quotation",
+            "/resources/accurate-underwear-yoga-wear-manufacturing-quote"
+          ],
+          [
+            "Check which changes affect the minimum order",
+            "/manufacturers/low-moq-underwear-manufacturer"
+          ]
         ]
       },
       {
@@ -48,9 +70,18 @@
         "title": "What to confirm before printing a U.S. underwear label",
         "text": "Start with the model, colour and approved sample revision. The LS006 catalogue lists a 95% cotton and 5% spandex body and a separate lace composition of 80% polyamide and 20% spandex. Use separate component entries so the responsible business can review the correct scope of each fibre claim. The FTC textile guide explains fibre, origin and business identification disclosures for covered products. Keep the basis for care instructions with the approved garment, including its actual trim and branding. The separate FTC Care Labeling Rule requires a reasonable basis for the regular care information disclosed. Use the DIYASI worksheet to record open fields before approving the artwork.",
         "references": [
-          ["FTC textile labelling guide", "https://www.ftc.gov/business-guidance/resources/threading-your-way-through-labeling-requirements-under-textile-wool-acts"],
-          ["FTC Care Labeling Rule", "https://www.ftc.gov/legal-library/browse/rules/care-labeling-textile-wearing-apparel-certain-piece-goods-text"],
-          ["DIYASI U.S. label evidence worksheet", "/news/us-underwear-label-evidence"]
+          [
+            "FTC textile labelling guide",
+            "https://www.ftc.gov/business-guidance/resources/threading-your-way-through-labeling-requirements-under-textile-wool-acts"
+          ],
+          [
+            "FTC Care Labeling Rule",
+            "https://www.ftc.gov/legal-library/browse/rules/care-labeling-textile-wearing-apparel-certain-piece-goods-text"
+          ],
+          [
+            "DIYASI U.S. label evidence worksheet",
+            "/news/us-underwear-label-evidence"
+          ]
         ]
       },
       {
@@ -69,7 +100,7 @@
     "title": "Low MOQ Underwear Manufacturer | Small Batches",
     "h1": "Low MOQ Underwear Manufacturer",
     "description": "Compare order minimums for finished stock, underwear made with stocked materials and original designs. See when sizes and colours can be mixed.",
-    "updatedAt": "2026-12-09",
+    "updatedAt": "2026-12-10",
     "intro": "Finished stock orders start at 100–120 pieces and can mix available sizes and colours. When garments are made with stocked fabric and trims, the minimum is 100–120 pieces per style in a single colour and size. Original designs are quoted after the fabric and trim minimums have been checked. Send the model, quantity and requested assortment to confirm availability and timing.",
     "models": [
       "DYS201",
@@ -218,7 +249,8 @@
     "specificFaq": [
       "Can you develop underwear from my own specification?",
       "Submit the technical specification, measurements, references, quantity and artwork for feasibility review. New patterns, materials and component changes require their own sample, minimum and schedule confirmation."
-    ]
+    ],
+    "updatedAt": "2026-12-10"
   },
   {
     "slug": "seamless-underwear-manufacturer",
@@ -254,10 +286,30 @@
         "title": "Compare three seamless styles with cotton gussets",
         "text": "DYS323, DYS302 and DYS314 each list an 80% polyamide and 20% spandex body and a 100% cotton gusset. Choose the coverage and join together. The bonded DYS323 is a Brazilian brief. If the brief calls for a stitched gusset, compare the lower-coverage DYS302 thong with the high-waist, full-coverage DYS314. The specifications below link to each model’s photographs and size chart.",
         "rows": [
-          ["Catalogue model", "Cut and coverage", "Gusset attachment", "Check on the sample"],
-          ["DYS323", "Low-rise Brazilian brief", "Bonded cotton gusset", "Inspect the bond ends for lifting after care and gentle stretch. Check the back edge under the intended clothing."],
-          ["DYS302", "Low-rise thong with split back panels", "Stitched cotton gusset", "Check whether the stitching bunches or rubs in the fitted size. Inspect the split back and waist edge."],
-          ["DYS314", "High-waist full brief", "Stitched cotton gusset", "Check the seam feel and leg edges when seated. Note whether the waist or leg edge rolls."]
+          [
+            "Catalogue model",
+            "Cut and coverage",
+            "Gusset attachment",
+            "Check on the sample"
+          ],
+          [
+            "DYS323",
+            "Low-rise Brazilian brief",
+            "Bonded cotton gusset",
+            "Inspect the bond ends for lifting after care and gentle stretch. Check the back edge under the intended clothing."
+          ],
+          [
+            "DYS302",
+            "Low-rise thong with split back panels",
+            "Stitched cotton gusset",
+            "Check whether the stitching bunches or rubs in the fitted size. Inspect the split back and waist edge."
+          ],
+          [
+            "DYS314",
+            "High-waist full brief",
+            "Stitched cotton gusset",
+            "Check the seam feel and leg edges when seated. Note whether the waist or leg edge rolls."
+          ]
         ]
       }
     ],
@@ -302,8 +354,9 @@
     ],
     "specificFaq": [
       "Can men's sizes and colours be mixed?",
-      "Propose a size-by-colour allocation for each selected model. The catalogue reference is 120 pieces per style; available combinations and separate custom-component minimums require written confirmation."
-    ]
+      "Finished stock starts at 100–120 pieces and can mix available colours and sizes. Production from stocked materials starts at 100–120 pieces per style in one size and colour. For a new design, send the fabric, waistband and size split for a project-specific minimum."
+    ],
+    "updatedAt": "2026-12-10"
   },
   {
     "slug": "shapewear-manufacturer",

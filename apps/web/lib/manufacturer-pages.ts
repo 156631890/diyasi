@@ -7,7 +7,11 @@ import { finishedGarmentSpecs } from "./product-source-evidence";
 import { sampleAndLeadTimes } from "./site-info";
 
 export type ManufacturerPage = {slug:string;keyword:string;title:string;h1:string;description:string;intro:string;models:string[];resources:string[];relatedManufacturers:string[];migratedFrom?:string;assessmentOnly?:boolean;updatedAt?:string;focus:{id?:string;title:string;text:string;rows?:string[][];references?:string[][]}[];specificFaq:string[]};
-export const manufacturerPages: ManufacturerPage[] = source;
+const releasedPages: ManufacturerPage[] = source.filter(page => !page.assessmentOnly);
+const releasedSlugs = new Set(releasedPages.map(page => page.slug));
+export const manufacturerPages: ManufacturerPage[] = releasedPages.map(page => ({
+  ...page, relatedManufacturers: page.relatedManufacturers.filter(slug => releasedSlugs.has(slug)),
+}));
 export const manufacturerPath = (slug: string) => `/manufacturers/${slug}`;
 export const sourcingUpdatedAt = "2026-11-17";
 export const resourceMigrations: Record<string, string> = {

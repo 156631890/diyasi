@@ -1,3 +1,4 @@
+import ArticleSourcingLink from "@/components/ArticleSourcingLink";
 import LandedCostCalculator from "@/components/LandedCostCalculator";
 import ModelSizeReference from "@/components/ModelSizeReference";
 import ProcurementWorksheet from "@/components/ProcurementWorksheet";
@@ -168,7 +169,7 @@ export default async function ResourceDetailPage({ params }: Props) {
           {a.sections.map((s, i) => (
             <section key={s.title} id={"section-" + (i + 1)}>
               <h2>{s.title}</h2>
-              <p>{s.text}</p>
+              <p>{s.text}</p>{i === 0 && <ArticleSourcingLink slug={a.slug} />}
               {s.references?.map(([label, href]) => (
                 <p key={href}><a href={href} className="d-text-link">{label}</a></p>
               ))}

@@ -10,8 +10,8 @@ export default function SiteFooter({ initialLang }: { initialLang: SiteLang | "r
   const labels: Record<string, string> = {
     Sourcing: "Compras", Manufacturers: "Fabricantes", "Buying guides": "Guías de compra",
     "Buying questions": "Preguntas de compra",
-    "Shapewear feasibility": "Viabilidad de prendas moldeadoras",
-    "Swimwear feasibility": "Viabilidad de trajes de baño",
+    "Wholesale lingerie": "Lencería al por mayor",
+    "Private-label lingerie": "Lencería de marca propia",
     "The collections": "Las colecciones",
     "Women's underwear": "Ropa interior femenina",
     "Cotton essentials": "Básicos de algodón",
@@ -38,8 +38,8 @@ export default function SiteFooter({ initialLang }: { initialLang: SiteLang | "r
     "Company": "Компания",
     "Samples & quotes": "Образцы и расчет",
     "Buying questions": "Вопросы о закупке",
-    "Shapewear feasibility": "Разработка корректирующего белья",
-    "Swimwear feasibility": "Разработка купальников",
+    "Wholesale lingerie": "Оптовые поставки белья",
+    "Private-label lingerie": "Бельё под своей маркой",
   });
   const groups = [
     {
@@ -48,8 +48,8 @@ export default function SiteFooter({ initialLang }: { initialLang: SiteLang | "r
         ["Manufacturers", "/manufacturers"],
         ["Buying guides", "/guides"],
         ["Buying questions", "/buying-questions"],
-        ["Shapewear feasibility", "/manufacturers/shapewear-manufacturer"],
-        ["Swimwear feasibility", "/manufacturers/swimwear-manufacturer"],
+        ["Wholesale lingerie", "/manufacturers/lingerie-supplier"],
+        ["Private-label lingerie", "/manufacturers/private-label-lingerie"],
       ],
     },
     {

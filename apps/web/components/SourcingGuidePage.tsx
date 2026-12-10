@@ -1,3 +1,4 @@
+import ArticleSourcingLink from "@/components/ArticleSourcingLink";
 import Link from "next/link";
 import JsonLd from "./JsonLd";
 import { SourcingTable } from "./ManufacturerPageTemplate";
@@ -15,7 +16,7 @@ export default function SourcingGuidePage({guide:g}:{guide:SourcingGuide}) {
   <JsonLd data={{"@context":"https://schema.org","@type":"FAQPage",mainEntity:g.faq.map(([q,a])=>({"@type":"Question",name:q,acceptedAnswer:{"@type":"Answer",text:a}}))}}/>
   <header className="d-article-head"><nav className="d-breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/guides">Buying guides</Link></nav><p className="d-eyebrow">Practical sourcing decisions</p><h1>{g.title}</h1><p>{g.description}</p><p className="d-fineprint">By <Link href="/about">DIYASI</Link> · <time dateTime={guideDate}>31 October 2026</time>{updated!==guideDate && <> · Updated <time dateTime={updated}>17 November 2026</time></>}</p></header>
   <div className="d-article-layout"><aside className="d-article-aside"><p className="d-eyebrow">In this guide</p><nav>{g.sections.map((s,i)=><a key={s.title} href={`#step-${i}`}>{s.title}</a>)}</nav><Link href={`/contact?from=${encodeURIComponent(path)}#quote-form`}>Discuss a specific brief</Link></aside>
-  <article className="d-article-body"><p className="d-article-answer">{g.answer}</p>{g.sections.map((s,i)=><section key={s.title} id={`step-${i}`}><h2>{s.title}</h2><p>{s.text}</p></section>)}
+  <article className="d-article-body"><p className="d-article-answer">{g.answer}</p>{g.sections.map((s,i)=><section key={s.title} id={`step-${i}`}><h2>{s.title}</h2><p>{s.text}</p>{i === 0 && <ArticleSourcingLink slug={g.slug} />}</section>)}
   <section><h2>Decision worksheet</h2><SourcingTable rows={g.rows} label={`${g.title} worksheet`}/></section>
   {g.slug==="underwear-manufacturing-cost" && <p><Link href="/resources/unit-cost-custom-underwear-manufacturing#cost-calculator">Have a quotation? Calculate and export landed unit cost</Link></p>}
   {g.slug==="underwear-moq-explained" && <p><Link href="/resources/private-label-underwear-moq-guide#moq-allocation">Complete the per-model MOQ and component worksheet</Link></p>}

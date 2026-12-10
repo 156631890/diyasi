@@ -1,3 +1,4 @@
+import { formatCataloguePrice } from "@/lib/catalog-pricing";
 import ProductCard from "./ProductCard";
 import ResourceQuoteLink from "./ResourceQuoteLink";
 import { catalogProducts } from "@/lib/catalog-source";
@@ -14,9 +15,18 @@ export function SourcingTable({rows, label}:{rows:string[][]; label:string}) {
   return <div className="d-table-scroll" tabIndex={0} role="region" aria-label={label}><table><thead><tr>{rows[0].map((cell,i)=><th key={i} scope="col">{cell}</th>)}</tr></thead><tbody>{rows.slice(1).map((row,i)=><tr key={i}>{row.map((cell,j)=><td key={j}>{cell}</td>)}</tr>)}</tbody></table></div>;
 }
 
+const briefFiles: Record<string, string> = {
+  "low-moq-underwear-manufacturer": "/downloads/low-moq-underwear-brief.csv",
+  "private-label-underwear-manufacturer": "/downloads/private-label-underwear-brief.csv",
+  "custom-underwear-manufacturer": "/downloads/custom-underwear-brief.csv",
+  "mens-underwear-manufacturer": "/downloads/mens-underwear-brief.csv"
+};
+
 export default function ManufacturerPageTemplate({page}:{page:ManufacturerPage}) {
   const path = manufacturerPath(page.slug);
   const models=manufacturerModels(page);
+  const brief = briefFiles[page.slug];
+  const examples = models.filter(model => formatCataloguePrice(model)).sort((a, b) => Number(a.price_from) - Number(b.price_from));
   const migrated=migratedArticle(page);
   const decision=manufacturerDecisions[page.slug];
   const updatedAt = page.updatedAt ?? sourcingUpdatedAt;
@@ -34,6 +44,19 @@ export default function ManufacturerPageTemplate({page}:{page:ManufacturerPage})
     <div className="d-article-layout"><aside className="d-article-aside"><p className="d-eyebrow">Plan your order</p><nav aria-label="Page contents"><a href="#specifications">Specifications</a><a href="#decision-record">Approval checklist</a><a href="#production">Order workflow</a><a href="#questions">Questions</a></nav><Link className="d-text-link" href={`/contact?from=${encodeURIComponent(path)}#quote-form`}>Discuss your brief</Link></aside>
     <article className="d-article-body"><p className="d-article-answer">{page.intro}</p>
       {page.assessmentOnly && <p><strong>Capability requires confirmation.</strong> This page is a procurement assessment, not an offer of a verified production range for this category.</p>}
+      {brief && <section id="quote-reference">
+        <h2>Order quantities, unit prices and sample costs</h2>
+        {page.slug !== "low-moq-underwear-manufacturer" && <SourcingTable label="Minimum order by production method" rows={[
+          ["Order method", "Starting quantity", "How to allocate units"],
+          ["Finished stock", "100–120 pieces", "Mix available colours and sizes. Request the current stock grid."],
+          ["Production with stocked materials", "100–120 pieces per style", "One colour and one size per run."],
+          ["Original design", "Quoted after material review", "Send the size split, fabric and trim requirements."],
+        ]}/>}
+        {examples.length > 0 && <><p>Starting prices for the {examples.length} catalogue examples below range from <strong>{formatCataloguePrice(examples[0])} to {formatCataloguePrice(examples[examples.length - 1])} per piece</strong>. Select a model to check its materials and price source. New patterns, artwork, labels, packing and freight are quoted separately.</p>
+        <ul>{examples.map(model => <li key={model.slug}><Link href={"/products/" + model.slug}>{model.model_number} · {model.product_name}</Link>: from {formatCataloguePrice(model)} per piece, checked {model.price_checked_at}.</li>)}</ul></>}
+        <p>Allow 5–7 days for a catalogue sample after the brief and materials are confirmed. Ask for the sample fee, pattern or artwork setup, revisions and courier costs as separate lines. Confirm any credit against a bulk order in writing. The bulk production reference is 20–35 days, depending on quantity and customization. Transit is quoted separately.</p>
+        <a className="d-text-link" href={brief} download>Download the editable order brief (CSV)</a>
+      </section>}
       {models[0] && <figure className="d-article-photo"><Image src={models[0].image_url} alt={`${models[0].model_number}: original DIYASI catalogue style photograph`} width={800} height={800} sizes="(max-width:800px) 90vw,750px" loading="eager"/><figcaption>Actual catalogue style {models[0].model_number}; confirm the final specification on the approved sample.</figcaption></figure>}
       {page.focus.map((section) => (
         <section key={section.title} id={section.id}>

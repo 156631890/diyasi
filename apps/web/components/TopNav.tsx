@@ -24,7 +24,8 @@ export default function TopNav({ initialLang }: { initialLang: SiteLang | "ru" }
   const local = (path: string) => localeHref(locale, path) ?? path;
   const languages: Record<string, string> = { ...alternatesFor(pathname) };
   for (const lang of ["en", "es", "ru"] as const) {
-    languages[lang] ??= localeSwitchHref(lang, pathname) ?? (lang === "en" ? "/" : `/${lang}`);
+    const equivalent = localeSwitchHref(lang, pathname);
+    if (equivalent) languages[lang] ??= equivalent;
   }
   const currentLanguage = languagePrefix ?? (initialLang === "zh" ? "en" : locale);
   const customization = local("/oem-odm");
@@ -77,7 +78,7 @@ export default function TopNav({ initialLang }: { initialLang: SiteLang | "ru" }
           onClick={() => togglePanel("navigation")}>
           <Icon type={panel === "navigation" ? "close" : "menu"} />
         </button>
-        <Link className={s.logo} href={local("/")} aria-label={`DIYASI, ${t("Home", "Inicio", "Главная")}`} onClick={closePanels}>
+        <Link className={s.logo} href={languagePrefix ? `/${languagePrefix}` : "/"} aria-label={`DIYASI, ${t("Home", "Inicio", "Главная")}`} onClick={closePanels}>
           DIYASI<span>INTIMATES, THOUGHTFULLY MADE</span>
         </Link>
         <nav className={s.primary} id="d-main-nav" data-open={panel === "navigation"} aria-label={t("Main navigation", "Navegación principal", "Основная навигация")}>
@@ -95,6 +96,9 @@ export default function TopNav({ initialLang }: { initialLang: SiteLang | "ru" }
               {Object.entries(languages).filter(([lang]) => lang !== "x-default").map(([lang, href]) => (
                 <a key={lang} href={href} hrefLang={lang} lang={lang}>{languageNames[lang]}</a>
               ))}
+              {Object.keys(languages).length < 2 && Object.entries(languageNames).filter(([lang]) => lang !== currentLanguage).map(([lang, name]) =>
+                <a key={lang} href={lang === "en" ? "/" : `/${lang}`} lang={lang}>{name} · {t("Home", "Inicio", "Главная")}</a>
+              )}
             </div>
           </details>
           <button ref={searchButton} type="button" aria-label={t("Search styles", "Buscar modelos", "Поиск моделей")}

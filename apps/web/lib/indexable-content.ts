@@ -34,7 +34,7 @@ const staticPageDates: Readonly<Record<string, string>> = {
   "/products/seamless-underwear": "2026-12-02",
   "/oem-odm": "2026-12-07",
   "/resources": "2026-10-31",
-  "/about": "2026-12-07",
+  "/about": "2026-12-09",
   "/factory": "2026-12-07",
   "/fabrics": "2026-10-07",
   "/packaging": "2026-12-07",
@@ -201,7 +201,13 @@ export const indexableContent = {
     ...resourceEntries,
     ...newsEntries,
     ...productEntries,
-  ].map(entry=>contentRepairPaths.has(entry.path)?{...entry,lastModified:"2026-11-17"}:entry) as IndexableContentEntry[],
+  ].map(entry => {
+    const updated = /^(?:\/(?:news|guides|resources)\/|\/ru\/manufacturers\/)/.test(entry.path) ||
+      ["/", "/es", "/ru", "/fr", "/de", "/it", "/manufacturers"].includes(entry.path) ||
+      productEntries.some(product => product.path === entry.path);
+    if (updated) return { ...entry, lastModified: "2026-12-10" };
+    return contentRepairPaths.has(entry.path) ? { ...entry, lastModified: "2026-11-17" } : entry;
+  }) as IndexableContentEntry[],
   paths: [
     buyingQuestionsEntry,
     ...pageEntries,
