@@ -1,9 +1,11 @@
+import type { ExamplePart } from "@/components/ModelExample";
 import articles from "@/data/resource-articles.json";
 import { catalogProducts } from "./catalog-source";
 
 type ResourceSection = {
   title: string;
   text: string;
+  modelExample?: ExamplePart[];
   rows?: string[][];
   references?: string[][];
 };

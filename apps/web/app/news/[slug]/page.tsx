@@ -1,3 +1,4 @@
+import ModelExample from "@/components/ModelExample";
 import ArticleSourcingLink from "@/components/ArticleSourcingLink";
 import { ORGANIZATION_ID } from "@/lib/site-config";
 import RelatedManufacturers from "@/components/RelatedManufacturers";
@@ -102,6 +103,7 @@ export default async function NewsDetailPage({ params }: Props) {
             <section key={section.title} id={`section-${index + 1}`}>
               <h2>{section.title}</h2>
               {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}{index === 0 && <ArticleSourcingLink slug={article.slug} />}
+              {section.modelExample && <ModelExample parts={section.modelExample} />}
               {section.rows && <div className="d-table-scroll" tabIndex={0} role="region" aria-label={`${section.title} comparison`}>
                 <table>
                   <thead><tr>{section.rows[0].map((cell) => <th key={cell} scope="col">{cell}</th>)}</tr></thead>

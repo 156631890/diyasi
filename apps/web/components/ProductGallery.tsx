@@ -4,11 +4,13 @@ import { useState } from "react";
 export default function ProductGallery({
   productName,
   images,
+  imageLabels,
   emptyLabel = "No photograph available",
   compact = false,
 }: {
   productName: string;
   images: string[];
+  imageLabels?: string[];
   emptyLabel?: string;
   compact?: boolean;
 }) {
@@ -19,7 +21,7 @@ export default function ProductGallery({
       <div className="d-gallery-main">
         <Image
           src={images[selected]}
-          alt={`${productName} — photograph ${selected + 1} of ${images.length}`}
+          alt={imageLabels?.[selected] || `${productName}, photograph ${selected + 1} of ${images.length}`}
           fill
           priority={!compact}
           sizes={compact ? "(max-width: 700px) 85vw, 45vw" : "(max-width: 800px) 100vw, 52vw"}
@@ -31,7 +33,7 @@ export default function ProductGallery({
             type="button"
             key={image}
             onClick={() => setSelected(index)}
-            aria-label={`Show product photograph ${index + 1}`}
+            aria-label={imageLabels?.[index] || `Show product photograph ${index + 1}`}
             aria-pressed={index === selected}
           >
             <Image src={image} alt="" width={88} height={88} sizes={compact ? "56px" : "88px"} />

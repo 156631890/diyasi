@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { imageDescription } from "@/lib/catalog-images";
 import ProductPricing from "./ProductPricing";
 import Link from "next/link";
 import type { CatalogProduct } from "@/lib/catalog-source";
@@ -20,7 +21,7 @@ export default function ProductCard({
       >
         <Image
           src={product.image_url}
-          alt={`${product.product_name}, style ${product.model_number}, original product image`}
+          alt={imageDescription(product.image_url) ?? product.product_name}
           fill
           sizes="(max-width: 600px) 50vw, (max-width: 1000px) 33vw, 25vw"
           priority={priority}

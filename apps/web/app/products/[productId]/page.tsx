@@ -9,6 +9,7 @@ import CatalogPage, {
 } from "@/components/CatalogPage";
 import ProductCard from "@/components/ProductCard";
 import ProductPricing from "@/components/ProductPricing";
+import { imageDescription, productSearchImages } from "@/lib/catalog-images";
 import ProductGallery from "@/components/ProductGallery";
 import ProductInquiryForm from "@/components/ProductInquiryForm";
 import { SampleButton } from "@/components/SampleList";
@@ -51,7 +52,7 @@ export async function generateMetadata({
     title: { absolute: p.seo_title },
     openGraph: {
       ...meta.openGraph,
-      images: [{ url: absoluteUrl(p.image_url), alt: p.product_name }],
+      images: [{ url: absoluteUrl(p.image_url), alt: imageDescription(p.image_url) ?? p.product_name }],
     },
     twitter: {
       card: "summary_large_image",
@@ -81,6 +82,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
     .sort((a, b) => Number(b.fit === p.fit) - Number(a.fit === p.fit) || Number(b.rise === p.rise) - Number(a.rise === p.rise))
     .slice(0, 3);
   const related = [comparison, ...closest];
+  const searchImages = productSearchImages(p).map(absoluteUrl);
   const facts = [
     ["Style number", p.model_number],
     ["Composition", p.fabric],
@@ -95,7 +97,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
   return (
     <main id="main-content" className="d-detail">
       {/* Catalogue facts only: no invented transaction or review properties. */}
-      <JsonLd data={{"@context":"https://schema.org","@type":"Product","@id":absoluteUrl("/products/"+p.slug)+"#product",name:p.product_name,description:p.description,sku:p.model_number,material:p.fabric,color:p.color,size:p.size,image:p.gallery_images.map(absoluteUrl),brand:{"@type":"Brand",name:"DIYASI"},manufacturer:{"@id":ORGANIZATION_ID},url:absoluteUrl("/products/"+p.slug)}}/>
+      <JsonLd data={{"@context":"https://schema.org","@type":"Product","@id":absoluteUrl("/products/"+p.slug)+"#product",name:p.product_name,description:p.description,sku:p.model_number,material:p.fabric,color:p.color,size:p.size,image:searchImages,brand:{"@type":"Brand",name:"DIYASI"},manufacturer:{"@id":ORGANIZATION_ID},url:absoluteUrl("/products/"+p.slug)}}/>
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -111,7 +113,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
           inLanguage: "en",
           isPartOf: { "@id": WEBSITE_ID },
           publisher: { "@id": ORGANIZATION_ID },
-          image: p.gallery_images.map(absoluteUrl),
+          image: searchImages,
           primaryImageOfPage: {
             "@type": "ImageObject",
             url: absoluteUrl(p.image_url),
@@ -138,6 +140,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
         <ProductGallery
           productName={p.product_name}
           images={p.gallery_images}
+          imageLabels={p.gallery_images.map(path => imageDescription(path) ?? (path === p.size_chart_image ? `${p.model_number} manufacturer size chart` : ""))}
         />
         <div className="d-detail-copy">
           <p className="d-eyebrow">
@@ -187,7 +190,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
               </dl>
             </details>
             {garmentSpec && (
-              <details open>
+              <details open id="garment-measurements">
                 <summary>Finished garment measurements for {p.model_number}</summary>
                 <p>Measure across the garment laid flat. Waist and hip are widths in centimetres. Compare them with a sample in the same size.</p>
                 <div className="d-source-size-scroll">
@@ -283,7 +286,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
               <Image
                 key={src}
                 src={src}
-                alt={`${p.product_name} — source construction or detail photograph ${i + 1}`}
+                alt={imageDescription(src) ?? `${p.product_name}, detail photograph ${i + 1}`}
                 width={800}
                 height={800}
                 sizes="(max-width:700px) 100vw, 50vw"

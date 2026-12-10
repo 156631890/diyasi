@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { indexableContent } from "@/lib/indexable-content";
 import { canonicalUrl } from "@/lib/site-config";
 import { catalogProducts } from "@/lib/catalog-source";
+import { productSearchImages } from "@/lib/catalog-images";
 import { alternatesFor } from "@/lib/locale-routes";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -16,7 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: entry.changeFrequency,
       priority: entry.priority,
       ...(languages ? { alternates: { languages: Object.fromEntries(Object.entries(languages).map(([locale, path]) => [locale, canonicalUrl(path)])) } } : {}),
-      ...(product ? { images: product.gallery_images.map(path => canonicalUrl(path)) } : {}),
+      ...(product ? { images: productSearchImages(product).map(path => canonicalUrl(path)) } : {}),
     };
   });
 }

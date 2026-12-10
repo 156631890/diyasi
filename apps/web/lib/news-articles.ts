@@ -1,3 +1,4 @@
+import type { ExamplePart } from "@/components/ModelExample";
 import articles from "@/data/news-articles.json";
 import insights from "@/data/industry-insights.json";
 import buyerResearch from "@/data/buyer-research-articles.json";
@@ -21,7 +22,7 @@ type NewsSourceArticle = {
   insight?: boolean;
   dataScope?: string;
   downloads?: Array<{ label: string; href: string }>;
-  sections: Array<{ title: string; paragraphs: string[]; rows?: string[][]; sources?: Array<{ label: string; href: string }> }>;
+  sections: Array<{ title: string; paragraphs: string[]; modelExample?: ExamplePart[]; rows?: string[][]; sources?: Array<{ label: string; href: string }> }>;
   reading: Array<{ label: string; href: string }>;
   references?: Array<{ label: string; href: string }>;
   faq?: string[][];
