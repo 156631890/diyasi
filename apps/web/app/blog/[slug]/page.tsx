@@ -106,7 +106,7 @@ export default async function BlogDetailPage({ params }: Props) {
 
   const breadcrumbJsonLd = buildBreadcrumbJsonLd([
     { name: "Home", path: "/" },
-    { name: "Journal", path: "/blog" },
+    { name: "Journal", path: "/news" },
     { name: article.title, path: `/blog/${article.slug}` }
   ]);
 
@@ -145,7 +145,7 @@ export default async function BlogDetailPage({ params }: Props) {
       <article className="mt-10">
         <div className="prose prose-slate max-w-none whitespace-pre-wrap page-reference-body text-[#243450]">{article.body}</div>
         <div className="mt-10 flex flex-wrap gap-3">
-          <Link href="/blog" className="btn btn-soft">
+          <Link href="/news" className="btn btn-soft">
             {t.back}
           </Link>
           <Link href="/contact" className="btn btn-primary">
