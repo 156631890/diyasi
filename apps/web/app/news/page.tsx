@@ -8,7 +8,7 @@ import ContentFaq from "@/components/ContentFaq";
 
 export const metadata = buildMetadata({
   title: "Underwear Buying Notes: Fit, Fabrics and Industry Data",
-  description: "Explore underwear sourcing insights backed by industry data: materials, returns and EU textile rules, with model comparisons and practical buyer worksheets.",
+  description: "Read underwear buying notes on fit, textiles, returns and EU textile rules. Compare model evidence and use buyer worksheets to prepare a sample review.",
   path: "/news",
 });
 
@@ -52,7 +52,7 @@ export default function NewsPage() {
       </section>
       <section className="d-section d-news-list" aria-labelledby="latest-news-heading">
         <div className="d-section-heading">
-          <h2 id="latest-news-heading">Underwear fabrics, fit and sample approval notes</h2>
+          <h2 id="latest-news-heading">Underwear buying notes on fabrics, fit and sample approval</h2>
           <p className="d-fineprint">Company news · Collection notes · Buying notes</p>
         </div>
         {sourcingTopics.map(topic=><section key={topic.id} id={topic.id}><div className="d-section-heading"><h2>{topic.title}</h2><Link href={`/manufacturers/${topic.manufacturer}`} className="d-text-link">Related manufacturing route</Link></div><p>{topic.description}</p><div className="d-news-grid">

@@ -5,7 +5,7 @@ import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "DIYASI Return Policy for Underwear Samples and Bulk Orders",
   description:
-    "Read the return policy for sample orders, approved production, and issue handling at YiWu DiYaSi Dress CO., LTD.",
+    "Read the DIYASI return policy for underwear samples and approved production orders. Find out which photos, measurements and order details to send for review.",
   path: "/return-policy"
 });
 

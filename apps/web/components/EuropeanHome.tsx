@@ -6,7 +6,7 @@ import { buildMetadata } from "@/lib/seo";
 const copy = {
   "fr": [
     "Fabricant de sous-vêtements en Chine, à Yiwu",
-    "DIYASI fabrique des culottes en coton, des modèles sans coutures et des sous-vêtements pour hommes. Choisissez un modèle du catalogue ou préparez un cahier des charges pour votre marque.",
+    "DIYASI est un fabricant de sous-vêtements en Chine. Comparez les culottes en coton, les modèles sans coutures et les sous-vêtements pour hommes. Choisissez un modèle du catalogue ou préparez un cahier des charges pour votre marque.",
     "Préparer une commande",
     "Les articles disponibles en stock se commandent à partir de 100 à 120 pièces. Vous pouvez combiner les tailles et les coloris disponibles. Pour une fabrication avec des matières en stock, comptez 100 à 120 pièces par modèle, dans une seule taille et un seul coloris.",
     "Consulter le catalogue (anglais)",
@@ -15,7 +15,7 @@ const copy = {
   ],
   "de": [
     "Unterwäschehersteller in China, Standort Yiwu",
-    "DIYASI fertigt Baumwollslips, nahtlose Unterwäsche und Herrenunterwäsche. Wählen Sie ein Katalogmodell oder beschreiben Sie Schnitt, Stoff und Ausstattung für Ihre Eigenmarke.",
+    "DIYASI fertigt Unterwäsche in China. Als Hersteller in Yiwu bieten wir Baumwollslips, nahtlose Modelle und Herrenunterwäsche an. Wählen Sie ein Katalogmodell oder beschreiben Sie Schnitt, Stoff und Ausstattung für Ihre Eigenmarke.",
     "Eine Bestellung vorbereiten",
     "Bei fertiger Lagerware liegt die Mindestmenge bei 100 bis 120 Stück. Verfügbare Größen und Farben lassen sich kombinieren. Bei Fertigung aus vorhandenen Materialien gelten 100 bis 120 Stück je Modell in einer Farbe und einer Größe.",
     "Zum Produktkatalog (Englisch)",
@@ -24,7 +24,7 @@ const copy = {
   ],
   "it": [
     "Produttore di intimo in Cina, a Yiwu",
-    "DIYASI produce slip in cotone, intimo senza cuciture e intimo da uomo. Scegli un modello a catalogo oppure prepara le specifiche per la tua linea a marchio privato.",
+    "DIYASI è un produttore di intimo in Cina. Confronta slip in cotone, intimo senza cuciture e modelli da uomo. Scegli un modello a catalogo oppure prepara le specifiche per la tua linea a marchio privato.",
     "Preparare un ordine",
     "Per i capi pronti a magazzino il minimo è di 100–120 pezzi, con possibilità di abbinare taglie e colori disponibili. Per produrre con tessuti e accessori a magazzino servono 100–120 pezzi per modello, in una sola taglia e un solo colore.",
     "Consulta il catalogo (inglese)",
