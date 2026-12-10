@@ -235,7 +235,7 @@ export default function CatalogPage({
         </form>
         {visible.length ? (
           <div className="d-product-grid">
-            <h2 className="sr-only">Available underwear styles</h2>
+            <h2 className="sr-only">{title} models available for comparison</h2>
             {visible.map((p, i) => (
               <ProductCard key={p.slug} product={p} priority={i < 4} />
             ))}
@@ -310,7 +310,7 @@ export default function CatalogPage({
           links: [moqGuide, sampleGuide, keywordLink("/factory"), keywordLink("/manufacturers/low-moq-underwear-manufacturer"), keywordLink("/resources/yiwu-underwear-manufacturer")],
         }} />}
         <section className="d-catalog-note">
-          <h2>A style is only the beginning.</h2>
+          <h2>Request a catalogue sample and quote</h2>
           <p>
             Choose the fit and fabric that feel right for your collection. We’ll
             help you confirm samples, branding, quantity and packaging before

@@ -460,17 +460,17 @@
   },
   {
     "slug": "underwear-manufacturer-for-startup-brands",
-    "title": "First Underwear Order: RFQ Checklist for Startup Brands",
+    "title": "Underwear Manufacturer for Startup Brands: First RFQ Checklist",
     "category": "Private label sourcing",
     "publishedAt": "2026-10-07",
-    "updatedAt": "2026-11-17",
-    "desc": "Turn a selected underwear range into a first-order RFQ. Record model references, size and colour quantities, sample decisions, exclusions and approval ownership.",
+    "updatedAt": "2026-12-10",
+    "desc": "Choose an underwear manufacturer for startup brands with a comparable first-order brief. Specify a sample, quantity split, branding and approval steps.",
     "models": [
       "DYS201",
       "DYS224",
       "M001"
     ],
-    "answer": "After choosing your product direction, use this first-order handoff to request a comparable quotation. Identify the source model, what changes, the quantities and the question each sample must resolve. The worksheet is an execution record; customer research and brand positioning belong in the separate brand launch guide.",
+    "answer": "Choose an underwear manufacturer for startup brands with a comparable first-order brief. After choosing your product direction, use this first-order handoff to request a comparable quotation. Identify the source model, what changes, the quantities and the question each sample must resolve. The worksheet is an execution record; customer research and brand positioning belong in the separate brand launch guide.",
     "sections": [
       {
         "title": "Low MOQ underwear manufacturer: limit the first assortment",
@@ -513,6 +513,10 @@
       {
         "title": "How to prepare underwear quotation brief: separate costs",
         "text": "Send the style list, quantities, materials, branding, packing and delivery destination. Ask for sample fees, artwork or setup charges, packaging and freight as separate items. Review payment and delivery terms in the actual quotation. No website price, sales projection or profitability claim replaces your own first-order calculation."
+      },
+      {
+        "title": "Compare the first two quotations",
+        "text": "Use one model, one size breakdown and one packaging request for both suppliers. Record sample cost separately from the quoted unit cost and ask when a custom label changes the minimum. If one quote includes freight and the other excludes it, mark the difference before using either figure in your launch budget."
       }
     ],
     "faq": [
@@ -1072,11 +1076,11 @@
   },
   {
     "slug": "bikini-vs-brazilian-underwear",
-    "title": "Bikini vs Brazilian Underwear: Coverage and Fit",
+    "title": "Bikini vs Brazilian Underwear: Coverage, Fit and Sample Measurements",
     "category": "Buyer selection guides",
     "publishedAt": "2026-10-07",
     "updatedAt": "2026-12-10",
-    "desc": "See how bikini and Brazilian briefs differ in back coverage, rise and fit. Compare DIYASI’s cotton, lace-trim and laser-cut styles before requesting samples.",
+    "desc": "Compare bikini vs Brazilian underwear sample measurements, including rear coverage, rise and leg openings. Check differences on finished samples of the same size.",
     "coverAlt": "DIYASI DYS201 low-rise cotton bikini brief",
     "models": [
       "DYS201",
@@ -1084,7 +1088,7 @@
       "DYS323",
       "DYS214"
     ],
-    "answer": "Bikini underwear usually covers more of the seat. A Brazilian brief usually has a narrower back that exposes more of the lower buttocks, while a thong typically has a narrower back still. Rise describes waist height and varies within each cut. Compare the back view of the same sample size before choosing between them.",
+    "answer": "Compare bikini vs Brazilian underwear sample measurements, including rear coverage, rise and leg openings. Bikini underwear usually covers more of the seat. A Brazilian brief usually has a narrower back that exposes more of the lower buttocks, while a thong typically has a narrower back still. Rise describes waist height and varies within each cut. Compare the back view of the same sample size before choosing between them.",
     "sections": [
       {
         "title": "How do bikini and Brazilian briefs differ in the back?",
@@ -1167,6 +1171,10 @@
       {
         "title": "When a short-leg boyshort is a better comparison",
         "text": "For DYS214, measure the side and leg opening, then test movement and seated comfort. A short-leg pattern does not establish an identical fit to a bikini or longer-leg brief. If you want to compare only the coverage, keep other variables as similar as possible or identify every difference in your review record."
+      },
+      {
+        "title": "Bikini vs Brazilian underwear sample measurements",
+        "text": "Position both samples with the waist relaxed and use the same size and measuring surface. Mark the centre back, the narrowest gusset point and the leg opening on separate photos. Compare rear panel width at the same height. A wider waistband alone cannot tell you whether the back offers more coverage."
       }
     ],
     "faq": [
@@ -1491,16 +1499,16 @@
   },
   {
     "slug": "private-label-underwear-moq-guide",
-    "title": "Underwear MOQ Allocation Worksheet for Private Label",
+    "title": "Underwear MOQ Explained: A Private Label Allocation Worksheet",
     "category": "Planning your collection",
     "publishedAt": "2026-09-17",
-    "desc": "Prepare a per-model size and colour allocation, separate garment and component minimums, and download a worksheet for supplier confirmation.",
+    "desc": "Read underwear MOQ explained by style, colour, size and component. Use the allocation worksheet to check which parts of a proposed order meet the quoted minimum.",
     "models": [
       "DYS201",
       "LS006",
       "DYS323"
     ],
-    "answer": "Understand underwear MOQ explained by style, size/color allocation and custom components. Most specification tables in the current DIYASI catalogue list 120 pieces per style, with mixed sizes and colors subject to confirmation. That is a catalogue starting quantity, not a universal minimum for custom fabric, colors, waistbands or packaging.",
+    "answer": "Read underwear MOQ explained by style, colour, size and component. Understand underwear MOQ explained by style, size/color allocation and custom components. Most specification tables in the current DIYASI catalogue list 120 pieces per style, with mixed sizes and colors subject to confirmation. That is a catalogue starting quantity, not a universal minimum for custom fabric, colors, waistbands or packaging.",
     "sections": [
       {
         "title": "Separate the garment quantity from the component minimum",
@@ -1535,6 +1543,10 @@
       {
         "title": "Before approving the order",
         "text": "Record the model number, body and gusset composition, measurements, color references, branding artwork and packing method. Agree on sample approval, quantity tolerances, final price, delivery terms and payment milestones. The catalogue commonly quotes 5 to 7 days for samples; the actual schedule depends on your changes and material availability."
+      },
+      {
+        "title": "Allocate an order before approving the quote",
+        "text": "Write the requested combinations as separate rows. A request for 120 garments split between two colours and three sizes has six combinations. Ask whether those combinations can be mixed under the selected route, and record a separate answer for printed packaging and labels. Confirm the resulting quantities in writing before ordering samples."
       }
     ],
     "faq": [
@@ -1549,7 +1561,7 @@
         "https://www.diyasiunderwear.com/products"
       ]
     ],
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-10",
     "relatedManufacturers": [
       "low-moq-underwear-manufacturer",
       "private-label-underwear-manufacturer"
@@ -1606,7 +1618,10 @@
         "title": "Compare quotations on the same basis",
         "text": "Send each factory the same specification revision, order quantity, packaging scope and size-by-color grid. Ask for recurring garment and packing costs and one-time sample or development charges on separate lines. When the quotation uses an Incoterms® rule, record the rule, the named port or place and the version. The ICC explains that the named place can serve different roles depending on the rule. Ask where the goods are handed over and what carriage is included. Request the goods-ready date and estimated arrival as separate milestones.",
         "references": [
-          ["ICC guidance on Incoterms® 2020 named places", "https://library.iccwbo.org/clp/clp-incoterms-qa-2020.htm?AGENT=ICC_HQ"]
+          [
+            "ICC guidance on Incoterms® 2020 named places",
+            "https://library.iccwbo.org/clp/clp-incoterms-qa-2020.htm?AGENT=ICC_HQ"
+          ]
         ]
       },
       {
@@ -1695,16 +1710,16 @@
   },
   {
     "slug": "unit-cost-custom-underwear-manufacturing",
-    "title": "Underwear Landed Cost Calculator & Quote Breakdown",
+    "title": "Underwear Manufacturing Cost Breakdown and Landed Cost Calculator",
     "category": "Cost planning",
     "publishedAt": "2026-01-22",
-    "desc": "Calculate underwear cost per sellable unit from your quotation. Separate garment, packing, development, freight and import costs, then export your calculation.",
+    "desc": "Use this underwear manufacturing cost breakdown to compare garment price, branding, packaging and freight. Model landed cost for a proposed order.",
     "models": [
       "DYS201",
       "LS006",
       "DYS323"
     ],
-    "answer": "Use the calculator below once you have an itemized quotation. It divides your actual order and delivery costs by the quantity you expect to sell. No factory price is prefilled: every amount comes from you, in one currency. The breakdown helps you catch omitted charges or double counting before comparing two offers.",
+    "answer": "Use this underwear manufacturing cost breakdown to compare garment price, branding, packaging and freight. Use the calculator below once you have an itemized quotation. It divides your actual order and delivery costs by the quantity you expect to sell. No factory price is prefilled: every amount comes from you, in one currency. The breakdown helps you catch omitted charges or double counting before comparing two offers.",
     "sections": [
       {
         "title": "Build a cost breakdown",
@@ -1747,6 +1762,10 @@
       {
         "title": "Compare a first order with a reorder",
         "text": "Run the calculation separately for each quotation. Do not remove development charges on a reorder unless the supplier confirms they will not recur. Include a previously purchased component only when it creates a new charge; keep its remaining balance in your stock record. Compare total cash committed as well as cost per sellable unit."
+      },
+      {
+        "title": "Compare cost per saleable piece",
+        "text": "For an illustrative order, 300 pieces at USD 1.50 give a garment subtotal of USD 450. If quoted packaging adds USD 30, the subtotal becomes USD 480 before freight, duties and other costs. Divide the final total by saleable units. These figures illustrate the calculation only. Enter the amounts from your own quotation in the calculator."
       }
     ],
     "faq": [
@@ -1761,7 +1780,7 @@
         "https://www.diyasiunderwear.com/products"
       ]
     ],
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-10",
     "relatedManufacturers": [
       "low-moq-underwear-manufacturer",
       "private-label-underwear-manufacturer"
@@ -1770,15 +1789,15 @@
   },
   {
     "slug": "traceless-vs-seamless-underwear-yoga-brands",
-    "title": "Bonded vs Stitched Underwear: Join Inspection Worksheet",
+    "title": "Bonded vs Stitched Seamless Underwear Construction: Sample Checks",
     "category": "Fabric & construction",
     "publishedAt": "2026-02-09",
-    "desc": "Compare bonded and stitched gusset joins with model references and a downloadable sample record. Track flatness, attachment and changes after agreed care.",
+    "desc": "Compare bonded vs stitched seamless underwear construction. Inspect edges, joins and gussets on the sample and record what changes after wear and washing.",
     "models": [
       "DYS323",
       "DYS314"
     ],
-    "answer": "Use DYS323 as a bonded-gusset reference and DYS314 as a stitched-gusset reference, then inspect the actual samples. A laser-cut outer edge does not establish how the gusset is attached. This page helps record construction differences; the separate seamless/no-show guide covers terminology and visibility under clothing.",
+    "answer": "Compare bonded vs stitched seamless underwear construction. Use DYS323 as a bonded-gusset reference and DYS314 as a stitched-gusset reference, then inspect the actual samples. A laser-cut outer edge does not establish how the gusset is attached. This page helps record construction differences; the separate seamless/no-show guide covers terminology and visibility under clothing.",
     "sections": [
       {
         "title": "Compare the same join and state the other differences",
@@ -1808,6 +1827,10 @@
       {
         "title": "Decide what to do with a failed join observation",
         "text": "If you see lifting, separation, broken stitches or curling, record the sample version and the exact location. Ask whether material, attachment or the evaluation procedure needs revision. Agree the next sample and acceptance criteria; a single observation does not establish batch performance or a laboratory result."
+      },
+      {
+        "title": "Inspect the edge and the join separately",
+        "text": "Turn the garment inside out and mark every visible stitch line. Photograph a side join, leg opening and gusset edge before the wear test. After the agreed wash and rest cycle, compare the same points for lifting, curling or rubbing. Record which join failed so the supplier can revise a specific construction detail."
       }
     ],
     "faq": [
@@ -1826,7 +1849,7 @@
         "https://www.ginetex.net/"
       ]
     ],
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-10",
     "relatedManufacturers": [
       "seamless-underwear-manufacturer",
       "custom-underwear-manufacturer"
@@ -2125,12 +2148,12 @@
   },
   {
     "slug": "waistband-customization-mens-boxer-briefs-private-label",
-    "title": "Custom Waistband Sample Approval Worksheet",
+    "title": "Custom Waistband Logo Methods Explained for Boxer Briefs",
     "category": "Branding details",
     "publishedAt": "2026-03-30",
-    "desc": "Record artwork, elastic dimensions, joining seam, sample observations and component quantities in a downloadable waistband approval worksheet.",
+    "desc": "Compare custom waistband logo methods for boxer briefs. Check woven and printed artwork on a stretched sample, then approve placement and repeat.",
     "models": [],
-    "answer": "Use this record after choosing a waistband method. It keeps the artwork proof, loose elastic swatch and assembled garment decision separate, so each approval refers to an identifiable version. Complete the fields using your actual sample and agreed procedure; no test result or universal elastic dimension is supplied.",
+    "answer": "Compare custom waistband logo methods for boxer briefs. Use this record after choosing a waistband method. It keeps the artwork proof, loose elastic swatch and assembled garment decision separate, so each approval refers to an identifiable version. Complete the fields using your actual sample and agreed procedure; no test result or universal elastic dimension is supplied.",
     "sections": [
       {
         "title": "Approve the waistband on the garment",
@@ -2152,6 +2175,10 @@
       {
         "title": "Plan unused components and reorders",
         "text": "Ask who holds surplus elastic, how it is identified and whether it can be used for a later order. Record the approved supplier reference and color code. Reconfirm availability and price before assuming the next batch will match."
+      },
+      {
+        "title": "Approve the logo repeat on the finished band",
+        "text": "Mark where the logo starts relative to the centre front and where the repeat crosses the back seam. Compare lettering at rest and under the stretch used in fitting. Ask for a revised proof if the seam cuts through the name. Keep the signed band sample alongside the garment, artwork version and approved colour."
       }
     ],
     "faq": [
@@ -2570,16 +2597,16 @@
   },
   {
     "slug": "us-eu-underwear-size-labeling-preparation-startup-brands",
-    "title": "Underwear Size Charts: Model Measurements & Label Prep",
+    "title": "Underwear Sizing Chart: US and EU Size Label Preparation",
     "category": "Sizing & labeling",
     "publishedAt": "2026-05-26",
-    "desc": "Use DYS201 and DYS323 body measurement references to prepare an underwear size brief. Separate wearer ranges, garment dimensions and US/EU label preparation.",
+    "desc": "Prepare an underwear sizing chart for US and EU buyers. Separate body and garment measurements, record units and check size labels against your approved sample.",
     "models": [
       "DYS201",
       "DYS323",
       "DYS219"
     ],
-    "answer": "Start with the actual model chart, then build a separate finished-garment measurement sheet. The DYS201 and DYS323 references below show wearer waist and hip ranges; they are not US/EU conversion tables. Use samples to establish fit and confirm destination-specific label requirements before printing.",
+    "answer": "Prepare an underwear sizing chart for US and EU buyers. Start with the actual model chart, then build a separate finished-garment measurement sheet. The DYS201 and DYS323 references below show wearer waist and hip ranges; they are not US/EU conversion tables. Use samples to establish fit and confirm destination-specific label requirements before printing.",
     "sections": [
       {
         "title": "Use measurements rather than conversion guesses",
@@ -2618,6 +2645,10 @@
       {
         "title": "Approve the actual label sample",
         "text": "Check wording, legibility, placement and comfort on the garment. Confirm that the body, lace and gusset descriptions match the final specification. Keep dated artwork and an approved physical sample with the production record."
+      },
+      {
+        "title": "Build a US and EU size worksheet",
+        "text": "Start one row per model and labelled size. Record whether a value is measured on the body or flat on the garment, and whether it is a half width or full circumference. Keep the original unit beside the converted figure. A retail size label becomes reliable only after the brand checks the sample against its own fitting reference."
       }
     ],
     "faq": [
@@ -2648,7 +2679,7 @@
         "https://www.ginetex.net/"
       ]
     ],
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-10",
     "relatedManufacturers": [
       "underwear-factory",
       "private-label-underwear-manufacturer"

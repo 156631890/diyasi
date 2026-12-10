@@ -1,3 +1,4 @@
+import LocalizedSampleReview from "@/components/LocalizedSampleReview";
 import Link from "next/link";
 import ProcurementWorksheet from "./ProcurementWorksheet";
 import { localizedWorksheets } from "@/lib/procurement-worksheets";
@@ -103,6 +104,7 @@ export default function LocalizedLandingPage({
 
       {(page.englishPath === "/" || page.englishPath.startsWith("/products")) && <LocalizedCatalog locale={locale} englishPath={page.englishPath} />}
 
+      {(page.englishPath === "/" || page.englishPath === "/contact" || page.englishPath === "/low-moq" || page.englishPath === "/factory" || page.englishPath === "/oem-odm" || page.englishPath === "/packaging") && <div className="page-section card p-6"><LocalizedSampleReview locale={locale} models={page.englishPath === "/packaging" ? ["LS006", "DYS201"] : ["DYS201", "DYS323"]} /></div>
       <section className="page-section grid gap-5 md:grid-cols-2">
         {page.sections.map((section) => (
           <article key={section.title} className="card p-6">

@@ -1,3 +1,4 @@
+import LocalizedSampleReview from "./LocalizedSampleReview";
 import Image from "next/image";
 import ProductPricing, { PricingNote } from "./ProductPricing";
 import CategoryModelComparison from "./CategoryModelComparison";
@@ -22,6 +23,7 @@ export default function LocalizedCatalog({locale, englishPath}: {locale:CatalogL
         {products.map(p => <article key={p.slug} className="card overflow-hidden">
           <Link href={`/products/${p.slug}`}><Image className="aspect-[4/3] w-full object-contain bg-white" src={p.image_url} alt={localizedProductName(p,locale)} width={480} height={360} /></Link>
           <div className="grid gap-3 p-5"><h3 className="font-semibold">{localizedProductName(p,locale)}</h3><p className="text-sm leading-6">{localizedFabric(p.fabric,locale)}</p>
+            <p className="text-sm">{ru ? "Размеры по каталогу" : "Tallas de catálogo"}: {p.size.replace(/^Standard American \/ European [Ss]ize\s*-\s*/, "")}</p>
             <ProductPricing product={p} locale={locale} />
             <Link className="text-sm underline" href={`/products/${p.slug}`}>{ru ? "Полная карточка (EN)" : "Ficha completa (EN)"}</Link>
             <SampleButton productId={p.slug} />
@@ -29,6 +31,7 @@ export default function LocalizedCatalog({locale, englishPath}: {locale:CatalogL
         </article>)}
       </div>
     </section>}
+    {showProducts && products.length > 0 && <div className="page-section card p-6"><LocalizedSampleReview locale={locale} models={products.slice(0, 2).map(model => model.model_number)} /></div>}
     <nav className="page-section card p-6" aria-label={ru ? "Категории и услуги" : "Categorías y servicios"}>
       <h2 className="card-title-standard">{ru ? "Выберите направление" : "Elija su categoría"}</h2>
       <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

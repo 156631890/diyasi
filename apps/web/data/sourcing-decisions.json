@@ -187,6 +187,10 @@
         [
           "Identifier le minimum qui contraint l’assortiment",
           "Additionnez les quantités par taille et coloris pour un seul modèle. Distinguez ensuite les accessoires à acheter, ceux consommés par la commande et le solde restant. Si des boîtes imprimées imposent une quantité supérieure, faites préciser la facturation et la garde du surplus avant de comparer les offres."
+        ],
+        [
+          "Répartir une petite commande par référence",
+          "Pour une demande de 120 pièces en deux coloris et trois tailles, indiquez les quantités souhaitées sur six lignes. Demandez quelles combinaisons sont en stock. Si une combinaison exige une nouvelle fabrication, faites-la chiffrer séparément. Vérifiez aussi le nombre de sachets ou d’étiquettes auquel correspond le tarif d’impression."
         ]
       ],
       "rows": [
@@ -445,6 +449,10 @@
         [
           "Basismodell und Markenversion getrennt freigeben",
           "Bewahren Sie das Katalogmuster als Passformreferenz auf. Prüfen Sie am gebrandeten Muster die tatsächlichen Änderungen: Logoposition, Etikett, Bund und verpacktes Produkt. Eine digitale Druckfreigabe bestätigt weder die Anwendung auf dem Stoff noch den Tragekomfort des Etiketts."
+        ],
+        [
+          "Von der neutralen Probe zur Eigenmarke",
+          "Legen Sie das neutrale Muster neben die Probe mit Ihrem Markenzeichen. Kontrollieren Sie den Sitz des Etiketts an der Haut und die Sichtbarkeit der Größenangabe nach dem Falten. Wenn die Lieferung mehrere Modelle enthält, führen Sie jede Freigabe mit Modellnummer und Version auf. Ein angenommener Digitalentwurf ersetzt diese Kontrolle am genähten Stück nicht."
         ]
       ],
       "rows": [
@@ -481,6 +489,10 @@
         [
           "Die begrenzende Mindestmenge ermitteln",
           "Addieren Sie jede Größen-Farb-Kombination innerhalb eines Modells. Unterscheiden Sie danach die Einkaufsmenge eines Zubehörteils, den Verbrauch dieser Bestellung und den Restbestand. Übersteigt die Mindestmenge bedruckter Kartons die Bekleidungsmenge, klären Sie Kosten und Lagerung vor dem Angebotsvergleich."
+        ],
+        [
+          "Eine kleine Bestellung aufteilen",
+          "Beispiel für eine Anfrage: Sie planen 120 Stück in zwei Farben und drei Größen. Tragen Sie die tatsächliche Wunschmenge in sechs Zeilen ein. Lassen Sie für jede Zeile prüfen, ob die Ware bereits fertig ist. Fehlt eine Kombination, bitten Sie um eine getrennte Berechnung für eine Nachfertigung. Fragen Sie anschließend, für wie viele Packungen der vorgeschlagene Druckpreis gilt."
         ]
       ],
       "rows": [
@@ -517,6 +529,10 @@
         [
           "Musteränderungen nachvollziehbar festhalten",
           "Verknüpfen Sie jede Änderung mit einem Messpunkt, einer Materialreferenz oder einem markierten Foto. Dokumentieren Sie bisherigen Sollwert, gewünschte Änderung und Musterergebnis. Trennen Sie offene Fragen von freigegebenen Anweisungen; «enger» allein ist keine reproduzierbare Maßkorrektur."
+        ],
+        [
+          "Eine Schnittänderung eindeutig bestellen",
+          "Zeichnen Sie die gewünschte Änderung auf einem Foto der Ausgangsprobe ein. Schreiben Sie daneben, von welchem Punkt aus gemessen wird, welche Größe geprüft wurde und welches Maß erreicht werden soll. Fordern Sie die nächste Probe mit einer neuen Versionsnummer an. So kann das Musterteam den geänderten Schnitt gegen die ursprünglich freigegebenen Details prüfen."
         ]
       ],
       "rows": [
@@ -553,6 +569,10 @@
         [
           "Die Verbindung hinter der glatten Kante prüfen",
           "Vergleichen Sie DYS323 und DYS314 am Zwickel und Beinausschnitt. Eine geschnittene Kante und eine geklebte Verbindung sind verschiedene Merkmale. Fotografieren Sie das Muster flach und unter vereinbarter Dehnung; vergleichen Sie Veränderungen nach der vorgesehenen Pflege unter gleichen Bedingungen."
+        ],
+        [
+          "Klebekante und Naht am Muster unterscheiden",
+          "Wenden Sie das Stück und fotografieren Sie Seitenverbindung, Beinausschnitt und Zwickel einzeln. Ein lasergeschnittener Beinabschluss sagt noch nichts darüber aus, wie die Seiten verbunden sind. Vergleichen Sie die Aufnahmen vor und nach der vereinbarten Wäsche. Notieren Sie den genauen Abschnitt, an dem sich eine Kante aufrollt oder löst."
         ]
       ],
       "rows": [
@@ -589,6 +609,10 @@
         [
           "Frontbereich, Bein und Bund gemeinsam freigeben",
           "Halten Sie Futter, hautberührendes Material und einen möglichen Eingriff fest. Prüfen Sie am selben Muster Beinbedeckung und Bundbefestigung. Ein anderes Gummiband kann die Passform verändern, obwohl der Größenbuchstabe gleich bleibt."
+        ],
+        [
+          "Slip und Boxerbrief getrennt bemustern",
+          "Prüfen Sie die Form des Vorderteils, die Bundhöhe und den Beinausschnitt getrennt für jeden Schnitt. Für einen Boxerbrief gehört die Innenbeinlänge auf das Maßblatt. Fehlt bei einem Modell die Definition einer Länge, fordern Sie das Foto der Messpunkte an. Nehmen Sie eine Längenangabe aus der Tabelle erst danach als Grundlage für eine Schnittänderung."
         ]
       ],
       "rows": [
@@ -625,6 +649,10 @@
         [
           "Spitzenauswahl und Schnitt getrennt entscheiden",
           "Legen Sie zuerst die Bedeckung von Slip oder String fest. Bei LS006 sind Hauptstoff und Spitze getrennt zu beschreiben. Prüfen Sie die Musterplatzierung in den gewünschten Größen und bewahren Sie die Spitzenreferenz für spätere Ersatzentscheidungen auf."
+        ],
+        [
+          "Spitze und Grundstoff zusammen freigeben",
+          "Prüfen Sie den Übergang zwischen Spitze und Grundstoff an der Seite und am Bein. Messen Sie die Spitzenbreite im entspannten Zustand und vergleichen Sie sie mit dem freigegebenen Muster. Bei einem Farbwechsel sollten Sie Grundstoff, Spitze und Elastik im gleichen Licht betrachten. Kennzeichnen Sie jede Abweichung auf dem Foto des jeweiligen Bauteils."
         ]
       ],
       "rows": [
@@ -661,6 +689,10 @@
         [
           "Nachweise für den konkreten Auftrag anfordern",
           "Eine Fabrikbeschreibung und ein Prüfbericht beantworten unterschiedliche Fragen. Ordnen Sie die geplanten Arbeitsschritte dem ausgewählten Modell zu und bestimmen Sie, wer Material-, Verarbeitungs- und Verpackungskontrollen dokumentiert. Prüfen Sie Unternehmen, Datum, Produktversion und Charge."
+        ],
+        [
+          "Einen Produktionsschritt vor der Freigabe prüfen",
+          "Wählen Sie einen Arbeitsschritt für Ihr konkretes Modell. Fragen Sie bei einer genähten Probe nach der Naht am Zwickel oder bei einem geklebten Modell nach der Seitenverbindung. Lassen Sie sich Muster, Prüfpunkt und Freigabevermerk zuordnen. Ein Foto des Werkraums allein zeigt weder den Fertigungsweg Ihres Artikels noch das Ergebnis dieser Prüfung."
         ]
       ],
       "rows": [
@@ -739,6 +771,10 @@
         [
           "Approvare separatamente il modello base e la versione con marchio",
           "Conservate il campione di catalogo come riferimento di vestibilità. Sulla versione con marchio controllate le modifiche effettive: posizione del logo, etichetta, elastico e prodotto confezionato. Una bozza digitale non approva l’applicazione sul tessuto né il comfort dell’etichetta."
+        ],
+        [
+          "Dal campione neutro al capo con il marchio",
+          "Confronta il campione neutro con quello firmato. Verifica il contatto dell’etichetta con la pelle e la visibilità della taglia dopo la piegatura. Se la linea comprende più modelli, registra l’approvazione per riferimento e versione. Conserva il campione con il marchio accanto al file di stampa approvato."
         ]
       ],
       "rows": [
@@ -775,6 +811,10 @@
         [
           "Individuare il minimo che limita l’assortimento",
           "Sommate ogni combinazione di taglia e colore all’interno di un singolo modello. Distinguete poi i componenti da acquistare, quelli utilizzati nell’ordine e il saldo residuo. Se una scatola stampata richiede una quantità maggiore dei capi, chiarite costi e custodia dell’eccedenza prima di confrontare i preventivi."
+        ],
+        [
+          "Come dividere un piccolo ordine",
+          "Esempio di richiesta: vuoi ordinare 120 capi in due colori e tre taglie. Scrivi le quantità desiderate su sei righe e chiedi di verificare ogni combinazione a magazzino. Se una combinazione manca, richiedi un preventivo separato per produrla. Verifica anche a quante confezioni si riferisce il prezzo della stampa."
         ]
       ],
       "rows": [
@@ -811,6 +851,10 @@
         [
           "Rendere riproducibile ogni revisione del campione",
           "Collegate ogni modifica a un punto di misura, a un materiale o a una fotografia annotata. Registrate requisito precedente, cambiamento richiesto e risultato del campione. Separate i dubbi aperti dalle istruzioni approvate: «più aderente» deve diventare una correzione misurabile."
+        ],
+        [
+          "Descrivere una modifica al cartamodello",
+          "Segna il cambiamento su una foto del campione di partenza. Indica il punto da cui misurare, la taglia verificata e la misura richiesta. Chiedi una nuova versione identificabile del prototipo. Durante la seconda prova, controlla anche gli elementi già approvati che potrebbero essere cambiati insieme al cartamodello."
         ]
       ],
       "rows": [
@@ -847,6 +891,10 @@
         [
           "Esaminare le giunzioni oltre il bordo liscio",
           "Confrontate DYS323 e DYS314 sul tassello e sull’apertura della gamba. Un bordo tagliato e una giunzione incollata sono caratteristiche distinte. Fotografate il campione disteso e sotto l’estensione concordata; registrate i cambiamenti dopo la cura prevista nelle stesse condizioni."
+        ],
+        [
+          "Controllare bordi e giunzioni",
+          "Rovescia il capo e fotografa separatamente il fianco, lo sgambato e il tassello. Un bordo tagliato al laser non descrive il tipo di giunzione sul fianco. Ripeti le fotografie dopo il lavaggio concordato. Segna il punto preciso in cui un bordo si arriccia o si solleva per identificare la modifica da provare."
         ]
       ],
       "rows": [
@@ -883,6 +931,10 @@
         [
           "Approvare insieme parte anteriore, gamba ed elastico",
           "Definite fodera, materiale a contatto con la pelle ed eventuale apertura anteriore. Sullo stesso campione valutate copertura della gamba e fissaggio dell’elastico. Cambiare elastico può modificare la vestibilità anche se la lettera della taglia resta uguale."
+        ],
+        [
+          "Provare slip e boxer separatamente",
+          "Valuta per ogni modello il sostegno anteriore, l’altezza dell’elastico e l’apertura della gamba. Per un boxer registra anche la lunghezza interna. Se una tabella riporta soltanto la parola lunghezza, chiedi una foto dei due punti di misura prima di usare quel numero per modificare il cartamodello."
         ]
       ],
       "rows": [
@@ -919,6 +971,10 @@
         [
           "Distinguere la scelta del pizzo dalla silhouette",
           "Definite prima la copertura di slip o perizoma. Per un modello come LS006, mantenete separate le composizioni del corpo e del pizzo. Valutate il posizionamento del motivo nelle taglie richieste e conservate il riferimento del pizzo per eventuali sostituzioni."
+        ],
+        [
+          "Approvare insieme pizzo e tessuto base",
+          "Controlla il raccordo tra pizzo e tessuto sul fianco e lungo la gamba. Misura la larghezza del pizzo a riposo e confrontala con il campione di riferimento. Se cambia il colore, osserva pizzo, elastico e tessuto nella stessa luce. Identifica la parte da correggere sulla fotografia del singolo componente."
         ]
       ],
       "rows": [
@@ -955,6 +1011,10 @@
         [
           "Richiedere prove riferite al proprio ordine",
           "La descrizione della fabbrica e un rapporto d’ispezione rispondono a domande diverse. Collegate le lavorazioni previste al modello scelto e definite chi registra i controlli su materiali, costruzione e imballaggio. Verificate impresa, data, versione del prodotto e lotto di ogni documento."
+        ],
+        [
+          "Verificare una fase produttiva",
+          "Scegli una lavorazione del tuo articolo. Per un capo cucito, chiedi come viene controllata la cucitura del tassello. Per uno incollato, chiedi come si verifica l’unione laterale. Collega il campione, il punto controllato e il relativo esito. Una foto del reparto da sola non documenta il percorso produttivo del modello."
         ]
       ],
       "rows": [

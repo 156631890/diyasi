@@ -93,10 +93,10 @@ export default function SiteFooter({ initialLang }: { initialLang: SiteLang | "r
               : "Something beautiful starts here"}
           </p>
           <h2>
-            {ru ? "Ваша следующая коллекция." : spanish ? "Tu próxima colección." : "Your next collection."}
+            {ru ? "Выберите модель" : spanish ? "Elige un modelo" : "Select a model"}
             <br />
             <em>
-              {ru ? "Создадим ее вместе." : spanish ? "Un comienzo compartido." : "Our shared beginning."}
+              {ru ? "и запросите образец." : spanish ? "y solicita una muestra." : "and request a sample."}
             </em>
           </h2>
         </div>
@@ -104,7 +104,7 @@ export default function SiteFooter({ initialLang }: { initialLang: SiteLang | "r
           href={localizedHref("/contact")}
           className="d-button d-button-light"
         >
-          {ru ? "Обсудить коллекцию" : spanish ? "Creemos tu colección" : "Let’s make it yours"}
+          {ru ? "Запросить образцы и расчёт" : spanish ? "Solicitar muestras y cotización" : "Request samples and a quote"}
         </Link>
       </section>
       <div className="d-footer-grid">

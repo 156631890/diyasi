@@ -8,7 +8,7 @@ export const collections = [
     short: "For her",
     eyebrow: "Everyday, considered",
     description:
-      "Compare DIYASI wholesale panties in cotton, lace and laser-cut seamless styles. Review coverage, sizes and component fabrics before requesting samples.",
+      "Compare wholesale women's panties by rear coverage, body fabric and leg finish. Review coverage, sizes and component fabrics before requesting samples.",
     imageModel: "LS006",
   },
   {
@@ -58,7 +58,7 @@ export const collections = [
     short: "Thongs & tangas",
     eyebrow: "Find your shape",
     description:
-      "Choose wholesale thongs from DIYASI's cotton, lace and laser-cut seamless styles. Compare rise, back width and gusset placement before sample approval.",
+      "Compare wholesale thongs in cotton, lace and laser-cut fabrics by rear panel width and edge finish. Compare rise, back width and gusset placement before sample approval.",
     imageModel: "DYS224",
   },
   {

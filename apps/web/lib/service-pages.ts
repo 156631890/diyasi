@@ -24,11 +24,11 @@ export type ServicePageContent = {
 };
 export const servicePages: Record<string, ServicePageContent> = {
   "oem-odm": {
-    title: "Private Label Underwear: OEM & ODM",
+    title: "OEM vs ODM Underwear Manufacturing for Private Labels",
     eyebrow: "Private label & OEM",
-    metaTitle: "Private Label Underwear: OEM & ODM",
+    metaTitle: "OEM vs ODM Underwear Manufacturing for Private Labels",
     description:
-      "Compare OEM, ODM, white-label and private-label underwear order routes. Define design responsibilities, sample approval, component minimums and production terms.",
+      "Compare OEM vs ODM underwear manufacturing for your private label. Define design responsibilities, sample approval, component minimums and production terms.",
     image: "/media/editorial/cotton-lace-story.png",
     imageAlt: "Cotton, lace and fabric details for collection planning",
     introTitle: "OEM vs ODM: who supplies the design and what needs approval?",
@@ -189,16 +189,16 @@ export const servicePages: Record<string, ServicePageContent> = {
         caption: "Dispatch area · carton loading for shipment",
       },
     ],
-    title: "DIYASI Factory & Quality Control",
+    title: "DIYASI Underwear Factory: Stitching and Quality Control",
     eyebrow: "Factory & Quality",
-    metaTitle: "Underwear Factory & Quality Control",
+    metaTitle: "Underwear Factory Quality Control: How to Check Stitching",
     description:
-      "Review DIYASI's underwear factory photographs, quality-control steps and buyer audit guidance. Request current records for your selected style and order.",
+      "Learn how to check underwear quality, stitching and seam recovery against your sample. Review DIYASI factory photographs and inspection steps. Request current records for your selected style and order.",
     image: "/media/home/factory-2.jpg",
     imageAlt: "DIYASI production and manufacturing workspace",
-    introTitle: "Quality starts before the first stitch.",
+    introTitle: "How to check underwear quality: stitching, seams and stretch",
     intro:
-      "The factory photographs supplied by DIYASI show sewing workstations, storage and dispatch. For your underwear order, use an approved sample and written specification to define fabric, construction, dimensions and inspection requirements. Ask for current records for the line and style you choose.",
+      "Check underwear stitching on the approved reference and the incoming sample side by side. Turn the garment inside out and look at the side seam, leg opening and gusset separately. Photograph skipped stitches or exposed edges with a ruler beside the seam. The factory photographs show sewing workstations, storage and dispatch. For your underwear order, use an approved sample and written specification to define fabric, construction, dimensions and inspection requirements. Ask for current records for the line and style you choose.",
     sections: [
       {
         title: "What the workshop photographs show",
@@ -333,16 +333,16 @@ export const servicePages: Record<string, ServicePageContent> = {
     ],
   },
   packaging: {
-    title: "Custom Labels & Underwear Packaging",
+    title: "Custom Logo Underwear Packaging and Private Label Artwork",
     eyebrow: "Labels & packaging",
-    metaTitle: "Custom Labels & Underwear Packaging",
+    metaTitle: "Custom Logo Underwear Packaging and Private Label Artwork",
     description:
       "Plan underwear logos, waistbands, care labels and packaging with DIYASI. Confirm artwork, component minimums and the packed sample before production.",
     image: "/media/editorial/cotton-lace-story.png",
     imageAlt: "Material and finishing inspiration for an underwear collection",
-    introTitle: "Small details make it your collection.",
+    introTitle: "How a manufacturer checks custom logo underwear packaging",
     intro:
-      "Plan the garment and packaging together. A label's size, language and position can influence the fit, production route and minimum quantity just as much as the garment color.",
+      "Send the manufacturer a custom logo underwear packaging brief with the model, folded dimensions, barcode position and colour proof. Pack one approved sample and check that the barcode remains visible without opening the bag. A label's size, language and position can influence the fit, production route and minimum quantity just as much as the garment color.",
     sections: [
       {
         title: "Logo & waistband",

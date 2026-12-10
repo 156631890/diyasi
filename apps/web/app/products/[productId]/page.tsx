@@ -329,13 +329,10 @@ export default async function ProductPage({ params, searchParams }: Props) {
         <div>
           <p className="d-eyebrow">Let’s begin with a sample</p>
           <h2>
-            A small detail.
-            <br />
-            <em>A signature style.</em>
+            Request a sample of <em>{p.model_number}</em>
           </h2>
           <p>
-            Tell us about your market, planned quantity and branding. We’ll help
-            you turn this style into a clear production brief.
+            Include the sample size, colour and destination. For a bulk quote, add the planned quantity by size and any changes to the waistband, label or pack.
           </p>
           <p className="d-fineprint">
             Catalogue information reviewed {p.reviewed_at}. Final
@@ -354,7 +351,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
           <div className="d-section-heading">
             <div>
               <p className="d-eyebrow">In good company</p>
-              <h2>You may also love</h2>
+              <h2>Related underwear samples</h2>
             </div>
             <Link href={"/products/" + parent.slug} className="d-text-link">
               Explore the collection

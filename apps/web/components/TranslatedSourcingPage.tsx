@@ -1,3 +1,5 @@
+import { manufacturerPages } from "@/lib/manufacturer-pages";
+import LocalizedSampleReview from "@/components/LocalizedSampleReview";
 import decisions from "@/data/sourcing-decisions.json";
 import { localeHref } from "@/lib/locale-routes";
 import Link from "next/link";
@@ -28,6 +30,7 @@ export default function TranslatedSourcingPage({locale,kind,slug}:{locale:Sourci
   <div className="d-article-layout"><aside className="d-article-aside"><nav><a href="#specifications">{d.specs}</a><a href="#questions">{d.questions}</a><a href="#related">{d.related}</a></nav><Link href={`${locale==="es"?"/es/contacto":"/contact"}?from=${encodeURIComponent(path)}#${locale==="es"?"cotizacion":"quote-form"}`}>{d.contact}{locale!=="es"?" (EN)":""}</Link></aside><article className="d-article-body"><p className="d-article-answer">{p.intro}</p>{p.assessment&&<p><strong>{d.assessment}</strong></p>}
   {p.sections.map(([title,text])=><section key={title}><h2>{title}</h2><p>{text}</p></section>)}
   <section id="specifications"><h2>{d.specs}</h2><SourcingTable rows={p.rows} label={d.specs}/><p>{d.evidence}</p><p><Link href={localeHref(locale === "es" ? "es" : "en","/products")!}>{d.specs}{locale !== "es" ? " (EN)" : ""}</Link> · <Link href={localeHref(locale === "es" ? "es" : "en","/factory")!}>DIYASI · Yiwu{locale !== "es" ? " (EN)" : ""}</Link></p></section>
+  {kind === "manufacturers" && <LocalizedSampleReview locale={locale} models={manufacturerPages.find(page => page.slug === slug)?.models ?? []} />}
   <section id="questions"><h2>{d.questions}</h2><div className="d-accordions">{p.faq.map(([q,a])=><details key={q} open><summary>{q}</summary><p>{a}</p></details>)}</div></section>
   <section id="related"><h2>{d.related}</h2>{p.related.map(slug=><p key={slug}><Link href={`/${locale}/manufacturers/${slug}`}>{d.pages[slug][0]}</Link></p>)}</section><p><Link className="d-button" href={`${locale==="es"?"/es/contacto":"/contact"}?from=${encodeURIComponent(path)}#${locale==="es"?"cotizacion":"quote-form"}`}>{d.contact}{locale!=="es"?" (EN)":""}</Link></p>
   </article></div>

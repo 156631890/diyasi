@@ -136,9 +136,9 @@ export const localizedPages: Readonly<Record<string, LocalizedPage>> = {
       "Fabricante de ropa interior en Yiwu para marcas y mayoristas. Compare algodón, encaje y corte láser; consulte muestras, etiquetas y producción.",
     eyebrow: "Fabricante de ropa interior de marca propia",
     headline:
-      "Desarrolle su colección de ropa interior con una fábrica en China",
+      "Fabricante de ropa interior en Yiwu, China",
     intro:
-      "Converse con nuestro equipo sobre categoría, tejidos, muestras, etiquetado, empaque y volumen antes de definir su programa.",
+      "DIYASI es un fabricante de ropa interior en Yiwu, China. Compare los modelos de algodón, encaje y corte láser, y prepare un pedido por referencia, talla y color.",
     sections: [
       {
         title: "Programas para marcas y compradores",
@@ -400,13 +400,13 @@ export const localizedPages: Readonly<Record<string, LocalizedPage>> = {
   "/es/contacto": page({
     path: "/es/contacto",
     englishPath: "/contact",
-    title: "Solicitar muestras y cotización de ropa interior",
+    title: "Contactar con DIYASI para muestras y cotizaciones",
     description:
-      "Contacte con DIYASI para muestras o una cotización de ropa interior. Envíe modelos, tallas, cantidades, logo, mercado y destino de entrega.",
+      "Para contactar con DIYASI, indique si necesita una muestra o una cotización de ropa interior. Envíe modelos, tallas, cantidades, logo, mercado y destino de entrega.",
     eyebrow: "Contacto de fábrica",
-    headline: "Hable con el equipo sobre su proyecto de ropa interior",
+    headline: "Contactar con DIYASI para pedir muestras o una cotización",
     intro:
-      "Incluya categoría, mercado objetivo, cantidad, necesidades de marca y empaque para iniciar una conversación sobre su programa.",
+      "Para contactar con DIYASI por una muestra, indique la referencia, talla, color y destino. Para una producción, adjunte la distribución por tallas y el diseño de la etiqueta. El equipo podrá distinguir el coste de la prenda, el empaque y el transporte.",
     sections: [
       {
         title: "Qué incluir en su consulta",

@@ -1,10 +1,11 @@
+import LocalizedSampleReview from "@/components/LocalizedSampleReview";
 import Link from "next/link";
 import { sourcingLocales } from "@/lib/sourcing-translations";
 import { buildMetadata } from "@/lib/seo";
 
 const copy = {
   "fr": [
-    "Fabricant de sous-vêtements à Yiwu",
+    "Fabricant de sous-vêtements en Chine, à Yiwu",
     "DIYASI fabrique des culottes en coton, des modèles sans coutures et des sous-vêtements pour hommes. Choisissez un modèle du catalogue ou préparez un cahier des charges pour votre marque.",
     "Préparer une commande",
     "Les articles disponibles en stock se commandent à partir de 100 à 120 pièces. Vous pouvez combiner les tailles et les coloris disponibles. Pour une fabrication avec des matières en stock, comptez 100 à 120 pièces par modèle, dans une seule taille et un seul coloris.",
@@ -13,7 +14,7 @@ const copy = {
     "Services de fabrication"
   ],
   "de": [
-    "Unterwäschehersteller in Yiwu",
+    "Unterwäschehersteller in China, Standort Yiwu",
     "DIYASI fertigt Baumwollslips, nahtlose Unterwäsche und Herrenunterwäsche. Wählen Sie ein Katalogmodell oder beschreiben Sie Schnitt, Stoff und Ausstattung für Ihre Eigenmarke.",
     "Eine Bestellung vorbereiten",
     "Bei fertiger Lagerware liegt die Mindestmenge bei 100 bis 120 Stück. Verfügbare Größen und Farben lassen sich kombinieren. Bei Fertigung aus vorhandenen Materialien gelten 100 bis 120 Stück je Modell in einer Farbe und einer Größe.",
@@ -22,7 +23,7 @@ const copy = {
     "Fertigungsangebote"
   ],
   "it": [
-    "Produttore di biancheria intima a Yiwu",
+    "Produttore di intimo in Cina, a Yiwu",
     "DIYASI produce slip in cotone, intimo senza cuciture e intimo da uomo. Scegli un modello a catalogo oppure prepara le specifiche per la tua linea a marchio privato.",
     "Preparare un ordine",
     "Per i capi pronti a magazzino il minimo è di 100–120 pezzi, con possibilità di abbinare taglie e colori disponibili. Per produrre con tessuti e accessori a magazzino servono 100–120 pezzi per modello, in una sola taglia e un solo colore.",
@@ -41,6 +42,7 @@ export default function EuropeanHome({ locale }: { locale: keyof typeof copy }) 
   return <main id="main-content" lang={locale}>
     <header className="d-article-head"><p className="d-eyebrow">DIYASI · Yiwu</p><h1>{title}</h1><p>{intro}</p></header>
     <section className="d-section d-article-body"><h2>{order}</h2><p>{minimum}</p><p><Link href="/products">{catalog}</Link> · <Link href="/contact#quote-form">{quote}</Link></p>
+      <LocalizedSampleReview locale={locale} models={["DYS201", "DYS323"]} />
       <h2>{services}</h2>{Object.entries(sourcingLocales[locale].pages).map(([slug, [name, description]]) =>
         <section key={slug}><h3><Link href={`/${locale}/manufacturers/${slug}`}>{name}</Link></h3><p>{description}</p></section>
       )}

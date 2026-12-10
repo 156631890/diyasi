@@ -7,7 +7,7 @@ import { absoluteUrl, buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 import ContentFaq from "@/components/ContentFaq";
 
 export const metadata = buildMetadata({
-  title: "Underwear Industry Insights & Buying Guides",
+  title: "Underwear Buying Notes: Fit, Fabrics and Industry Data",
   description: "Explore underwear sourcing insights backed by industry data: materials, returns and EU textile rules, with model comparisons and practical buyer worksheets.",
   path: "/news",
 });
@@ -40,7 +40,7 @@ export default function NewsPage() {
             <Link href="/">Home</Link><span>/</span><span aria-current="page">News</span>
           </nav>
           <p className="d-eyebrow">From the people behind your collection</p>
-          <h1>Underwear industry insights &amp; buying guides</h1>
+          <h1>Underwear buying notes on fit, fabrics and industry data</h1>
           <p>Understand the data behind sourcing decisions. Explore materials supply, apparel returns and textile policy, then use real DIYASI model comparisons and buyer worksheets to prepare your next collection.</p>
           <Link href="/resources" className="d-text-link">Underwear sourcing guides</Link>
         </div>
