@@ -1,0 +1,275 @@
+{
+  "reviewMode": "automated",
+  "publicationAuthority": "User standing authorization for all confirmed owned sites; automated review and publication. No human approval is represented.",
+  "articleReviewEvidence": [
+    "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\research-b2b\\draft-verification.json",
+    "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\reuse-research\\HANDOFF.md",
+    "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\chinese-tools-research\\research-validation.json"
+  ],
+  "finalPageChecks": "Final HTML, metadata, schema, index directives, article content, internal links, language alternates, responsive rendering, No-JS and read-only CTA navigation. No actual inquiry/payment sent.",
+  "articles": [
+    {
+      "domain": "www.yiwudiyasidress.com",
+      "slug": "resources/private-label-underwear-moq-guide",
+      "url": "https://www.yiwudiyasidress.com/resources/private-label-underwear-moq-guide",
+      "language": "en",
+      "changeType": "substantive_update",
+      "reviewMode": "automated",
+      "status": "draft_complete_pending_implementation_and_release_checks",
+      "preserve": "保留全部当前正文/实验/下载/工具/图像/来源/转化入口，插入完整章节；原发布日期不变，实质更新日按实际发布。",
+      "sourceSnapshot": "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\reuse-research\\www.yiwudiyasidress.com_resources_private-label-underwear-moq-guide.html",
+      "insertBefore": "One more thing",
+      "title": "Underwear MOQ Explained: A Private Label Allocation Worksheet",
+      "description": "Plan garment and component quantities by model, size and colour. Reconcile a revised allocation before assuming an unchanged order total keeps the same MOQ and price.",
+      "draftPath": "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\reuse-research\\drafts\\www.yiwudiyasidress.com-resources-private-label-underwear-moq-guide.html",
+      "contentIncrement": "把原文一般mix提醒变为六组合变更表，追踪总量不变但每色MOQ、已采购辅料和价格/排期重新确认。",
+      "sources": [
+        "https://www.yiwudiyasidress.com/resources/private-label-underwear-moq-guide"
+      ],
+      "claimChecks": [
+        "两版120件；原60/60改90/30；单色变化30，全部是明确假设。",
+        "不把120件作为任意混色许可，保留现页产品source与采购路线差异。"
+      ],
+      "pendingChecks": [
+        "适配现有数据结构与最终HTML",
+        "当前产品事实和来源保持核对",
+        "日期/schema/翻译版本范围",
+        "内链、下载、现有交互工具及手机检查",
+        "部署后版本验收"
+      ],
+      "state": "prepublication_verified",
+      "checkedAt": "2026-12-11T02:11:45.702356+00:00",
+      "canonical": "https://www.yiwudiyasidress.com/resources/private-label-underwear-moq-guide",
+      "robots": "index, follow, max-image-preview:large",
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Underwear MOQ Explained: A Private Label Allocation Worksheet",
+          "description": "Plan garment and component quantities by model, size and colour. Reconcile a revised allocation before assuming an unchanged order total keeps the same MOQ and price.",
+          "inLanguage": "en",
+          "datePublished": "2026-09-17",
+          "dateModified": "2026-12-11T09:00:00+08:00",
+          "image": [
+            "https://www.yiwudiyasidress.com/media/catalog/8fe62bb84f19a42c24a0.jpg"
+          ],
+          "author": {
+            "@type": "Organization",
+            "name": "DIYASI",
+            "url": "https://www.yiwudiyasidress.com/about"
+          },
+          "publisher": {
+            "@id": "https://www.yiwudiyasidress.com/#organization"
+          },
+          "mainEntityOfPage": "https://www.yiwudiyasidress.com/resources/private-label-underwear-moq-guide",
+          "citation": [
+            "https://www.diyasiunderwear.com/products"
+          ]
+        }
+      ],
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261211\\seventh-verification\\www.yiwudiyasidress.com-resources-private-label-underwear-moq-guide.html",
+      "sha256": "27be219fc308743bcaeb30b70788f716c35968eb74c249318f039143fa7d55d0",
+      "links": [
+        {
+          "url": "http://127.0.0.1:4922/manufacturers/private-label-underwear-manufacturer",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4922/manufacturers/private-label-underwear-manufacturer"
+        },
+        {
+          "url": "http://127.0.0.1:4922/manufacturers/low-moq-underwear-manufacturer",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4922/manufacturers/low-moq-underwear-manufacturer"
+        },
+        {
+          "url": "http://127.0.0.1:4922/guides/underwear-moq-explained",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4922/guides/underwear-moq-explained"
+        },
+        {
+          "url": "http://127.0.0.1:4922/contact?source=resource&resource=private-label-underwear-moq-guide",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4922/contact?source=resource&resource=private-label-underwear-moq-guide"
+        }
+      ],
+      "alternates": [],
+      "views": [
+        {
+          "mode": "desktop",
+          "status": 200,
+          "h1": [
+            "Underwear MOQ Explained: A Private Label Allocation Worksheet"
+          ],
+          "bodyChars": 8726,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": [],
+          "screenshot": "E:\\CodexWork\\weekly-seo-20261211\\seventh-verification\\www.yiwudiyasidress.com-resources-private-label-underwear-moq-guide-desktop.png"
+        },
+        {
+          "mode": "mobile",
+          "status": 200,
+          "h1": [
+            "Underwear MOQ Explained: A Private Label Allocation Worksheet"
+          ],
+          "bodyChars": 8568,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": [],
+          "screenshot": "E:\\CodexWork\\weekly-seo-20261211\\seventh-verification\\www.yiwudiyasidress.com-resources-private-label-underwear-moq-guide-mobile.png",
+          "cta": {
+            "url": "http://127.0.0.1:4922/contact",
+            "status": 200,
+            "fields": 6,
+            "submitted": false
+          }
+        },
+        {
+          "mode": "nojs",
+          "status": 200,
+          "h1": [
+            "Underwear MOQ Explained: A Private Label Allocation Worksheet"
+          ],
+          "bodyChars": 8568,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "domain": "www.yiwudiyasidress.com",
+      "slug": "resources/unit-cost-custom-underwear-manufacturing",
+      "url": "https://www.yiwudiyasidress.com/resources/unit-cost-custom-underwear-manufacturing",
+      "language": "en",
+      "changeType": "substantive_update",
+      "reviewMode": "automated",
+      "status": "draft_complete_pending_implementation_and_release_checks",
+      "preserve": "保留全部当前正文/实验/下载/工具/图像/来源/转化入口，插入完整章节；原发布日期不变，实质更新日按实际发布。",
+      "sourceSnapshot": "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\reuse-research\\www.yiwudiyasidress.com_resources_unit-cost-custom-underwear-manufacturing.html",
+      "insertBefore": "One more thing",
+      "title": "Underwear Manufacturing Cost Breakdown and Landed Cost Calculator",
+      "description": "Compare underwear order costs per sellable unit, then reconcile replacements and confirmed credits after receiving. Keep proposed remedies out of the final cost until agreed.",
+      "draftPath": "C:\\Users\\Administrator\\Documents\\Five-sites-SEO-weekly\\2026-12-11\\reuse-research\\drafts\\www.yiwudiyasidress.com-resources-unit-cost-custom-underwear-manufacturing.html",
+      "contentIncrement": "保留现有成本计算器，补充收货后288可售分母、贷项/替换不同结案场景与证据表，未冒充工具支持新输入。",
+      "sources": [
+        "https://www.yiwudiyasidress.com/resources/unit-cost-custom-underwear-manufacturing"
+      ],
+      "claimChecks": [
+        "900/288=3.125≈3.13；864/288=3；924/300=3.08。",
+        "替换与credit是两个备选结局，未宣称真实质保/扣款/税务规则；明确现有工具范围。"
+      ],
+      "pendingChecks": [
+        "适配现有数据结构与最终HTML",
+        "当前产品事实和来源保持核对",
+        "日期/schema/翻译版本范围",
+        "内链、下载、现有交互工具及手机检查",
+        "部署后版本验收"
+      ],
+      "state": "prepublication_verified",
+      "checkedAt": "2026-12-11T02:11:49.078440+00:00",
+      "canonical": "https://www.yiwudiyasidress.com/resources/unit-cost-custom-underwear-manufacturing",
+      "robots": "index, follow, max-image-preview:large",
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Underwear Manufacturing Cost Breakdown and Landed Cost Calculator",
+          "description": "Compare underwear order costs per sellable unit, then reconcile replacements and confirmed credits after receiving. Keep proposed remedies out of the final cost until agreed.",
+          "inLanguage": "en",
+          "datePublished": "2026-01-22",
+          "dateModified": "2026-12-11T09:00:00+08:00",
+          "image": [
+            "https://www.yiwudiyasidress.com/media/catalog/8fe62bb84f19a42c24a0.jpg"
+          ],
+          "author": {
+            "@type": "Organization",
+            "name": "DIYASI",
+            "url": "https://www.yiwudiyasidress.com/about"
+          },
+          "publisher": {
+            "@id": "https://www.yiwudiyasidress.com/#organization"
+          },
+          "mainEntityOfPage": "https://www.yiwudiyasidress.com/resources/unit-cost-custom-underwear-manufacturing",
+          "citation": [
+            "https://www.diyasiunderwear.com/products"
+          ]
+        }
+      ],
+      "snapshot": "E:\\CodexWork\\weekly-seo-20261211\\seventh-verification\\www.yiwudiyasidress.com-resources-unit-cost-custom-underwear-manufacturing.html",
+      "sha256": "a746300d9e43ca441e6212fd23db0cde1d1c7448aa374212038d4594127b113a",
+      "links": [
+        {
+          "url": "http://127.0.0.1:4922/manufacturers/private-label-underwear-manufacturer",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4922/manufacturers/private-label-underwear-manufacturer"
+        },
+        {
+          "url": "http://127.0.0.1:4922/manufacturers/custom-underwear-manufacturer",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4922/manufacturers/custom-underwear-manufacturer"
+        },
+        {
+          "url": "http://127.0.0.1:4922/manufacturers/low-moq-underwear-manufacturer",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4922/manufacturers/low-moq-underwear-manufacturer"
+        },
+        {
+          "url": "http://127.0.0.1:4922/contact?source=resource&resource=unit-cost-custom-underwear-manufacturing",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4922/contact?source=resource&resource=unit-cost-custom-underwear-manufacturing"
+        },
+        {
+          "url": "http://127.0.0.1:4922/guides/underwear-manufacturing-cost",
+          "status": 200,
+          "finalUrl": "http://127.0.0.1:4922/guides/underwear-manufacturing-cost"
+        }
+      ],
+      "alternates": [],
+      "views": [
+        {
+          "mode": "desktop",
+          "status": 200,
+          "h1": [
+            "Underwear Manufacturing Cost Breakdown and Landed Cost Calculator"
+          ],
+          "bodyChars": 9020,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": [],
+          "screenshot": "E:\\CodexWork\\weekly-seo-20261211\\seventh-verification\\www.yiwudiyasidress.com-resources-unit-cost-custom-underwear-manufacturing-desktop.png"
+        },
+        {
+          "mode": "mobile",
+          "status": 200,
+          "h1": [
+            "Underwear Manufacturing Cost Breakdown and Landed Cost Calculator"
+          ],
+          "bodyChars": 8902,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": [],
+          "screenshot": "E:\\CodexWork\\weekly-seo-20261211\\seventh-verification\\www.yiwudiyasidress.com-resources-unit-cost-custom-underwear-manufacturing-mobile.png",
+          "cta": {
+            "url": "http://127.0.0.1:4922/contact",
+            "status": 200,
+            "fields": 6,
+            "submitted": false
+          }
+        },
+        {
+          "mode": "nojs",
+          "status": 200,
+          "h1": [
+            "Underwear Manufacturing Cost Breakdown and Landed Cost Calculator"
+          ],
+          "bodyChars": 8902,
+          "overflow": false,
+          "pageErrors": [],
+          "brokenImages": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

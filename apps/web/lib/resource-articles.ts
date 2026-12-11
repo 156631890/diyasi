@@ -5,6 +5,7 @@ import { catalogProducts } from "./catalog-source";
 type ResourceSection = {
   title: string;
   text: string;
+  bodyHtml?: string;
   modelExample?: ExamplePart[];
   rows?: string[][];
   references?: string[][];

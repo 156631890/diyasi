@@ -1502,7 +1502,7 @@
     "title": "Underwear MOQ Explained: A Private Label Allocation Worksheet",
     "category": "Planning your collection",
     "publishedAt": "2026-09-17",
-    "desc": "Read underwear MOQ explained by style, colour, size and component. Use the allocation worksheet to check which parts of a proposed order meet the quoted minimum.",
+    "desc": "Plan garment and component quantities by model, size and colour. Reconcile a revised allocation before assuming an unchanged order total keeps the same MOQ and price.",
     "models": [
       "DYS201",
       "LS006",
@@ -1547,6 +1547,11 @@
       {
         "title": "Allocate an order before approving the quote",
         "text": "Write the requested combinations as separate rows. A request for 120 garments split between two colours and three sizes has six combinations. Ask whether those combinations can be mixed under the selected route, and record a separate answer for printed packaging and labels. Confirm the resulting quantities in writing before ordering samples."
+      },
+      {
+        "title": "Recheck the minimum when the size and colour mix changes",
+        "text": "An unchanged garment total can hide a different production request. Send the supplier a revised allocation with a version number and the differences from the accepted quote. Keep the earlier version as superseded; do not leave two apparently final sheets in the same order exchange.",
+        "bodyHtml": "\n\n<p>The following 120-piece plan is illustrative and is not an accepted DIYASI allocation. Both versions contain the same three size labels, two colours and 120 garments. The revision moves 30 garments from blue to red.</p>\n<div aria-label=\"Recheck the minimum when the size and colour mix changes\" class=\"table-scroll\" role=\"region\" style=\"overflow-x:auto\" tabindex=\"0\"><table><caption>Hypothetical allocation revision for one model</caption><thead><tr><th>Combination</th><th>Version A</th><th>Version B</th><th>Change</th></tr></thead><tbody><tr><td>Red / S</td><td>20</td><td>30</td><td>+10</td></tr><tr><td>Red / M</td><td>20</td><td>30</td><td>+10</td></tr><tr><td>Red / L</td><td>20</td><td>30</td><td>+10</td></tr><tr><td>Blue / S</td><td>20</td><td>10</td><td>−10</td></tr><tr><td>Blue / M</td><td>20</td><td>10</td><td>−10</td></tr><tr><td>Blue / L</td><td>20</td><td>10</td><td>−10</td></tr><tr><td>Total</td><td>120</td><td>120</td><td>0</td></tr></tbody></table></div>\n<p>Version B needs 90 red and 30 blue garments instead of 60 of each. Ask whether the new colour quantities meet the selected fabric and garment minimums, whether materials have already been committed, and whether the unit price or timing changes. A published starting quantity per style does not answer those questions.</p>\n<p>Reconcile size labels, colour-specific packaging and any separately purchased components against the new mix as well. A garment total of 120 does not prove that 120 previously ordered labels still match the combinations. Record unused components separately with the agreed owner, charge and storage arrangement.</p>\n<p>Before releasing the revised order, obtain one written answer covering accepted quantities, current price, outstanding components and the relevant readiness date. Mark any unconfirmed combination as open. Keep the worksheet as an allocation record; submitting it does not make the proposed mix an agreed manufacturing term.</p>"
       }
     ],
     "faq": [
@@ -1561,7 +1566,7 @@
         "https://www.diyasiunderwear.com/products"
       ]
     ],
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-11T09:00:00+08:00",
     "relatedManufacturers": [
       "low-moq-underwear-manufacturer",
       "private-label-underwear-manufacturer"
@@ -1713,7 +1718,7 @@
     "title": "Underwear Manufacturing Cost Breakdown and Landed Cost Calculator",
     "category": "Cost planning",
     "publishedAt": "2026-01-22",
-    "desc": "Use this underwear manufacturing cost breakdown to compare garment price, branding, packaging and freight. Model landed cost for a proposed order.",
+    "desc": "Compare underwear order costs per sellable unit, then reconcile replacements and confirmed credits after receiving. Keep proposed remedies out of the final cost until agreed.",
     "models": [
       "DYS201",
       "LS006",
@@ -1766,6 +1771,11 @@
       {
         "title": "Compare cost per saleable piece",
         "text": "For an illustrative order, 300 pieces at USD 1.50 give a garment subtotal of USD 450. If quoted packaging adds USD 30, the subtotal becomes USD 480 before freight, duties and other costs. Divide the final total by saleable units. These figures illustrate the calculation only. Enter the amounts from your own quotation in the calculator."
+      },
+      {
+        "title": "Reconcile the estimate after receiving, credits and replacements",
+        "text": "Keep the original estimate and add a receiving reconciliation instead of overwriting the assumptions. Record the cost actually incurred, the number of garments received, the number accepted for sale and any unresolved shortage or quality finding. A requested credit is not yet a reduction in cost, and an expected replacement is not yet saleable stock.",
+        "bodyHtml": "\n\n<p>For a hypothetical order with USD 900 of incurred costs and 300 garments received, 12 units remain unfit for sale pending resolution. The current denominator is 288, so USD 900 ÷ 288 = USD 3.125, approximately USD 3.13 per saleable garment. The original USD 3.00 calculation used all 300 and no longer describes the accepted stock.</p>\n<div aria-label=\"Reconcile the estimate after receiving, credits and replacements\" class=\"table-scroll\" role=\"region\" style=\"overflow-x:auto\" tabindex=\"0\"><table><caption>Separate possible remedies; do not combine them automatically</caption><thead><tr><th>Confirmed outcome</th><th>Calculation in this example</th><th>Evidence needed</th></tr></thead><tbody><tr><td>USD 36 credit, no replacement</td><td>(900 − 36) ÷ 288 = USD 3.00</td><td>Confirmed credit and treatment of the 12 excluded garments</td></tr><tr><td>12 accepted replacements, USD 24 additional delivery cost, no credit</td><td>(900 + 24) ÷ 300 = USD 3.08</td><td>Replacement receipt and acceptance, delivery charge and original-item disposition</td></tr><tr><td>Remedy still proposed</td><td>Keep USD 900 and 288 as the current observed inputs</td><td>Open claim recorded separately; do not book a promised outcome as completed</td></tr></tbody></table></div>\n<p>The figures are invented and do not state DIYASI's defect rate, refund policy or replacement terms. The two completed outcomes are alternatives. Adding the credit from one to the replacement from the other would describe a different agreement that would need its own evidence.</p>\n<p>Use the existing calculator for the scope of inputs it displays. Keep credits and remedy details in your reconciliation record rather than entering a negative charge into an unrelated field or increasing quantities before stock arrives. Ask your adviser how recoverable tax and accounting adjustments should be handled; this buying comparison does not determine their treatment.</p>"
       }
     ],
     "faq": [
@@ -1780,7 +1790,7 @@
         "https://www.diyasiunderwear.com/products"
       ]
     ],
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-11T09:00:00+08:00",
     "relatedManufacturers": [
       "low-moq-underwear-manufacturer",
       "private-label-underwear-manufacturer"

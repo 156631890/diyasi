@@ -170,7 +170,7 @@ export default async function ResourceDetailPage({ params }: Props) {
           {a.sections.map((s, i) => (
             <section key={s.title} id={"section-" + (i + 1)}>
               <h2>{s.title}</h2>
-              <p>{s.text}</p>{i === 0 && <ArticleSourcingLink slug={a.slug} />}
+              <p>{s.text}</p>{s.bodyHtml && <div dangerouslySetInnerHTML={{__html:s.bodyHtml}} />}{i === 0 && <ArticleSourcingLink slug={a.slug} />}
               {s.modelExample && <ModelExample parts={s.modelExample} />}
               {s.references?.map(([label, href]) => (
                 <p key={href}><a href={href} className="d-text-link">{label}</a></p>

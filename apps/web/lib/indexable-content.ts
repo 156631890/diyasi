@@ -202,6 +202,7 @@ export const indexableContent = {
     ...newsEntries,
     ...productEntries,
   ].map(entry => {
+    if (["/resources/private-label-underwear-moq-guide", "/resources/unit-cost-custom-underwear-manufacturing"].includes(entry.path)) return {...entry,lastModified:"2026-12-11"};
     const updated = /^(?:\/(?:news|guides|resources)\/|\/ru\/manufacturers\/)/.test(entry.path) ||
       ["/", "/es", "/ru", "/fr", "/de", "/it", "/manufacturers"].includes(entry.path) ||
       productEntries.some(product => product.path === entry.path);
