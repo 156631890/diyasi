@@ -1953,7 +1953,10 @@ details[open] > .d-disclosure::after {
     height: 300px;
   }
   .d-service-sections {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .d-service-section h2, .d-service-hero h1, .d-service-intro h2 {
+    overflow-wrap: anywhere;
   }
   .d-service-intro h2 {
     font-size: 38px;
