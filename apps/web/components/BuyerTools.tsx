@@ -29,7 +29,7 @@ export function StylePair({ kind }: { kind: "gusset" | "cut" | "catalogue" | "de
   const cut = kind === "cut";
   const models: Model[] = cut ? ["DYS201", "LS006"] : ["DYS323", "DYS314"];
   const heading = {
-    gusset: "Can seamless underwear have a cotton gusset?",
+    gusset: "Bonded or stitched?",
     cut: "Compare the back coverage",
     catalogue: "Choose by gusset finish and cut",
     development: "Specify the join on your sample",
@@ -37,7 +37,7 @@ export function StylePair({ kind }: { kind: "gusset" | "cut" | "catalogue" | "de
   return <section className={s.panel} aria-label={heading}>
     <h2>{heading}</h2>
     <p>{cut ? "Both styles use a 95% cotton, 5% spandex body. Compare the rear panel and the leg edge on samples in the same size."
-      : kind === "gusset" ? "Yes. Both briefs use a 100% cotton gusset. One is bonded and the other is stitched."
+      : kind === "gusset" ? "Both seamless styles have a 100% cotton gusset."
       : kind === "catalogue" ? "Both have laser-cut edges and a 100% cotton gusset. Choose a style below to see its size chart."
       : "Ask for the same base pattern in both finishes to isolate the effect of the join. Record edge lift, puckering and measurements after washing."}</p>
     <div className={s.pair}>
