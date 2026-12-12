@@ -144,6 +144,11 @@ export function trackAnalyticsEvent(name: string, projectRoute?: string, product
     ? projectRoute
     : undefined;
   const selectedProduct = productId ? getIndexableProduct(productId) : undefined;
+  if (name === "quote_submitted" && productId === "") {
+    const details: Record<string, unknown> = context;
+    delete details.product_id;
+    delete details.item_name;
+  }
   (window as AnalyticsWindow).gtag?.("event", name, {
     ...context,
     ...(selectedProduct ? { product_id: selectedProduct.id, item_name: selectedProduct.title } : {}),

@@ -1,3 +1,5 @@
+import SeamlessGrid from "@/components/SeamlessGrid";
+import { StylePair } from "@/components/BuyerTools";
 import { collectionManufacturers } from "@/lib/sourcing-topics";
 import Image from "next/image";
 import Link from "next/link";
@@ -201,6 +203,7 @@ export default function CatalogPage({
           </Link>
         ))}
       </div>
+      {collection?.slug === "seamless-underwear" && page === 1 && !q && !search.sort && <StylePair kind="catalogue" />}
       <section className="d-catalog-body">
         <form action={path} method="get" className="d-catalog-toolbar">
           <p aria-live="polite">
@@ -233,7 +236,14 @@ export default function CatalogPage({
             Apply
           </button>
         </form>
-        {visible.length ? (
+        {collection?.slug === "seamless-underwear" && totalPages === 1 && !q ? (
+          <SeamlessGrid key={first(search.sort)} title={title} items={visible.map((p, i) => ({
+            fit: p.fit,
+            finish: ["DYS322", "DYS323"].includes(p.model_number) ? "Bonded" :
+              ["DYS301", "DYS302", "DYS306", "DYS311", "DYS314"].includes(p.model_number) ? "Stitched" : "Check with factory",
+            card: <ProductCard key={p.slug} product={p} priority={i < 4} />,
+          }))} />
+        ) : visible.length ? (
           <div className="d-product-grid">
             <h2 className="sr-only">{title} models available for comparison</h2>
             {visible.map((p, i) => (

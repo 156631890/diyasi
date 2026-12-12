@@ -109,7 +109,7 @@ export function trackConversionEvent(
     new CustomEvent("diyasi-conversion", { detail: { event } }),
   );
 
-  trackAnalyticsEvent(event, context.projectRoute);
+  trackAnalyticsEvent(event, context.projectRoute, event === "quote_submitted" ? context.productId : undefined);
   if (
     process.env.NEXT_PUBLIC_ENABLE_CONVERSION_BACKEND !== "true" ||
     getAnalyticsConsent() !== "granted"

@@ -1,3 +1,4 @@
+import { buyerUpdateDate, buyerUpdatePaths } from "@/lib/buyer-update";
 import { allLocalizedPages } from "./localized-pages";
 import { translatedPaths } from "./sourcing-translations";
 import { sourcingGuides, guideDate } from "./sourcing-guides";
@@ -202,6 +203,7 @@ export const indexableContent = {
     ...newsEntries,
     ...productEntries,
   ].map(entry => {
+    if (buyerUpdatePaths.has(entry.path)) return { ...entry, lastModified: buyerUpdateDate };
     if (["/resources/private-label-underwear-moq-guide", "/resources/unit-cost-custom-underwear-manufacturing"].includes(entry.path)) return {...entry,lastModified:"2026-12-11"};
     const updated = /^(?:\/(?:news|guides|resources)\/|\/ru\/manufacturers\/)/.test(entry.path) ||
       ["/", "/es", "/ru", "/fr", "/de", "/it", "/manufacturers"].includes(entry.path) ||

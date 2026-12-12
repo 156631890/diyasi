@@ -1,3 +1,4 @@
+import { ServiceDecision } from "@/components/BuyerTools";
 import Image from "next/image";
 import Link from "next/link";
 import JsonLd from "./JsonLd";
@@ -48,6 +49,7 @@ export default function ServicePage({
           <h2>{page.introTitle}</h2>
           <p>{page.intro}</p>
         </section>
+        {path === "/factory" && <ServiceDecision path={path} />}
         <div className="d-service-sections">
           {page.sections.map((s, i) => (
             <section key={s.title} className="d-service-section">

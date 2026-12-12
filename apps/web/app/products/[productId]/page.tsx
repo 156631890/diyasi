@@ -1,3 +1,4 @@
+import { ModelDecision } from "@/components/BuyerTools";
 import { ORGANIZATION_ID, WEBSITE_ID } from "@/lib/site-config";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -314,6 +315,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
           </div>
         )}
       </aside>
+      <ModelDecision model={p.model_number} />
       <BuyerGuidance guide={{
         ...guide,
         heading: `How to evaluate ${p.model_number} before ordering`,

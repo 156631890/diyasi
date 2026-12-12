@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { createContext, useContext, useMemo, useRef, useState, useSyncExternalStore } from "react";
-import { parseSampleIds, SAMPLE_LIMIT, SAMPLE_STORAGE_KEY } from "@/lib/sample-list";
+import { mergeSamples, parseSampleIds, SAMPLE_LIMIT, SAMPLE_STORAGE_KEY } from "@/lib/sample-list";
 import { trackAnalyticsEvent } from "@/lib/analytics";
 import { localeHref } from "@/lib/locale-routes";
 import { localizedProductName } from "@/lib/catalog-locales";
@@ -30,7 +30,7 @@ function save(ids: string[]) {
   catch { /* The selection remains available in this tab if storage is blocked. */ }
   window.dispatchEvent(new Event(changeEvent));
 }
-const SampleContext = createContext<{ selected: string[]; chosen: SampleProduct[]; toggle: (slug: string) => void; open: () => void }>({ selected: [], chosen: [], toggle: () => {}, open: () => {} });
+const SampleContext = createContext<{ selected: string[]; chosen: SampleProduct[]; toggle: (slug: string) => void; addStyles: (ids: string[]) => void; open: () => void }>({ selected: [], chosen: [], toggle: () => {}, addStyles: () => {}, open: () => {} });
 export const useSampleList = () => useContext(SampleContext);
 
 export function SampleButton({ productId, className }: { productId: string; className?: string }) {
@@ -40,6 +40,13 @@ export function SampleButton({ productId, className }: { productId: string; clas
   const { selected, toggle } = useSampleList();
   const added = selected.includes(productId);
   return <button type="button" className={className ?? s.addButton} aria-pressed={added} onClick={() => toggle(productId)}>{ru ? (added ? "✓ Сохранено — удалить" : "+ В список образцов") : es ? (added ? "✓ Guardado — eliminar" : "+ Añadir a muestras") : added ? "✓ Saved — remove from samples" : "+ Add to sample list"}</button>;
+}
+
+export function PairButton({ ids, className }: { ids: string[]; className: string }) {
+  const { selected, addStyles } = useSampleList();
+  return <button className={className} type="button" onClick={() => addStyles(ids)}>
+    {ids.every(id => selected.includes(id)) ? "Review selected samples" : "Add both to sample list"}
+  </button>;
 }
 
 export default function SampleList({ products, children }: { products: SampleProduct[]; children: React.ReactNode }) {
@@ -65,10 +72,25 @@ export default function SampleList({ products, children }: { products: SamplePro
     }
     setNotice("");
   }
+  function addStyles(ids: string[]) {
+    const approved = products.map(p => p.slug);
+    const current = parseSampleIds(snapshot(), approved);
+    const next = mergeSamples(current, ids, approved);
+    if (!next) {
+      setNotice("Your sample list holds up to " + SAMPLE_LIMIT + " styles. Remove a style to make room for this pair.");
+    } else {
+      setNotice("");
+      if (next.length > current.length) {
+        save(next);
+        next.filter(id => !current.includes(id)).forEach(id => trackAnalyticsEvent("sample_added", undefined, id));
+      }
+    }
+    open();
+  }
   function open() { dialog.current?.showModal(); trackAnalyticsEvent("sample_list_opened"); }
   const whatsapp = "https://wa.me/8618042579030?text=" + encodeURIComponent((ru ? "Здравствуйте, DIYASI! Хочу обсудить образцы этих моделей:\n" : spanish ? "Hola DIYASI, me gustaría consultar muestras de estos modelos:\n" : "Hello DIYASI, I would like to discuss samples for these styles:\n") + chosen.map(p => `${p.model_number}: ${SITE_ORIGIN}/products/${p.slug}`).join("\n") + (ru ? "\nУточните цвета, размеры, стоимость образцов и минимальные партии." : spanish ? "\nConfirmen colores, tallas, costes de muestras y cantidades mínimas." : "\nPlease confirm colors, sizes, sample costs and minimum quantities."));
   const showMobileBar = pathname === "/" || pathname === "/products" || pathname.startsWith("/products/");
-  return <SampleContext.Provider value={{ selected, chosen, toggle, open }}>
+  return <SampleContext.Provider value={{ selected, chosen, toggle, addStyles, open }}>
     {children}
     {showMobileBar && <div className={s.mobileBar}><Link href="/products">Browse styles</Link><button onClick={open}>Sample list <span>{selected.length}</span></button></div>}
     <dialog ref={dialog} className={s.dialog} aria-labelledby="sample-list-title">

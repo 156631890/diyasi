@@ -1,4 +1,5 @@
 "use client";
+import { resolveBrief } from "@/lib/buyer-brief";
 import { Suspense } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
@@ -10,14 +11,21 @@ import ContentFaq from "@/components/ContentFaq";
 
 function ContactFlow() {
   const search = useSearchParams();
-  const product = resolveReviewedProductTitle(search.get("productId"));
+  const samples = search.get("samples") === "1";
+  const id = samples ? null : search.get("productId");
+  const product = resolveReviewedProductTitle(id);
+  const brief = resolveBrief(search);
   return (
     <QuoteFlow
-      key={product ?? "contact"}
-      page="contact page"
+      key={JSON.stringify([product, brief, samples])}
+      page={brief?.topic ?? "contact page"}
+      brief={brief}
+      editableProductId={samples ? undefined : (product && id) || ""}
+      category={brief?.womens ? "Women's underwear" : ""}
+      initialRoute={brief?.route}
       source={product ? "product" : "contact"}
       product={product}
-      includeSamples={search.get("samples") === "1"}
+      includeSamples={samples}
     />
   );
 }

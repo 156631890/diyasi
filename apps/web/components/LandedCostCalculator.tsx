@@ -1,4 +1,7 @@
 "use client";
+import Link from "next/link";
+import { costLink } from "@/lib/buyer-brief";
+import { trackConversionEvent } from "@/lib/conversion-events";
 import { useState, type FormEvent } from "react";
 import { calculateLandedCost, type LandedCostInput } from "@/lib/landed-cost";
 import { downloadCsv, makeCsv } from "@/lib/buyer-export";
@@ -28,7 +31,7 @@ export default function LandedCostCalculator() {
   }
   return <section className="d-procurement-tool" id="cost-calculator">
     <h2>Landed cost calculator</h2>
-    <p>Use your own quotation. Enter all amounts in one currency and enter 0 for a cost that does not apply. Convert foreign-currency quotes before using this tool. Included costs must not be added twice. Values stay in this page and are not sent as an enquiry.</p>
+    <p>Use your own quotation. Enter all amounts in one currency and enter 0 for a cost that does not apply. Convert foreign-currency quotes before using this tool. Included costs must not be added twice. Your costs stay on this page. You can choose to carry just the purchased quantity into a quote draft.</p>
     <form onSubmit={submit} onChange={()=>{setCalculation(null);setError("");}}>
       <div className="d-tool-fields">
         <label>Currency code <input name="currency" required pattern="[A-Za-z]{3}" maxLength={3} placeholder="e.g. USD" autoComplete="off"/></label>
@@ -44,6 +47,9 @@ export default function LandedCostCalculator() {
         <p>Total cost: {calculation.currency} {calculation.result.total.toFixed(2)} · Per purchased unit: {calculation.currency} {calculation.result.perPurchased.toFixed(2)}</p>
         <p>Planning estimate from your inputs, not a DIYASI quotation. No retail margin, financing, returns or storage costs are included unless you included them in the relevant inputs.</p>
         <button type="button" className="d-text-link" onClick={()=>downloadCsv(makeCsv([["Input / result","Value","Currency"],...fields.map(f=>[f.label,calculation.input[f.key],f.key==="purchased"||f.key==="sellable"?"units":calculation.currency]),["Total",calculation.result.total,calculation.currency],["Per sellable unit",calculation.result.perSellable,calculation.currency]]),"underwear-landed-cost.csv")}>Download this calculation (CSV)</button>
+        <p>Only the purchased quantity will be copied. Choose a style and enter the target market on the next page.</p>
+        <Link prefetch={false} className="d-button" href={costLink(calculation.input.purchased)}
+          onClick={() => trackConversionEvent("resource_to_quote")}>Request an itemized quote for {calculation.input.purchased} pieces</Link>
       </div>}
     </div>
     <p><strong>Formula:</strong> (purchased units × (garment unit price + additional packing unit price) + development + freight + non-recoverable import costs) ÷ expected sellable units.</p>

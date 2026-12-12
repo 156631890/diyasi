@@ -44,7 +44,7 @@ export const collections = [
   {
     slug: "seamless-underwear",
     title: "Wholesale Seamless Underwear: Laser-Cut Styles",
-    seoTitle: "Wholesale Seamless Underwear | Laser-Cut Briefs & Thongs",
+    seoTitle: "Wholesale Seamless Panties | Compare Laser-Cut Styles",
     short: "Seamless",
     eyebrow: "Less is lovely",
     description:

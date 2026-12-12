@@ -13,10 +13,11 @@ export function inquiryPageContext() {
   if (resource && isPublicPath(`/resources/${resource}`)) relatedPath = `/resources/${resource}`;
   const from = current.searchParams.get("from");
   if (from && isPublicPath(from)) relatedPath = from;
+  const modelPath = /^\/products\/([^/]+)$/.exec(current.pathname)?.[1];
   return {
     source_path: current.pathname,
     related_path: relatedPath,
-    product_id: getPublicProduct(current.searchParams.get("productId") || "")?.id || "",
+    product_id: getPublicProduct(modelPath || current.searchParams.get("productId") || "")?.id || "",
     referrer_origin: referrerOrigin,
   };
 }

@@ -1,3 +1,4 @@
+import { StylePair } from "@/components/BuyerTools";
 import ModelExample from "@/components/ModelExample";
 import ArticleSourcingLink from "@/components/ArticleSourcingLink";
 import LandedCostCalculator from "@/components/LandedCostCalculator";
@@ -112,6 +113,8 @@ export default async function ResourceDetailPage({ params }: Props) {
           <time dateTime={a.updatedAt}>{a.updatedAt}</time>
         </p>
       </header>
+      {a.slug === "gusset-construction-womens-underwear-comfort-qc" && <StylePair kind="gusset" />}
+      {a.slug === "bikini-vs-brazilian-underwear" && <StylePair kind="cut" />}
       <div className="d-article-layout">
         <aside className="d-article-aside">
           <p className="d-eyebrow">In this guide</p>

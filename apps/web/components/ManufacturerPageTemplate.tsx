@@ -1,3 +1,6 @@
+import { stockLink } from "@/lib/buyer-brief";
+import { ServiceDecision } from "@/components/BuyerTools";
+import { buyerUpdateDate, buyerUpdatePaths } from "@/lib/buyer-update";
 import { formatCataloguePrice } from "@/lib/catalog-pricing";
 import ProductCard from "./ProductCard";
 import ResourceQuoteLink from "./ResourceQuoteLink";
@@ -29,7 +32,7 @@ export default function ManufacturerPageTemplate({page}:{page:ManufacturerPage})
   const examples = models.filter(model => formatCataloguePrice(model)).sort((a, b) => Number(a.price_from) - Number(b.price_from));
   const migrated=migratedArticle(page);
   const decision=manufacturerDecisions[page.slug];
-  const updatedAt = page.updatedAt ?? sourcingUpdatedAt;
+  const updatedAt = buyerUpdatePaths.has(path) ? buyerUpdateDate : page.updatedAt ?? sourcingUpdatedAt;
   const updatedDate = new Intl.DateTimeFormat("en-GB", {
     day: "numeric",
     month: "long",
@@ -41,6 +44,7 @@ export default function ManufacturerPageTemplate({page}:{page:ManufacturerPage})
     <JsonLd data={{"@context":"https://schema.org","@type":page.assessmentOnly?"WebPage":"Service","@id":absoluteUrl(manufacturerPath(page.slug))+"#service",name:page.h1,...(!page.assessmentOnly?{serviceType:page.h1,provider:{"@id":ORGANIZATION_ID},areaServed:companyInfo.exportMarkets}:{}),description:page.intro,url:absoluteUrl(manufacturerPath(page.slug))}}/>
     <JsonLd data={{"@context":"https://schema.org","@type":"FAQPage",mainEntity:manufacturerFaq(page).map(([q,a])=>({"@type":"Question",name:q,acceptedAnswer:{"@type":"Answer",text:a}}))}}/>
     <header className="d-article-head"><nav className="d-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/manufacturers">Manufacturers</Link></nav><p className="d-eyebrow">{page.assessmentOnly ? "Category feasibility enquiry" : "Manufacturing & sourcing"}</p><h1>{page.h1}</h1><p>{page.description}</p><p className="d-fineprint">By <Link href="/about">DIYASI</Link> · Published <time dateTime="2026-10-31">31 October 2026</time> · Updated <time dateTime={updatedAt}>{updatedDate}</time></p></header>
+    <ServiceDecision path={path} />
     <div className="d-article-layout"><aside className="d-article-aside"><p className="d-eyebrow">Plan your order</p><nav aria-label="Page contents"><a href="#specifications">Specifications</a><a href="#decision-record">Approval checklist</a><a href="#production">Order workflow</a><a href="#questions">Questions</a></nav><Link className="d-text-link" href={`/contact?from=${encodeURIComponent(path)}#quote-form`}>Discuss your brief</Link></aside>
     <article className="d-article-body"><p className="d-article-answer">{page.intro}</p>
       {page.assessmentOnly && <p><strong>Capability requires confirmation.</strong> This page is a procurement assessment, not an offer of a verified production range for this category.</p>}
@@ -63,6 +67,8 @@ export default function ManufacturerPageTemplate({page}:{page:ManufacturerPage})
           <h2>{section.title}</h2>
           <p>{section.text}</p>
           {section.rows && <SourcingTable rows={section.rows} label={section.title}/>}
+          {page.slug === "low-moq-underwear-manufacturer" && section.rows?.[0]?.[0] === "Proposed split per style" &&
+            <p><Link className="d-text-link" href={stockLink(path)}>Edit these sizes and colours for DYS201</Link></p>}
           {section.references?.map(([label, href]) => (
             <p key={href}><Link href={href} className="d-text-link">{label}</Link></p>
           ))}
@@ -77,6 +83,6 @@ export default function ManufacturerPageTemplate({page}:{page:ManufacturerPage})
       <section className="d-source-links"><h2>Related manufacturing services</h2>{page.relatedManufacturers.map(slug=><p key={slug}><Link href={manufacturerPath(slug)}>{manufacturerPages.find(p=>p.slug===slug)?.h1}</Link></p>)}<h2>Go deeper before requesting a quote</h2>{page.resources.map(slug=><p key={slug}><Link href={`/resources/${slug}`}>{slug.replaceAll("-"," ")}</Link></p>)}<p><Link href="/oem-odm">OEM / ODM process</Link> · <Link href="/fabrics">Material information</Link> · <Link href="/about">Company identity and evidence</Link></p><p>Specifications above come from the published DIYASI catalogue and company pages. They are supplier information, not an independent audit or a substitute for order-specific confirmation.</p></section>
       <p><Link className="d-button" href={`/contact?from=${encodeURIComponent(path)}#quote-form`}>Send your manufacturing brief</Link></p>
     </article></div>
-    {migrated && <><JsonLd data={{"@context":"https://schema.org","@type":"Article","@id":absoluteUrl(manufacturerPath(page.slug))+"#sourcing-notes",headline:migrated.title,datePublished:migrated.publishedAt,dateModified:"2026-10-31",author:{"@id":ORGANIZATION_ID},publisher:{"@id":ORGANIZATION_ID},citation:migrated.references.map(r=>r[1]),image:absoluteUrl(migrated.coverImage)}}/><section className="d-section d-related"><h2>Styles from the original sourcing guide</h2><div className="d-product-grid">{catalogProducts.filter(p=>migrated.models.includes(p.model_number)).map(p=><ProductCard key={p.slug} product={p}/>)}</div></section><section className="d-section d-reading"><h2>Keep exploring</h2>{(resourceRelatedLinks[migrated.slug]??[]).map(r=><Link className="d-text-link" key={r.href} href={r.href}>{r.label}</Link>)}</section></>}
+    {migrated && <><JsonLd data={{"@context":"https://schema.org","@type":"Article","@id":absoluteUrl(manufacturerPath(page.slug))+"#sourcing-notes",headline:migrated.title,datePublished:migrated.publishedAt,dateModified:buyerUpdatePaths.has(path) ? updatedAt : "2026-10-31",author:{"@id":ORGANIZATION_ID},publisher:{"@id":ORGANIZATION_ID},citation:migrated.references.map(r=>r[1]),image:absoluteUrl(migrated.coverImage)}}/><section className="d-section d-related"><h2>Styles from the original sourcing guide</h2><div className="d-product-grid">{catalogProducts.filter(p=>migrated.models.includes(p.model_number)).map(p=><ProductCard key={p.slug} product={p}/>)}</div></section><section className="d-section d-reading"><h2>Keep exploring</h2>{(resourceRelatedLinks[migrated.slug]??[]).map(r=><Link className="d-text-link" key={r.href} href={r.href}>{r.label}</Link>)}</section></>}
   </main>;
 }

@@ -1,4 +1,8 @@
 "use client";
+import manifest from "@/data/public-manifest.json";
+import { getPublicProduct } from "@/lib/public-routing";
+import { modelCode, stockId, stockExample, summarizeStock, type BuyerBrief } from "@/lib/buyer-brief";
+import StockGrid from "./StockGrid";
 import Link from "next/link";
 
 import { FormEvent, useEffect, useRef, useState } from "react";
@@ -21,6 +25,8 @@ type QuoteFlowProps = {
   category?: string;
   initialRoute?: ProjectRouteId;
   includeSamples?: boolean;
+  brief?: BuyerBrief;
+  editableProductId?: string;
 };
 
 type FormState = {
@@ -57,11 +63,18 @@ const categories = [
 export default function QuoteFlow({
   page,
   source = "contact",
-  product,
+  product: originalProduct,
+  brief,
+  editableProductId,
   category = "",
   initialRoute,
   includeSamples = false,
 }: QuoteFlowProps) {
+  const [model, setModel] = useState(editableProductId ?? "");
+  const picked = getPublicProduct(model);
+  const product = editableProductId === undefined ? originalProduct : picked ? modelCode(picked.id) + " · " + picked.title : undefined;
+  const [grid, setGrid] = useState(stockExample);
+  const [attached, setAttached] = useState(Boolean(brief?.stock));
   const samples = useSampleList();
   const chosen = includeSamples ? samples.chosen : [];
   const [stage, setStage] = useState<1 | 2>(1);
@@ -75,7 +88,7 @@ export default function QuoteFlow({
     role: "",
     category,
     projectRoute: initialRoute,
-    quantity: "",
+    quantity: brief?.quantity ?? "",
     market: "",
     material: "",
     color: "",
@@ -85,9 +98,11 @@ export default function QuoteFlow({
     name: "",
     email: "",
     company: "",
-    notes: "",
+    notes: brief?.notes ?? "",
     website: "",
   });
+  const stock = attached && model === stockId && form.projectRoute === "ready-stock" && form.category === "Women's underwear" ? summarizeStock(grid) : null;
+  const quantity = stock ? String(stock.total) : form.quantity;
   const started = useRef(false);
   const submission = useRef<{ body: string; id: string } | null>(null);
   const [reference, setReference] = useState("");
@@ -123,7 +138,8 @@ export default function QuoteFlow({
       `Buyer role: ${form.role}`,
       `Product category: ${form.category}`,
       `Project route: ${form.projectRoute}`,
-      `Estimated quantity: ${form.quantity}`,
+      `Estimated quantity: ${quantity}`,
+      stock?.text ?? "",
       `Target market: ${form.market}`,
       `Material direction: ${form.material}`,
       `Color direction: ${form.color}`,
@@ -139,6 +155,7 @@ export default function QuoteFlow({
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (status === "submitting" || status === "submitted" || (stock && !stock.total)) return;
     startQuote();
     if (stage === 1) {
       if (!form.projectRoute) {
@@ -161,19 +178,20 @@ export default function QuoteFlow({
           website: form.website,
           country: form.market,
           category: form.category,
-          quantity: form.quantity,
+          quantity,
           project_route: form.projectRoute,
           private_label: form.label,
           packaging: form.packaging,
           launch_date: form.timeline,
           ...inquiryPageContext(),
+          ...(editableProductId !== undefined || includeSamples ? { product_id: getPublicProduct(model)?.id ?? "" } : {}),
           ...(includeSamples ? { product_ids: chosen.map(p => p.slug) } : {}),
           ...(includeSamples ? { sample_quantities: Object.fromEntries(chosen.filter(p => sampleQuantities[p.slug]).map(p => [p.slug, sampleQuantities[p.slug]])) } : {}),
       };
       submission.current = inquirySubmissionKey(submission.current, JSON.stringify(payload));
       const result = await postInquiry(payload, submission.current.id);
       if (result.kind === "saved") {
-        trackConversionEvent("quote_submitted");
+        trackConversionEvent("quote_submitted", { projectRoute: form.projectRoute, productId: editableProductId === undefined ? undefined : model });
         setReference(result.id);
         setTeamNotification(result.teamNotification);
         setStatus("submitted");
@@ -206,6 +224,7 @@ export default function QuoteFlow({
           <h2 className="card-title-standard mt-2 text-[#1d2521]">
             Tell us what you need
           </h2>
+          {brief && <p className="mt-2 text-sm">From · {brief.topic}. Review your draft before sending.</p>}
           {product ? (
             <p className="mt-2 text-sm leading-6 text-[#5f6b66]">
               Product context: {product}
@@ -218,8 +237,16 @@ export default function QuoteFlow({
       </div>
 
       {includeSamples && <aside className="d-inquiry-samples" aria-label="Selected samples"><strong>Selected samples</strong>{chosen.length ? <ul>{chosen.map(p => <li key={p.slug}><span>{p.model_number} · {p.product_name}</span><label>Estimated pieces for {p.model_number}<input className="input" type="number" min="1" max="9999999" inputMode="numeric" value={sampleQuantities[p.slug] ?? ""} onChange={event => setSampleQuantities(current => ({ ...current, [p.slug]: event.target.value }))} placeholder="Optional" /></label><button type="button" aria-label={`Remove ${p.model_number} from inquiry`} onClick={() => samples.toggle(p.slug)}>Remove</button></li>)}</ul> : <p>No styles selected. You can still send a general inquiry or <Link href="/products">browse the collection</Link>.</p>}<p className="d-fineprint">These styles and any per-style quantities will be included in your request. This is a sample inquiry, not a purchase.</p></aside>}
+      {stage === 2 && stock && <p className="whitespace-pre-line text-sm">{stock.text}{"\n"}Total · {quantity} pieces</p>}
       {stage === 1 ? (
         <div className="grid gap-4 md:grid-cols-2">
+          {editableProductId !== undefined && <label className="grid gap-2 text-sm font-semibold md:col-span-2">
+            Catalogue reference (optional)
+            <select className="input" value={model} onChange={event => setModel(event.target.value)}>
+              <option value="">No model selected</option>
+              {manifest.products.map(p => <option key={p.id} value={p.id}>{modelCode(p.id)} · {p.title}</option>)}
+            </select>
+          </label>}
           <label className="grid gap-2 text-sm font-semibold text-[#1d2521]">
             Your role
             <select
@@ -269,7 +296,10 @@ export default function QuoteFlow({
               </p>
             ) : null}
           </div>
-          <label className="grid gap-2 text-sm font-semibold text-[#1d2521]">
+          {stock ? <div className="min-w-0 md:col-span-2"><StockGrid rows={grid} onChange={setGrid} onDetach={() => {
+            update("quantity", stock.total ? quantity : "");
+            setAttached(false);
+          }} /></div> : <label className="grid gap-2 text-sm font-semibold text-[#1d2521]">
             Estimated quantity
             <input
               className="input"
@@ -278,7 +308,7 @@ export default function QuoteFlow({
               value={form.quantity}
               onChange={(event) => update("quantity", event.target.value)}
             />
-          </label>
+          </label>}
           <label className="grid gap-2 text-sm font-semibold text-[#1d2521]">
             Target market
             <input
@@ -400,7 +430,7 @@ export default function QuoteFlow({
         <button
           className="btn btn-primary disabled:cursor-not-allowed disabled:opacity-60"
           type="submit"
-          disabled={status === "submitting" || status === "submitted"}
+          disabled={status === "submitting" || status === "submitted" || (stock !== null && !stock.total)}
         >
           {stage === 1
             ? "Continue"
