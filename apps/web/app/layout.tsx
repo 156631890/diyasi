@@ -4,11 +4,9 @@ import localFont from "next/font/local";
 import SiteFooter from "@/components/SiteFooter";
 import TopNav from "@/components/TopNav";
 import JsonLd from "@/components/JsonLd";
-import ProductComparison from "@/components/ProductComparison";
+import SelectionTools from "@/components/SelectionTools";
 import AnalyticsConsent from "@/components/AnalyticsConsent";
 import FloatingContactBar from "@/components/FloatingContactBar";
-import SampleList from "@/components/SampleList";
-import { catalogProducts } from "@/lib/catalog-source";
 import {
   absoluteUrl,
   SITE_DESCRIPTION,
@@ -25,12 +23,12 @@ import "./news/news.css";
 const headingFont = localFont({
   src: [
     {
-      path: "../public/fonts/cormorant-normal.woff2",
+      path: "../public/fonts/cormorant-normal-core.woff2",
       weight: "400 600",
       style: "normal",
     },
     {
-      path: "../public/fonts/cormorant-italic.woff2",
+      path: "../public/fonts/cormorant-italic-core.woff2",
       weight: "400 600",
       style: "italic",
     },
@@ -39,7 +37,7 @@ const headingFont = localFont({
   display: "swap",
 });
 const bodyFont = localFont({
-  src: "../public/fonts/manrope-normal.woff2",
+  src: "../public/fonts/manrope-normal-core.woff2",
   weight: "400 700",
   variable: "--font-body",
   display: "swap",
@@ -153,43 +151,13 @@ export default async function RootLayout({
             ],
           }}
         />
-        <ProductComparison
-          products={catalogProducts.map(
-            ({
-              slug,
-              product_name,
-              model_number,
-              image_url,
-              fabric,
-              fit,
-              rise,
-              size,
-              moq,
-              price_text,
-              price_checked_at,
-            }) => ({
-              slug,
-              product_name,
-              model_number,
-              image_url,
-              fabric,
-              fit,
-              rise,
-              size,
-              moq,
-              price_text,
-              price_checked_at,
-            }),
-          )}
-        >
-          <SampleList products={catalogProducts.map(({ slug, product_name, model_number, image_url, fit }) => ({ slug, product_name, model_number, image_url, fit }))}>
+        <SelectionTools>
           <TopNav initialLang={htmlLang === "ru" ? "ru" : lang} />
           {children}
           <SiteFooter initialLang={htmlLang === "ru" ? "ru" : lang} />
           <FloatingContactBar contacts={{ whatsapp: companyInfo.whatsapp, email: companyInfo.emailPrimary, phone: companyInfo.phone, phoneHref: companyInfo.phoneHref, linkedin: companyInfo.linkedin, facebook: companyInfo.facebook }} />
           <AnalyticsConsent />
-          </SampleList>
-        </ProductComparison>
+        </SelectionTools>
       </body>
     </html>
   );

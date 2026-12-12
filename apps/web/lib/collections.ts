@@ -8,7 +8,7 @@ export const collections = [
     short: "For her",
     eyebrow: "Everyday, considered",
     description:
-      "Compare wholesale women's panties by rear coverage, body fabric and leg finish. Review coverage, sizes and component fabrics before requesting samples.",
+      "Compare wholesale women's panties in cotton, lace and seamless fabrics. Check sizes, sample options and the 120-piece catalogue minimum per style.",
     imageModel: "LS006",
   },
   {

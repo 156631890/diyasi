@@ -274,7 +274,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     eyebrow: "Fabrics & finishes",
     metaTitle: "Underwear Fabrics and Finishes: Cotton, Lace, Seamless",
     description:
-      "Compare underwear fabrics and finishes using component composition and sample checks. Review DIYASI cotton-spandex, cotton-lace and polyamide-spandex references.",
+      "Choose fabrics for finished underwear. Compare cotton-spandex, lace and seamless polyamide styles by body, gusset, fabric weight and leg finish.",
     image: "/media/editorial/cotton-lace-story.png",
     imageAlt: "Illustrative cotton, lace and fabric still life",
     introTitle: "The right fabric starts with the right brief.",

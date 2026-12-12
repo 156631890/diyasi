@@ -31,6 +31,8 @@ export function resolveBrief(search: Pick<URLSearchParams, "get">): BuyerBrief |
   if (search.get("samples") === "1") {
     if (from === "/resources/gusset-construction-womens-underwear-comfort-qc" || from === "/resources/bikini-vs-brazilian-underwear" || from === "/products/seamless-underwear" || from === seamlessPath)
       return { topic: "Sample comparison", womens: true, notes: "Please confirm which matching sample sizes are available and quote each selected style separately." };
+    if (/^\/(news|resources|products|manufacturers)\/[a-z0-9-]+$/.test(from) || from === "/fabrics")
+      return { topic: "Sample shortlist", notes: "Please confirm sample availability, cost and lead time for each selected model." };
     return;
   }
   if (from === costPath) {
@@ -41,7 +43,8 @@ export function resolveBrief(search: Pick<URLSearchParams, "get">): BuyerBrief |
       notes: "Please itemize garments, labels, packaging, development and freight separately. Include the currency, delivery terms and quote validity."
     };
   }
-  if (from === stockPath || from === "/products/" + stockId || from === "/resources/120-pcs-moq-underwear-manufacturer") {
+  const orderGuide = ["/guides/starting-an-underwear-brand", "/guides/underwear-moq-explained", "/guides/underwear-manufacturing-cost"].includes(from);
+  if ((orderGuide && productId === stockId && search.get("plan") === "stock120") || from === stockPath || from === "/products/" + stockId || from === "/resources/120-pcs-moq-underwear-manufacturer") {
     const stock = productId === stockId && search.get("plan") === "stock120";
     return { topic: "Stock availability", route: "ready-stock", stock, womens: stock,
       notes: stock ? "Please check each requested size and colour and flag any substitutions before quoting." : "" };

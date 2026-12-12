@@ -1,3 +1,5 @@
+import { modelMentions } from "@/lib/buyer-comparisons";
+import { BuyingChoices } from "@/components/BuyingChoices";
 import { StylePair } from "@/components/BuyerTools";
 import ModelExample from "@/components/ModelExample";
 import ArticleSourcingLink from "@/components/ArticleSourcingLink";
@@ -83,6 +85,7 @@ export default async function ResourceDetailPage({ params }: Props) {
             url: absoluteUrl("/about"),
           },
           publisher: { "@id": ORGANIZATION_ID },
+        ...modelMentions("/resources/" + a.slug),
           mainEntityOfPage: absoluteUrl("/resources/" + a.slug),
           citation: [...new Set([...a.references, ...sectionReferences].map(([, href]) => href))],
         }}
@@ -113,6 +116,7 @@ export default async function ResourceDetailPage({ params }: Props) {
           <time dateTime={a.updatedAt}>{a.updatedAt}</time>
         </p>
       </header>
+      <BuyingChoices path={"/resources/" + a.slug} />
       {a.slug === "gusset-construction-womens-underwear-comfort-qc" && <StylePair kind="gusset" />}
       {a.slug === "bikini-vs-brazilian-underwear" && <StylePair kind="cut" />}
       <div className="d-article-layout">

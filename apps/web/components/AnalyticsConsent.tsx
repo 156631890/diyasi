@@ -1,5 +1,7 @@
 "use client";
 
+import { resolveBrief } from "@/lib/buyer-brief";
+import { getPublicProduct } from "@/lib/public-routing";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { usePathname } from "next/navigation";
 import {
@@ -42,7 +44,27 @@ export default function AnalyticsConsent() {
     trackAnalyticsEvent("page_view");
     const context = safeAnalyticsContext(pathname);
     if (context?.product_id) trackAnalyticsEvent("product_view");
+    if (pathname === "/contact" && resolveBrief(new URLSearchParams(window.location.search))?.stock) {
+      trackAnalyticsEvent("stock_plan_opened", "ready-stock");
+    }
   }, [pathname, consent]);
+
+  useEffect(() => {
+    if (consent !== "granted") return;
+    function trackChoice(event: MouseEvent) {
+      const anchor = event.target instanceof Element ? event.target.closest("main a") : null;
+      if (!(anchor instanceof HTMLAnchorElement) || anchor.origin !== window.location.origin) return;
+      const path = anchor.pathname;
+      if (path === "/downloads/diyasi-size-comparison.csv") {
+        trackAnalyticsEvent("size_sheet_clicked");
+      } else if (path.startsWith("/products/")) {
+        const product = getPublicProduct(path.slice("/products/".length));
+        if (product) trackAnalyticsEvent("model_link_clicked", undefined, product.id);
+      }
+    }
+    document.addEventListener("click", trackChoice, true);
+    return () => document.removeEventListener("click", trackChoice, true);
+  }, [consent]);
 
   if (!safeAnalyticsContext(pathname)) return null;
   function choose(value: "granted" | "denied") {

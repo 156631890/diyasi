@@ -1,0 +1,342 @@
+{
+  "/news/100-cotton-vs-cotton-spandex-underwear-labels": {
+    "q": "Is 95% cotton the same as pure cotton?",
+    "answer": "A 95/5 fabric contains 5% spandex. A separate cotton lining or decorative trim can have a different composition.",
+    "models": [
+      [
+        "DYS201",
+        "Bikini fabric · 95% cotton, 5% spandex."
+      ],
+      [
+        "LS006",
+        "Body · 95% cotton, 5% spandex. Lace · 80% polyamide, 20% spandex."
+      ]
+    ],
+    "check": "Ask for the body, lining and lace on separate lines of the specification. Check the label proof against the approved sample.",
+    "label": "Compare a cotton gusset with a cotton body",
+    "link": "/news/cotton-gusset-vs-cotton-underwear-components"
+  },
+  "/news/trunks-vs-boxer-briefs-sourcing-notes": {
+    "q": "Which is longer, trunks or boxer briefs?",
+    "answer": "Trunks often have shorter legs, but the category alone cannot tell you which sample is longer. These two listings use different measurement labels.",
+    "models": [
+      [
+        "M006",
+        "Mid-rise trunk · listed five-inch leg."
+      ],
+      [
+        "M007",
+        "Regular-rise boxer brief · listed four-inch inseam."
+      ]
+    ],
+    "check": "Both list stretch polyester and modal lining. Ask for crotch seam to inner hem on both samples in the same size before comparing lengths.",
+    "label": "See the men's boxer brief range",
+    "link": "/products/mens-boxer-briefs"
+  },
+  "/news/cotton-gusset-vs-cotton-underwear-components": {
+    "q": "Can just the lining be 100% cotton?",
+    "answer": "Yes. The gusset is the panel at the crotch. Its fibre content can differ from the body, even on a cotton-rich style.",
+    "models": [
+      [
+        "DYS323",
+        "Body · 80% polyamide, 20% spandex. Gusset · 100% cotton."
+      ],
+      [
+        "DYS214",
+        "Body · 95% combed cotton, 5% spandex. Gusset · 95% cotton, 5% spandex."
+      ]
+    ],
+    "check": "Write down both compositions before choosing a label. Ask separately how the panel is attached.",
+    "label": "See bonded and stitched gusset photographs",
+    "link": "/resources/gusset-construction-womens-underwear-comfort-qc"
+  },
+  "/news/womens-boxer-vs-boyshort-underwear-names": {
+    "q": "What separates a women's boxer from a boyshort?",
+    "answer": "Start with the waistband and the amount of thigh covered. The size M DYS214 factory sheet lists a 20.2 cm side seam and a 27.6 cm rise.",
+    "models": [
+      [
+        "DYS214",
+        "Regular-rise boyshort · 40.2 cm flat hip width in M."
+      ],
+      [
+        "DYS215",
+        "Regular-rise boxer · wide waistband and combed cotton stretch body."
+      ]
+    ],
+    "check": "A flat hip width is a garment measurement. Ask for the same points on DYS215 and compare leg openings after sitting.",
+    "label": "Review boyshort stretch and fit",
+    "link": "/news/womens-boyshorts-vs-long-leg-underwear"
+  },
+  "/news/underwear-fabric-gsm-thickness-opacity-guide": {
+    "q": "Does higher GSM mean less show-through?",
+    "answer": "GSM measures fabric mass per square metre. The two factory body weights here differ by 10 g/m², and so do the fibres and cuts.",
+    "models": [
+      [
+        "DYS323",
+        "160 g/m² · polyamide-spandex body."
+      ],
+      [
+        "DYS214",
+        "170 g/m² · combed cotton-spandex body."
+      ]
+    ],
+    "check": "To compare opacity, use the same colour, stretch, backing and light. Record the observation separately from fabric weight.",
+    "label": "Compare underwear fabric options",
+    "link": "/fabrics"
+  },
+  "/news/mens-briefs-vs-trunks-private-label-fit": {
+    "q": "Briefs or trunks for the first sample?",
+    "answer": "Choose a brief to avoid a thigh panel. Choose a trunk if the buyer wants a leg opening below the groin. Test the rise independently.",
+    "models": [
+      [
+        "M001",
+        "Low-rise brief · no-fly pouch and modal lining."
+      ],
+      [
+        "M004",
+        "Mid-rise trunk · no-fly front and modal lining."
+      ]
+    ],
+    "check": "Compare the seated waist position and the mark left by the leg edge. These styles also have different rises.",
+    "label": "Compare trunks and boxer brief lengths",
+    "link": "/news/trunks-vs-boxer-briefs-sourcing-notes"
+  },
+  "/news/thong-vs-g-string-t-string-underwear-buyers": {
+    "q": "How do the backs differ?",
+    "answer": "Look at the fabric between the legs and where it meets the waistband. A thong typically has a broader rear strip than a G-string.",
+    "models": [
+      [
+        "DYS204",
+        "Regular-rise G-string · narrow back."
+      ],
+      [
+        "DYS230",
+        "Low-rise T-string · Y-shaped back in this catalogue."
+      ]
+    ],
+    "check": "Request the rear strap width and the attachment point. For more material at the back, include a regular thong in the review.",
+    "label": "Browse cotton thongs and tangas",
+    "link": "/products/cotton-thongs"
+  },
+  "/news/tanga-vs-bikini-vs-thong-coverage-guide": {
+    "q": "Bikini or tanga for more coverage?",
+    "answer": "A bikini generally covers more of the seat. A tanga moves the back edge inward. Compare the rear panels at the same rise.",
+    "models": [
+      [
+        "DYS202",
+        "Regular-rise bikini · combed cotton stretch."
+      ],
+      [
+        "DYS208",
+        "Regular-rise tanga · intermediate back coverage."
+      ]
+    ],
+    "check": "Lay both flat, align the waistbands and measure the back at the same distance below the waist.",
+    "label": "Check a narrower string back",
+    "link": "/news/thong-vs-g-string-t-string-underwear-buyers"
+  },
+  "/resources/us-eu-underwear-size-labeling-preparation-startup-brands": {
+    "q": "What does size M measure?",
+    "answer": "For these two models the body chart gives M as a 73–77 cm waist and 96–100 cm hip. The finished briefs have different flat measurements.",
+    "models": [
+      [
+        "DYS201",
+        "M · 34 cm flat waist, 36 cm flat hip, 20.3 cm rise."
+      ],
+      [
+        "DYS323",
+        "M · 32 cm flat waist, 34 cm flat hip, 23 cm rise."
+      ]
+    ],
+    "check": "These are model-specific measurements in centimetres. Confirm the finished tolerances and your brand’s size labels instead of assigning a universal US or EU equivalent.",
+    "label": "Download the size comparison (CSV)",
+    "link": "/downloads/diyasi-size-comparison.csv"
+  },
+  "/resources/underwear-sampling-lead-time-guide": {
+    "q": "When does the sample clock start?",
+    "answer": "DIYASI gives 5–7 days as sample guidance after the brief is reviewed. Ask for a confirmed dispatch date and allow separate time for shipping and changes.",
+    "models": [
+      [
+        "DYS201",
+        "For an existing cut, specify stock colour, size and quantity."
+      ],
+      [
+        "DYS323",
+        "For a changed finish, specify the gusset attachment and edge treatment."
+      ]
+    ],
+    "check": "Ask for the sample charge, courier charge, dispatch date and revision allowance as separate items.",
+    "label": "Prepare a first-order brief",
+    "link": "/guides/starting-an-underwear-brand"
+  },
+  "/products/womens-panties": {
+    "q": "Which wholesale styles suit your first order?",
+    "answer": "Start with two different leg finishes. Ask for a dated list of available colours and sizes before splitting the order.",
+    "models": [
+      [
+        "DYS201",
+        "Low-rise bikini · 95% cotton, 5% spandex."
+      ],
+      [
+        "DYS314",
+        "High-waist full brief · laser-cut edges and stitched cotton gusset."
+      ]
+    ],
+    "check": "The catalogue shows 120 pieces per style. Confirm stock mixing and any separate label minimums in writing.",
+    "label": "Plan a low MOQ order",
+    "link": "/manufacturers/low-moq-underwear-manufacturer"
+  },
+  "/products/lace-underwear": {
+    "q": "Lace legs or a lace waistband?",
+    "answer": "Both references use 95% cotton and 5% spandex in the body. The lace is 80% polyamide and 20% spandex.",
+    "models": [
+      [
+        "LS006",
+        "Brazilian cut · lace at the waist and legs."
+      ],
+      [
+        "LS005",
+        "Low-rise thong · V-shaped lace waistband."
+      ]
+    ],
+    "check": "Check the lace return after stretching and inspect the inside care label. Use the same trim colour for comparison.",
+    "label": "Inspect the LS006 care label and pack",
+    "link": "/manufacturers/private-label-underwear-manufacturer"
+  },
+  "/products/thongs": {
+    "q": "Which thong rise suits your range?",
+    "answer": "Decide where the waistband should sit before choosing the width at the back. Both styles use combed cotton with spandex.",
+    "models": [
+      [
+        "DYS224",
+        "Regular-rise stretch thong."
+      ],
+      [
+        "DYS225",
+        "High-waist thong · listed through 2XL."
+      ]
+    ],
+    "check": "Confirm the sizes in the chosen colour before costing a mixed pack.",
+    "label": "Compare thong, G-string and T-string cuts",
+    "link": "/news/thong-vs-g-string-t-string-underwear-buyers"
+  },
+  "/products/cotton-underwear": {
+    "q": "How much cotton is in each part?",
+    "answer": "Use the style specification to separate body fabric from the lining. Check every component needed for your brand claim.",
+    "models": [
+      [
+        "DYS201",
+        "Low-rise bikini · listed fabric is 95% cotton and 5% spandex."
+      ],
+      [
+        "DYS214",
+        "Regular-rise boyshort · 95% cotton and 5% spandex in the gusset."
+      ]
+    ],
+    "check": "For a cotton-only requirement, request a separate specification and sample approval.",
+    "label": "Read the cotton and spandex label guide",
+    "link": "/news/100-cotton-vs-cotton-spandex-underwear-labels"
+  },
+  "/products/cotton-thongs": {
+    "q": "Compare two cotton waistband finishes",
+    "answer": "Start with a regular or mid-rise cut and record how the waistband stretches. Both styles list 95% combed cotton and 5% spandex.",
+    "models": [
+      [
+        "DYS224",
+        "Regular-rise thong · everyday cotton stretch."
+      ],
+      [
+        "DYS229",
+        "Mid-rise thong · zigzag stitching on the waistband."
+      ]
+    ],
+    "check": "Measure the relaxed and extended band on each sample using the same method.",
+    "label": "Compare more back shapes",
+    "link": "/news/thong-vs-g-string-t-string-underwear-buyers"
+  },
+  "/products/high-waist": {
+    "q": "High rise with more or less coverage?",
+    "answer": "A high waist describes the waistband position. Choose the leg opening and back coverage separately.",
+    "models": [
+      [
+        "DYS219",
+        "High-leg cotton brief · raised leg opening."
+      ],
+      [
+        "DYS314",
+        "Full brief · laser-cut leg edge and stitched cotton gusset."
+      ]
+    ],
+    "check": "Ask for front rise and back rise from agreed measuring points in one size.",
+    "label": "See high-waist thong options",
+    "link": "/products/thongs"
+  },
+  "/products/mens-underwear": {
+    "q": "Which men's cut should you sample?",
+    "answer": "Start with leg coverage and waistband position. Both models list modal lining with a polyester-spandex body.",
+    "models": [
+      [
+        "M001",
+        "Low-rise brief · no-fly front."
+      ],
+      [
+        "M007",
+        "Regular-rise boxer brief · listed four-inch inseam."
+      ]
+    ],
+    "check": "Check the body and pouch fabrics separately, then confirm each size and colour for the run.",
+    "label": "Prepare a men's private-label brief",
+    "link": "/manufacturers/mens-underwear-manufacturer"
+  },
+  "/products/mens-boxer-briefs": {
+    "q": "Compare plain and printed boxer briefs",
+    "answer": "Check the finished pattern before approving a printed version. A shared style number alone does not establish an identical fit.",
+    "models": [
+      [
+        "M007",
+        "Plain boxer brief · regular rise and a listed four-inch inseam."
+      ],
+      [
+        "M005 Print",
+        "Printed boxer brief · mid rise and modal pouch lining."
+      ]
+    ],
+    "check": "Confirm inseam, print placement and trim minimums separately on each quotation.",
+    "label": "Review print sample approval",
+    "link": "/news/printed-underwear-strike-off-artwork-approval"
+  },
+  "/manufacturers/mens-underwear-manufacturer": {
+    "q": "How do I brief a men's private-label sample?",
+    "answer": "Name the exact variant, body material, lining and waistband dimensions. Include a repeat size and colour reference for a printed order.",
+    "models": [
+      [
+        "M006",
+        "Plain mid-rise trunk · stretch-polyester body and modal lining."
+      ],
+      [
+        "M006 Print",
+        "Printed mid-rise trunk · contrast waistband and modal pouch lining."
+      ]
+    ],
+    "check": "Confirm whether the patterns match. Ask for separate minimums for print, branded elastic and packing.",
+    "label": "Compare men's cut and coverage",
+    "link": "/news/mens-briefs-vs-trunks-private-label-fit"
+  },
+  "/fabrics": {
+    "q": "Which fabric should I sample for finished underwear?",
+    "answer": "Select a garment by body fabric, lining and edge finish. These specifications apply to finished styles. Confirm any request for fabric by the roll separately.",
+    "models": [
+      [
+        "DYS201",
+        "95% cotton, 5% spandex · low-rise bikini."
+      ],
+      [
+        "DYS323",
+        "80% polyamide, 20% spandex · bonded 100% cotton gusset."
+      ]
+    ],
+    "check": "Ask for matching swatches and a finished sample before approving colour, stretch and recovery.",
+    "label": "Compare fabric weight and opacity",
+    "link": "/news/underwear-fabric-gsm-thickness-opacity-guide"
+  }
+}

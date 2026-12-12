@@ -1,5 +1,6 @@
 "use client";
 
+import HoverPhoto from "./HoverPhoto";
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import ProductPricing, { PricingNote } from "./ProductPricing";
@@ -33,7 +34,7 @@ export default function HomeFeaturedCollection({ products }: { products: HomeFea
     <section className={`${s.section} ${s.edit}`} id="featured">
       <div className={s.heading}><div><p className={s.eyebrow}>A GOOD PLACE TO BEGIN</p><h2>The everyday edit.</h2></div><div className={s.filters} role="group" aria-label="Filter featured styles">{["All", "Cotton", "Lace", "Seamless"].map(label => <button key={label} aria-pressed={filter === label} onClick={() => setFilter(label)}>{label}</button>)}</div></div>
       <div className={s.productGrid}>{shown.map(p => <article className={s.card} key={p.slug}>
-        <div className={s.productImage}><a href={`/products/${p.slug}`} aria-label={`View ${p.product_name}`}><Image src={p.image_url} alt={`${p.product_name}, style ${p.model_number}`} fill sizes="(max-width:700px) 46vw, 23vw" /><Image src={p.gallery_images[1] || p.image_url} alt="" fill sizes="(max-width:700px) 46vw, 23vw" className={s.alternate} /></a><button className={s.save} aria-label={`${selected.includes(p.slug) ? "Remove" : "Add"} ${p.model_number} ${selected.includes(p.slug) ? "from" : "to"} sample list`} aria-pressed={selected.includes(p.slug)} onClick={() => toggle(p.slug)}>{selected.includes(p.slug) ? "✓" : "+"}</button><button className={s.quick} onClick={() => openQuick(p)} onMouseEnter={preloadQuickView} onFocus={preloadQuickView}>Quick view</button></div>
+        <div className={s.productImage}><a href={`/products/${p.slug}`} aria-label={`View ${p.product_name}`}><Image src={p.image_url} alt={`${p.product_name}, style ${p.model_number}`} fill sizes="(max-width:700px) 46vw, 23vw" />{p.gallery_images[1] && <HoverPhoto src={p.gallery_images[1]} className={s.alternate} />}</a><button className={s.save} aria-label={`${selected.includes(p.slug) ? "Remove" : "Add"} ${p.model_number} ${selected.includes(p.slug) ? "from" : "to"} sample list`} aria-pressed={selected.includes(p.slug)} onClick={() => toggle(p.slug)}>{selected.includes(p.slug) ? "✓" : "+"}</button><button className={s.quick} onClick={() => openQuick(p)} onMouseEnter={preloadQuickView} onFocus={preloadQuickView}>Quick view</button></div>
         <div className={s.meta}><span>{p.material_label}</span><span>{p.model_number}</span></div><h3><a href={`/products/${p.slug}`}>{p.product_name}</a></h3><p>{p.fit} · {p.rise}</p><ProductPricing product={p} /><button className={s.cardAction} onClick={() => toggle(p.slug)}>{selected.includes(p.slug) ? "✓ Added to sample list" : "+ Add to sample list"}</button>
       </article>)}</div>
       <div className={s.browseAll}><Link className={s.outlineButton} href="/products/womens-panties" prefetch={false}>Discover all women’s styles</Link><PricingNote /></div>

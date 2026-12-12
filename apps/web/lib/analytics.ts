@@ -7,6 +7,9 @@ const origin = "https://www.yiwudiyasidress.com";
 const events = new Set([
   "page_view",
   "product_view",
+  "model_link_clicked",
+  "stock_plan_opened",
+  "size_sheet_clicked",
   "low_moq_route_selected",
   "quote_started",
   "quote_submit_attempt",

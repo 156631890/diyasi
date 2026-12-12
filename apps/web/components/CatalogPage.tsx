@@ -1,3 +1,4 @@
+import { BuyingChoices } from "@/components/BuyingChoices";
 import SeamlessGrid from "@/components/SeamlessGrid";
 import { StylePair } from "@/components/BuyerTools";
 import { collectionManufacturers } from "@/lib/sourcing-topics";
@@ -204,6 +205,7 @@ export default function CatalogPage({
         ))}
       </div>
       {collection?.slug === "seamless-underwear" && page === 1 && !q && !search.sort && <StylePair kind="catalogue" />}
+      {collection && page === 1 && !q && !search.sort && <BuyingChoices path={path} compact />}
       <section className="d-catalog-body">
         <form action={path} method="get" className="d-catalog-toolbar">
           <p aria-live="polite">

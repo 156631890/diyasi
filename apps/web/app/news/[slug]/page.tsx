@@ -1,3 +1,5 @@
+import { modelMentions } from "@/lib/buyer-comparisons";
+import { BuyingChoices } from "@/components/BuyingChoices";
 import ModelExample from "@/components/ModelExample";
 import ArticleSourcingLink from "@/components/ArticleSourcingLink";
 import { ORGANIZATION_ID } from "@/lib/site-config";
@@ -64,6 +66,7 @@ export default async function NewsDetailPage({ params }: Props) {
         articleSection: article.category,
         author: { "@type": "Organization", name: "DIYASI", url: absoluteUrl("/about") },
         publisher: { "@id": ORGANIZATION_ID },
+        ...modelMentions(path),
         mainEntityOfPage: absoluteUrl(path),
         citation: [...new Set([...sources.map(({ url }) => url), ...(article.references ?? []).map(({ href }) => href), ...article.sections.flatMap(section => (section.sources ?? []).map(({ href }) => href))])],
       }} />
@@ -78,6 +81,7 @@ export default async function NewsDetailPage({ params }: Props) {
           {article.updatedAt !== article.publishedAt && <> · Updated <time dateTime={article.updatedAt}>{newsDate(article.updatedAt)}</time></>}
         </p>
       </header>
+      <BuyingChoices path={path} />
       <div className="d-article-layout">
         <aside className="d-article-aside">
           <p className="d-eyebrow">In this story</p>

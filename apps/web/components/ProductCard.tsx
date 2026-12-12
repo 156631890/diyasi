@@ -1,3 +1,4 @@
+import HoverPhoto from "./HoverPhoto";
 import Image from "next/image";
 import { imageDescription } from "@/lib/catalog-images";
 import ProductPricing from "./ProductPricing";
@@ -16,6 +17,7 @@ export default function ProductCard({
     <article className="d-product-card">
       <Link
         href={`/products/${product.slug}`}
+        prefetch={false}
         className="d-product-photo"
         aria-label={`View ${product.product_name}`}
       >
@@ -23,17 +25,11 @@ export default function ProductCard({
           src={product.image_url}
           alt={imageDescription(product.image_url) ?? product.product_name}
           fill
-          sizes="(max-width: 600px) 50vw, (max-width: 1000px) 33vw, 25vw"
+          sizes="(max-width: 600px) 45vw, (max-width: 1000px) 33vw, 25vw"
           priority={priority}
         />
         {product.gallery_images[1] && (
-          <Image
-            className="d-product-hover"
-            src={product.gallery_images[1]}
-            alt=""
-            fill
-            sizes="(max-width: 600px) 50vw, (max-width: 1000px) 33vw, 25vw"
-          />
+          <HoverPhoto className="d-product-hover" src={product.gallery_images[1]} />
         )}
       </Link>
       <div className="d-product-meta">
@@ -41,7 +37,7 @@ export default function ProductCard({
         <span>{product.model_number}</span>
       </div>
       <h3>
-        <Link href={`/products/${product.slug}`}>{product.product_name}</Link>
+        <Link prefetch={false} href={`/products/${product.slug}`}>{product.product_name}</Link>
       </h3>
       <p className="d-product-caption">
         {product.rise} <span aria-hidden="true">·</span> Private label available

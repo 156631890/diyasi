@@ -33,3 +33,17 @@
  .material { padding:40px 20px 28px; }.material .heading { display:block; }.material .heading>.textLink { display:inline-block; margin-top:18px; }.materialGrid { display:flex; overflow-x:auto; gap:16px; margin-right:-20px; padding:0 20px 18px 0; scroll-snap-type:x mandatory; }.materialStory { flex:0 0 84%; scroll-snap-align:start; }.materialPhoto { aspect-ratio:4/4.3; }.materialDetails { padding-top:18px; }.materialDetails h3 { font-size:34px; }.materialDetails>p:last-child { font-size:10px; }.materialNote { margin-top:13px!important; font-size:9px; max-width:290px; }.brand { grid-template-columns:1fr; gap:34px; padding:42px 20px; }.brandVisual figcaption { margin-top:17px; gap:9px; }.brandVisual figcaption>span:nth-child(2) { font-size:30px; }.brandVisual figcaption p { font-size:9px; }.brandCopy h2 { font-size:44px; }.brandCopy>p:not(.eyebrow) { font-size:11px; }.steps { margin:18px 0 25px; }.steps>div { padding:16px 0 16px 43px; }.steps h3 { font-size:12px; }.steps p { font-size:11px; }.brandCopy>.textLink { font-size:10px; }.journal { grid-template-columns:1fr; gap:23px; padding:35px 24px; }.journal h2 { font-size:37px; }.journal>a { padding:21px 0 0; border-left:0; border-top:1px solid #d7cabc; }.journal p { margin-bottom:10px; }.dialog { padding:38px 20px 24px; width:94vw; max-height:88svh; }.quickContent { grid-template-columns:1fr; gap:10px; }.quickInfo h2 { font-size:33px; }.quickInfo dl { grid-template-columns:85px 1fr; }
 }
 @media(prefers-reduced-motion:reduce) { .page * { scroll-behavior:auto!important; transition:none!important; } }
+
+.benefits { gap:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); padding:6px max(12px,6vw); }
+.benefits a { padding:14px 8px; text-align:center; color:#513937; display:grid; align-content:start; gap:4px; }
+.benefits a + a { border-left:1px solid #e5ded5; }
+.benefits strong { font-size:15px; text-decoration:underline; text-underline-offset:3px; }
+.benefits span { font-size:13px; line-height:1.45; }
+@media(max-width:700px) {
+  .benefits { padding:8px 4px; }
+  .benefits a { padding:10px 4px; }
+  .benefits strong { font-size:12px; }
+  .benefits span { font-size:11px; }
+  .heroCopy>p:not(.eyebrow) { font-size:13px; }
+  .heroSecondary { font-size:12px; line-height:1.6; }
+}

@@ -53,3 +53,16 @@ a.tile:hover { border-color: #634e3e; }
 .filters { display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin:12px 0 22px; font-size:.95rem; }
 .filters label { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
 .filters select { font:inherit; min-height:44px; padding:7px; border:1px solid #c0ac9d; background:white; color:#392726; }
+
+.fold {
+  width:min(1120px,90%); margin:0 auto 1.25rem; color:#392726; border-block:1px solid #ded3c6;
+  line-height:1.48; overflow-wrap:anywhere;
+}
+.fold[open] { padding-bottom:16px; }
+.fold summary { cursor:pointer; padding:14px 0; font-weight:600; }
+.fold summary span { display:inline-block; font-size:.88rem; font-weight:400; color:#62412e; margin-left:6px; }
+.fold p { margin:0; font-size:.95rem; }
+.fold .tile { background:#fcf9f5; padding:10px 14px; }
+@media(max-width:680px) {
+  .fold summary span { display:block; margin:4px 0 0 1rem; }
+}

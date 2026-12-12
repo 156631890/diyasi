@@ -1,3 +1,4 @@
+import { buyerUpdateDate, buyerUpdatePaths } from "./buyer-update";
 import type { ExamplePart } from "@/components/ModelExample";
 import articles from "@/data/news-articles.json";
 import insights from "@/data/industry-insights.json";
@@ -34,6 +35,7 @@ export const newsArticles: NewsArticle[] = sourceArticles
   .filter(article => article.slug !== "bikini-vs-brazilian-underwear-buying-notes")
   .map((article) => ({
     ...article,
+    updatedAt: buyerUpdatePaths.has("/news/" + article.slug) ? buyerUpdateDate : article.updatedAt,
     coverImage:
       article.coverImage ??
       catalogProducts.find((product) => product.model_number === article.coverModel)!

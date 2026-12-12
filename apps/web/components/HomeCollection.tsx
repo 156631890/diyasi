@@ -23,13 +23,17 @@ export default function HomeCollection({ products }: { products: CatalogProduct[
 
       <section className={s.hero}>
         <Image src="/media/preview/softness-campaign.webp" alt="Concept still life of ivory cotton and lace in warm natural light" fill loading="eager" fetchPriority="high" sizes="100vw" className={s.heroImage} />
-        <div className={s.heroCopy}><p className={s.eyebrow}>YIWU, CHINA · MADE FOR YOUR BRAND</p><h1>Underwear Manufacturer<br /><em>for your brand.</em></h1><p>Your underwear manufacturer in Yiwu.<br />Cotton, lace and seamless styles. Sample guidance: 5–7 days.</p><a className={s.button} href={`${live}/manufacturers`}>Explore manufacturing services</a><a className={s.heroSecondary} href={`${live}/manufacturers/private-label-underwear-manufacturer`}>Private label underwear manufacturing</a></div>
+        <div className={s.heroCopy}><p className={s.eyebrow}>YIWU, CHINA · MADE FOR YOUR BRAND</p><h1>Underwear Manufacturer<br /><em>for your brand.</em></h1><p>Cotton, lace and seamless underwear made in Yiwu.<br />Allow 5–7 days for samples after brief review.</p><a className={s.button} href={`${live}/manufacturers`}>Explore manufacturing services</a><a className={s.heroSecondary} href={`${live}/manufacturers/private-label-underwear-manufacturer`}>Private label underwear manufacturing</a></div>
         <div className={s.heroCaption}><span>COTTON · LACE · SEAMLESS</span><span>THE MATERIAL MOOD / 01</span></div>
       </section>
-      <div className={s.benefits}><span>Ready-stock orders: 100–120 pieces</span><span>Samples before production</span><span>Labels & packaging, your way</span></div>
+      <nav className={s.benefits} aria-label="Choose a sourcing route">
+        <a href="/manufacturers/low-moq-underwear-manufacturer"><strong>Ready stock</strong><span>Check 100–120 pieces and size mix</span></a>
+        <a href="/manufacturers/private-label-underwear-manufacturer"><strong>Private label</strong><span>Choose a style, label and pack</span></a>
+        <a href="/manufacturers/custom-underwear-manufacturer"><strong>Custom design</strong><span>Price a new pattern and materials</span></a>
+      </nav>
       <section className={s.section} id="collection">
         <div className={s.heading}><div><p className={s.eyebrow}>FIND YOUR FIT</p><h2>Underwear manufacturer <em>for boutiques.</em></h2></div><a className={s.textLink} href={`${live}/manufacturers`}>Compare OEM manufacturing routes</a></div>
-        <div className={s.shapes}>{shapes.map(shape => <a href={live + shape.href} className={s.shape} key={shape.name}><div><Image src={byModel(shape.model).image_url} alt={`${shape.name}: original DIYASI ${shape.model} photograph`} fill sizes="(max-width:700px) 34vw, 15vw" /></div><h3>{shape.name}</h3><p>{shape.detail}</p></a>)}</div>
+        <div className={s.shapes}>{shapes.map(shape => <a href={live + shape.href} className={s.shape} key={shape.name}><div><Image src={byModel(shape.model).image_url} alt={`${shape.name}: original DIYASI ${shape.model} photograph`} fill sizes="(max-width:700px) 29vw, 15vw" /></div><h3>{shape.name}</h3><p>{shape.detail}</p></a>)}</div>
       </section>
       <HomeFeaturedCollection products={products.filter(p => p.gender === "women").map(({ slug, model_number, product_name, collection, material_label, image_url, gallery_images, description, fabric, fit, rise, size, moq, price_from, price_currency, moq_pieces, price_checked_at, source_urls }) => ({ slug, model_number, product_name, collection, material_label, image_url, gallery_images, description, fabric, fit, rise, size, moq, price_from, price_currency, moq_pieces, price_checked_at, source_urls }))} />
       <section className={`${s.section} ${s.material}`} aria-labelledby="material-title">

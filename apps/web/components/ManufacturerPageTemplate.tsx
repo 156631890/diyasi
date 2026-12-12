@@ -1,3 +1,4 @@
+import { BuyingChoices } from "@/components/BuyingChoices";
 import { stockLink } from "@/lib/buyer-brief";
 import { ServiceDecision } from "@/components/BuyerTools";
 import { buyerUpdateDate, buyerUpdatePaths } from "@/lib/buyer-update";
@@ -45,6 +46,7 @@ export default function ManufacturerPageTemplate({page}:{page:ManufacturerPage})
     <JsonLd data={{"@context":"https://schema.org","@type":"FAQPage",mainEntity:manufacturerFaq(page).map(([q,a])=>({"@type":"Question",name:q,acceptedAnswer:{"@type":"Answer",text:a}}))}}/>
     <header className="d-article-head"><nav className="d-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/manufacturers">Manufacturers</Link></nav><p className="d-eyebrow">{page.assessmentOnly ? "Category feasibility enquiry" : "Manufacturing & sourcing"}</p><h1>{page.h1}</h1><p>{page.description}</p><p className="d-fineprint">By <Link href="/about">DIYASI</Link> · Published <time dateTime="2026-10-31">31 October 2026</time> · Updated <time dateTime={updatedAt}>{updatedDate}</time></p></header>
     <ServiceDecision path={path} />
+    <BuyingChoices path={path} />
     <div className="d-article-layout"><aside className="d-article-aside"><p className="d-eyebrow">Plan your order</p><nav aria-label="Page contents"><a href="#specifications">Specifications</a><a href="#decision-record">Approval checklist</a><a href="#production">Order workflow</a><a href="#questions">Questions</a></nav><Link className="d-text-link" href={`/contact?from=${encodeURIComponent(path)}#quote-form`}>Discuss your brief</Link></aside>
     <article className="d-article-body"><p className="d-article-answer">{page.intro}</p>
       {page.assessmentOnly && <p><strong>Capability requires confirmation.</strong> This page is a procurement assessment, not an offer of a verified production range for this category.</p>}
