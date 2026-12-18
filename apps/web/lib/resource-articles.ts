@@ -22,7 +22,7 @@ export const resourceArticles: ResourceArticle[] = articles.map((article) => ({
   coverImage:
     catalogProducts.find((p) => p.model_number === article.models[0])
       ?.image_url ?? "/media/editorial/cotton-lace-story.png",
-  updatedAt: buyerUpdatePaths.has("/resources/" + article.slug) ? buyerUpdateDate : article.updatedAt,
+  updatedAt: buyerUpdatePaths.has("/resources/" + article.slug) ? (article.updatedAt > buyerUpdateDate ? article.updatedAt : buyerUpdateDate) : article.updatedAt,
 }));
 
 // Preserve migrated source data for the receiving service page.
