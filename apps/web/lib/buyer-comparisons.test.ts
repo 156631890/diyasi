@@ -49,3 +49,23 @@ describe("Buyer comparison and catalogue integrity", () => {
     expect(news.some(a => a.intro.includes("begin with the sample and component details"))).toBe(false);
   });
 });
+
+it("keeps fit comparisons, original charts and review dates consistent", async () => {
+  const { indexableContent } = await import("./indexable-content");
+  const { findNewsArticle } = await import("./news-articles");
+  const slug = "womens-boyshorts-vs-long-leg-underwear";
+  const charts = findNewsArticle(slug)!.sections.flatMap(s => s.sources ?? []);
+  for (const [model] of buyerComparisons["/news/" + slug]!.models) {
+    const item = catalogProducts.find(p => p.model_number === model)!;
+    expect(charts.some(c => c.href === item.size_chart_image)).toBe(true);
+  }
+  for (const [path, date] of [
+    ["/news/" + slug, "2026-12-19"],
+    ["/news/underwear-size-range-catalogue-study", "2026-12-19"],
+    ["/resources/custom-waistband-underwear-manufacturer", "2026-12-18"],
+    ["/resources/underwear-sampling-lead-time-guide", "2026-12-18"],
+    ["/news/trunks-vs-boxer-briefs-sourcing-notes", "2026-12-12"],
+  ]) {
+    expect(indexableContent.entries.find(e => e.path === path)!.lastModified >= date).toBe(true);
+  }
+});

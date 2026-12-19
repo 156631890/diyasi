@@ -75,7 +75,7 @@ const moqTranslations = {
 
 const moqValueTranslations = {
   "ready-stock":
-    "Prendas en stock: 100–120 unidades, con tallas y colores disponibles combinables",
+    "Prendas en stock: 100–120 unidades. Hay que confirmar la disponibilidad y la combinación de tallas y colores.",
   "private-label": "Cantidad confirmada según etiquetas, cintura y empaque",
   "custom-color": "Cantidad confirmada según tejido y lote de teñido",
   "full-oem": "Cotización según patrón, materiales y desarrollo",

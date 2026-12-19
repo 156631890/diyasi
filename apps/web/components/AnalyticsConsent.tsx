@@ -55,7 +55,10 @@ export default function AnalyticsConsent() {
       const anchor = event.target instanceof Element ? event.target.closest("main a") : null;
       if (!(anchor instanceof HTMLAnchorElement) || anchor.origin !== window.location.origin) return;
       const path = anchor.pathname;
-      if (path === "/downloads/diyasi-size-comparison.csv") {
+      if (anchor.dataset.sizeChart) {
+        const product = getPublicProduct(anchor.dataset.sizeChart);
+        if (product) trackAnalyticsEvent("size_chart_clicked", undefined, product.id);
+      } else if (path === "/downloads/diyasi-size-comparison.csv") {
         trackAnalyticsEvent("size_sheet_clicked");
       } else if (path.startsWith("/products/")) {
         const product = getPublicProduct(path.slice("/products/".length));

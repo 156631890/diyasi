@@ -1,4 +1,38 @@
 {
+  "/news/womens-boyshorts-vs-long-leg-underwear": {
+    "q": "How do you compare boyshort stretch and fit?",
+    "answer": "Match the wearer’s waist and hip first. Both size M charts below list a 74.9–80 cm waist and 101.6–106.7 cm hip, so you can test leg coverage on the same wearer.",
+    "models": [
+      [
+        "DYS214",
+        "Regular rise. Check whether the hem rides up when sitting."
+      ],
+      [
+        "DYS210",
+        "High waist and longer leg. Check where the hem grips the thigh."
+      ]
+    ],
+    "check": "Measure each leg opening flat before stretching, at the same test load and after an equal rest. Record any change from the starting width.",
+    "label": "Check size ranges across 45 styles",
+    "link": "/news/underwear-size-range-catalogue-study"
+  },
+  "/news/underwear-size-range-catalogue-study": {
+    "q": "Which styles should you sample for an XS to 2XL range?",
+    "answer": "The November catalogue lists 2XL for both styles below. Only the brief also lists XS. Ask for the smallest and largest samples before planning a shared size run.",
+    "models": [
+      [
+        "DYS219",
+        "High-leg brief · XXS, XS, S, M, L, XL, 2XL."
+      ],
+      [
+        "DYS225",
+        "High-waist thong · S, M, L, XL, 2XL."
+      ]
+    ],
+    "check": "Confirm stock and finished measurements separately for each style. For an XS thong, request a grading review before including it in your order.",
+    "label": "Compare body and garment measurements",
+    "link": "/resources/us-eu-underwear-size-labeling-preparation-startup-brands"
+  },
   "/news/100-cotton-vs-cotton-spandex-underwear-labels": {
     "q": "Is 95% cotton the same as pure cotton?",
     "answer": "A 95/5 fabric contains 5% spandex. A separate cotton lining or decorative trim can have a different composition.",

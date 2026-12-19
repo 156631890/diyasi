@@ -3,7 +3,7 @@ export const moqRoutes = [
     id: "ready-stock",
     title: "Existing style",
     label: "Catalogue style quantity",
-    value: "Ready stock: 100–120 pieces",
+    value: "Ready stock: 100–120 pieces, subject to confirmation",
     summary:
       "Mix available sizes and colours from finished stock. Confirm the assortment in writing.",
   },

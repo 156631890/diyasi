@@ -246,6 +246,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
               )}
               {p.size_chart_image && (
                 <a
+                  data-size-chart={p.slug}
                   href={p.size_chart_image}
                   target="_blank"
                   rel="noopener noreferrer"

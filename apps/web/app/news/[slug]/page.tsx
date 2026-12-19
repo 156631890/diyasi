@@ -114,7 +114,7 @@ export default async function NewsDetailPage({ params }: Props) {
                   <tbody>{section.rows.slice(1).map((row) => <tr key={row[0]}>{row.map((cell, cellIndex) => cellIndex === 0 ? <th scope="row" key={cell}>{cell}</th> : <td key={cell}>{cell}</td>)}</tr>)}</tbody>
                 </table>
               </div>}
-              {section.sources && <p className="d-insight-sources">Sources: {section.sources.map(({ label, href }, sourceIndex) => <span key={href}>{sourceIndex > 0 && " · "}<a href={href} target="_blank" rel="noopener noreferrer">{label}</a></span>)}</p>}
+              {section.sources && <p className="d-insight-sources">Sources: {section.sources.map(({ label, href }, sourceIndex) => <span key={href}>{sourceIndex > 0 && " · "}<a href={href} data-size-chart={catalogProducts.find(p => p.size_chart_image === href)?.slug} target="_blank" rel="noopener noreferrer">{label}</a></span>)}</p>}
             </section>
           ))}
           {article.downloads && <section className="d-source-links" id="research-downloads">

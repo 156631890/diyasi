@@ -203,6 +203,8 @@ export const indexableContent = {
     ...newsEntries,
     ...productEntries,
   ].map(entry => {
+    // Preserve article reviews newer than the static December release dates.
+    if (/^\/(news|resources)\//.test(entry.path) && entry.lastModified.slice(0, 10) > buyerUpdateDate) return entry;
     if (buyerUpdatePaths.has(entry.path)) return { ...entry, lastModified: buyerUpdateDate };
     if (["/resources/private-label-underwear-moq-guide", "/resources/unit-cost-custom-underwear-manufacturing"].includes(entry.path)) return {...entry,lastModified:"2026-12-11"};
     const updated = /^(?:\/(?:news|guides|resources)\/|\/ru\/manufacturers\/)/.test(entry.path) ||

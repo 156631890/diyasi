@@ -1,6 +1,15 @@
 // Only pages with a substantive change in this release.
 export const buyerUpdateDate = "2026-12-12";
+const fitUpdates = new Set([
+  "/news/womens-boyshorts-vs-long-leg-underwear",
+  "/news/underwear-size-range-catalogue-study",
+]);
+export function newsReviewDate(path: string, original: string) {
+  const review = fitUpdates.has(path) ? "2026-12-19" : buyerUpdatePaths.has(path) ? buyerUpdateDate : "";
+  return review > original ? review : original;
+}
 export const buyerUpdatePaths = new Set<string>([
+  ...fitUpdates,
   "/resources/gusset-construction-womens-underwear-comfort-qc",
   "/resources/bikini-vs-brazilian-underwear",
   "/resources/unit-cost-custom-underwear-manufacturing",
