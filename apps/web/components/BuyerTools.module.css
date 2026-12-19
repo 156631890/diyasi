@@ -31,8 +31,8 @@ a.tile:hover { border-color: #634e3e; }
 .grid { min-width:0; display:grid; gap:12px; padding:0; font-size:.95rem; }
 .grid legend { font-size:1rem; font-weight:600; margin-bottom:6px; }
 .grid button { justify-self:start; }
-.stockRow { display:grid; grid-template-columns:minmax(0,2.1fr) repeat(4,minmax(0,1fr)) 65px; align-items:end; gap:7px; }
-.stockRow label { min-width:0; display:grid; gap:3px; font-size:.88rem; }
+.stockRow { display:grid; grid-template-columns:minmax(0,2.1fr) repeat(var(--columns),minmax(0,1fr)) 65px; align-items:end; gap:7px; }
+.grid .stockRow label { min-width:0; display:grid; gap:3px; font-size:.88rem; }
 .stockRow input { border:1px solid #aa9c8e; width:100%; min-width:0; padding:9px 4px; color:#392726; background:white; font-size:16px; }
 .stockRow span { padding-bottom:10px; font-size:.85rem; }
 @media (max-width: 760px) {
@@ -65,4 +65,16 @@ a.tile:hover { border-color: #634e3e; }
 .fold .tile { background:#fcf9f5; padding:10px 14px; }
 @media(max-width:680px) {
   .fold summary span { display:block; margin:4px 0 0 1rem; }
+}
+.pack {
+  width:min(1120px,90%); margin:0 auto 1rem; padding:16px 20px;
+  display:grid; grid-template-columns:1.25fr minmax(0,1fr) auto; align-items:center; gap:16px;
+  background:#fcf9f5; color:#392726; border:1px solid #e0d5c9; font-size:1rem;
+}
+.pack p { color:#594a42; line-height:1.4; font-size:.92rem; margin:3px 0; }
+.pack label { align-self:end; display:grid; gap:4px; min-width:0; font-size:.88rem; font-weight:600; }
+.pack select { width:100%; min-width:0; color:inherit; padding:8px; background:white; border:1px solid #aa9c8e; min-height:46px; font-size:16px; font-weight:400; }
+.pack button { align-self:end; }
+@media(max-width:850px) {
+  .pack { grid-template-columns:minmax(0,1fr); gap:10px; padding:14px; }
 }

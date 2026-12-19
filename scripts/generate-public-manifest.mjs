@@ -17,7 +17,7 @@ console.log(`Public routing manifest: ${manifest.paths.length} pages, ${manifest
 // Share one cacheable, public projection across comparison and sample selection.
 // Do not bundle the full source catalogue or send duplicate rows in every HTML response.
 const catalog = JSON.parse(await readFile(app+'data/catalog.json','utf8'));
-const fields = ["slug","product_name","model_number","image_url","fabric","fit","rise","size","moq","price_text","price_checked_at"];
+const fields = ["slug","product_name","model_number","gender","image_url","fabric","fit","rise","size","moq","price_text","price_checked_at"];
 const styles = catalog.products.map(p => Object.fromEntries(fields.map(k => {
   if (typeof p[k] !== "string") throw new Error("Invalid selection field " + k + " for " + p.slug);
   return [k, p[k]];

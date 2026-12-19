@@ -1,3 +1,19 @@
+import styles from "@/data/selection-styles.json";
+
+export function stockStyles(from: string) {
+  switch (from) {
+    case "/products": return styles;
+    case "/products/womens-panties": return styles.filter(p => p.gender === "women");
+    case "/products/mens-underwear": return styles.filter(p => p.gender === "men");
+    case "/products/mens-boxer-briefs": return styles.filter(p => p.gender === "men" && /boxer brief/i.test(p.fit));
+    default: return [];
+  }
+}
+
+export function sizeLabels(size: string) {
+  return size.split(/size\s*-\s*/i)[1]?.split(/\s*\/\s*/) ?? [];
+}
+
 export const stockId = "low-rise-cotton-bikini-brief-dys201";
 export const labelId = "lace-trim-cotton-brazilian-brief-ls006";
 export const stockPath = "/manufacturers/low-moq-underwear-manufacturer";
@@ -22,6 +38,7 @@ export type BuyerBrief = {
   notes?: string;
   stock?: boolean;
   womens?: boolean;
+  split?: { code: string; labels: string[] };
 };
 
 // Only known entry points can seed the form. Never copy arbitrary URL text into an inquiry.
@@ -43,6 +60,14 @@ export function resolveBrief(search: Pick<URLSearchParams, "get">): BuyerBrief |
       notes: "Please itemize garments, labels, packaging, development and freight separately. Include the currency, delivery terms and quote validity."
     };
   }
+  if (productId && search.get("plan") === "stock120") {
+    const item = stockStyles(from).find(p => p.slug === productId);
+    if (item) return {
+      topic: "Stock availability", route: "ready-stock", stock: true, womens: item.gender === "women",
+      split: { code: item.model_number, labels: sizeLabels(item.size) },
+      notes: "Please confirm availability by size and colour, the pack breakdown and the minimum for a repeat order. Flag any substitutions before quoting."
+    };
+  }
   const orderGuide = ["/guides/starting-an-underwear-brand", "/guides/underwear-moq-explained", "/guides/underwear-manufacturing-cost"].includes(from);
   if ((orderGuide && productId === stockId && search.get("plan") === "stock120") || from === stockPath || from === "/products/" + stockId || from === "/resources/120-pcs-moq-underwear-manufacturer") {
     const stock = productId === stockId && search.get("plan") === "stock120";
@@ -62,16 +87,23 @@ export function resolveBrief(search: Pick<URLSearchParams, "get">): BuyerBrief |
 }
 
 export const sizes = ["S", "M", "L", "XL"];
-export function stockExample() {
-  return ["A", "B", "C"].map(name => ({ name: "Colour " + name, counts: ["8","12","12","8"] }));
+const perColour: Record<number, number[]> = {
+  4: [8, 12, 12, 8],
+  5: [6, 9, 10, 9, 6],
+  6: [4, 8, 10, 8, 6, 4],
+  7: [2, 4, 6, 8, 8, 7, 5]
+};
+export function stockExample(labels: string[] = sizes) {
+  const mix = perColour[labels.length] ?? labels.map((_, i) => Math.floor(40 / labels.length) + Number(i < 40 % labels.length));
+  return ["A", "B", "C"].map(name => ({ name: "Colour " + name, counts: mix.map(String) }));
 }
-export function summarizeStock(rows: ReturnType<typeof stockExample>) {
-  const valid = rows.length === 3 && rows.every(row => row.counts.length === sizes.length && row.counts.every(n => /^\d{1,5}$/.test(n)));
+export function summarizeStock(rows: ReturnType<typeof stockExample>, labels = sizes, code = "DYS201") {
+  const valid = rows.length === 3 && rows.every(row => row.counts.length === labels.length && row.counts.every(n => /^\d{1,5}$/.test(n)));
   const totals = rows.map(row => row.counts.reduce((sum, n) => sum + Number(n), 0));
   const total = valid ? totals.reduce((sum, n) => sum + n, 0) : 0;
   const lines = rows.map((row, i) => (row.name.trim() || "Colour " + (i + 1)) + " · " +
-    row.counts.map((n, j) => sizes[j] + " " + n).join(", ") + " (" + totals[i] + ")");
-  return { totals, total, text: total ? ["DYS201 proposed split, subject to stock confirmation", ...lines].join("\n") : "" };
+    row.counts.map((n, j) => labels[j] + " " + n).join(", ") + " (" + totals[i] + ")");
+  return { totals, total, text: total ? [code + " proposed split, subject to stock confirmation", ...lines].join("\n") : "" };
 }
 
 export function modelCode(slug: string) {

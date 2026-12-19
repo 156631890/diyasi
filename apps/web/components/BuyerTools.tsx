@@ -38,7 +38,7 @@ export function StylePair({ kind }: { kind: "gusset" | "cut" | "catalogue" | "de
     <h2>{heading}</h2>
     <p>{cut ? "Both styles use a 95% cotton, 5% spandex body. Compare the rear panel and the leg edge on samples in the same size."
       : kind === "gusset" ? "Both seamless styles have a 100% cotton gusset."
-      : kind === "catalogue" ? "Both have laser-cut edges and a 100% cotton gusset. Choose a style below to see its size chart."
+      : kind === "catalogue" ? "Both have laser-cut edges and a 100% cotton gusset. Choose a style for its size chart. For a circular-knit brief, request a separate capability check in the sample form."
       : "Ask for the same base pattern in both finishes to isolate the effect of the join. Record edge lift, puckering and measurements after washing."}</p>
     <div className={s.pair}>
       {models.map(model => <Link key={model} href={url(model)} className={s.tile}>
@@ -105,6 +105,13 @@ export function ServiceDecision({ path }: { path: string }) {
     <p>Quote the garment per colour and size. A custom waistband can have its own minimum in metres. Ask how much trim will remain after the first run.</p>
     <div className={s.actions}><Link className={s.button} href={"/contact?from=" + encodeURIComponent(path) + "&productId=" + labelId + "&plan=label#quote-form"}>Request a branded LS006 sample</Link>
       <Link className={s.link} href={url("LS006")}>Review the base style</Link></div>
+    <div className={s.routes}>
+      <div><Link className={s.link} href="/factory">Verify the production site</Link>Match the company and production address to your order documents. Ask which steps are subcontracted.
+        <a href="/downloads/diyasi-factory-review.csv" className={s.link} download>Factory checklist (CSV)</a></div>
+      <div><a className={s.link} href="#quote-reference">Compare DYS201 and LS006</a>Use the same quantities for the cotton bikini and lace Brazilian. Record sample fees, trim setup and freight separately.
+        <a href="/downloads/private-label-underwear-brief.csv" className={s.link} download>Order brief (CSV)</a></div>
+      <div><Link className={s.link} href={url("DYS201")}>Check the DYS201 reference</Link>Keep the approved sample and artwork version. Before reordering, confirm the fabric lot, remaining labels, repeat setup fees and lead time.</div>
+    </div>
   </section>;
   if (path === oemPath) return <section className={s.panel}>
     <h2>From sketch to first pattern</h2>

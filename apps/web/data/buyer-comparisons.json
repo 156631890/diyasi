@@ -372,5 +372,39 @@
     "check": "Ask for matching swatches and a finished sample before approving colour, stretch and recovery.",
     "label": "Compare fabric weight and opacity",
     "link": "/news/underwear-fabric-gsm-thickness-opacity-guide"
+  },
+  "/manufacturers/lingerie-manufacturer": {
+    "q": "Which lace samples should you approve together?",
+    "answer": "LS006 and LS005 list the same two blends. The body is 95% cotton and 5% spandex. The lace is 80% polyamide and 20% spandex. Compare the back coverage and lace tension in the same size.",
+    "models": [
+      [
+        "LS006",
+        "Brazilian · inspect how the lace lies at the waist and leg openings."
+      ],
+      [
+        "LS005",
+        "Low-rise thong · check the V-waist join and the width of the back strap."
+      ]
+    ],
+    "check": "Record the lace code, colour and stretch recovery after washing. Agree on trim substitutions before bulk production.",
+    "label": "Browse lace panties and thongs",
+    "link": "/products/lace-underwear"
+  },
+  "/manufacturers/lingerie-supplier": {
+    "q": "How would you split a two-style wholesale order?",
+    "answer": "At the catalogue reference of 120 pieces per style, two styles total 240 pieces. Request a separate stock grid for each model before choosing your colours and sizes.",
+    "models": [
+      [
+        "LS006",
+        "Lace Brazilian · record the lace and body colour codes for repeat orders."
+      ],
+      [
+        "DYS323",
+        "Laser-cut Brazilian · keep a reference for the bonded cotton gusset and edge finish."
+      ]
+    ],
+    "check": "Ask for current stock by size, units per pack and the next replenishment date. Confirm any replacement style against the approved sample.",
+    "label": "Plan quantities by style and size",
+    "link": "/products/womens-panties"
   }
 }

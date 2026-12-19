@@ -21,7 +21,7 @@ function ContactFlow() {
       page={brief?.topic ?? "contact page"}
       brief={brief}
       editableProductId={samples ? undefined : (product && id) || ""}
-      category={brief?.womens ? "Women's underwear" : ""}
+      category={brief?.womens ? "Women's underwear" : brief?.split ? "Men's underwear" : ""}
       initialRoute={brief?.route}
       source={product ? "product" : "contact"}
       product={product}

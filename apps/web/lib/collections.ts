@@ -8,7 +8,7 @@ export const collections = [
     short: "For her",
     eyebrow: "Everyday, considered",
     description:
-      "Compare wholesale women's panties in cotton, lace and seamless fabrics. Check sizes, sample options and the 120-piece catalogue minimum per style.",
+      "Compare 29 wholesale women's panties in cotton, lace and seamless styles. Edit a 120-piece size and colour mix per style, check stock and request samples.",
     imageModel: "LS006",
   },
   {
@@ -78,7 +78,7 @@ export const collections = [
     short: "For him",
     eyebrow: "Made for the everyday",
     description:
-      "Compare DIYASI men's briefs, trunks and boxer briefs for wholesale orders. Review pouch fabrics, inseam, fly and waistband, then request samples and a quote.",
+      "Source wholesale men's underwear across 16 briefs, trunks and boxer briefs. Check pouch fabric and inseam, then plan a 120-piece size mix by style.",
     imageModel: "M001",
   },
   {
@@ -88,7 +88,7 @@ export const collections = [
     short: "Boxer briefs",
     eyebrow: "Longer leg, considered fit",
     description:
-      "Source plain and printed men's boxer briefs from DIYASI. Compare measured inseam, pouch composition and waistband before wholesale or private-label approval.",
+      "Compare five wholesale men's boxer briefs by cut, print and pouch fabric. Pick a style and edit a 120-piece size mix for a stock check and quote.",
     imageModel: "M005",
   },
 ] as const;

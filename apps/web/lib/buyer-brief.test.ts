@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { costLink, stockLink, stockPath, stockId, labelPath, labelId, oemPath, modelCode, resolveBrief, stockExample, summarizeStock } from "./buyer-brief";
+import { costLink, stockStyles, stockLink, stockPath, stockId, labelPath, labelId, oemPath, modelCode, resolveBrief, stockExample, summarizeStock } from "./buyer-brief";
 import { mergeSamples } from "./sample-list";
 import { catalogProducts } from "./catalog-source";
 
@@ -39,5 +39,48 @@ describe("Procurement handoff", () => {
     expect(summarizeStock(rows).total).toBe(116);
     rows[2].counts[1] = "";
     expect(summarizeStock(rows).total).toBe(0);
+  });
+});
+
+describe("Catalogue stock requests", () => {
+  it("matches each collection and retains every listed size and model in the draft", async () => {
+    const { matchesCollection } = await import("./collections");
+    for (const [from, count] of Object.entries({
+      "/products": 45, "/products/womens-panties": 29, "/products/mens-underwear": 16,
+      "/products/mens-boxer-briefs": 5
+    })) {
+      const options = stockStyles(from);
+      expect(options).toHaveLength(count);
+      for (const p of catalogProducts) {
+        const ok = from === "/products" || matchesCollection(p, from.slice(10));
+        const params = new URLSearchParams({ from, productId: p.slug, plan: "stock120" });
+        const brief = resolveBrief(params);
+        expect(Boolean(brief?.stock)).toBe(ok);
+        expect(options.some(item => item.slug === p.slug)).toBe(ok);
+        if (!ok) continue;
+        expect(brief!.womens).toBe(p.gender === "women");
+        expect(brief!.route).toBe("ready-stock");
+        const { labels, code } = brief!.split!;
+        expect(labels.join("/")).toBe(p.size.split("-").pop()!.replaceAll(" ", ""));
+        expect(code).toBe(p.model_number);
+        const rows = stockExample(labels);
+        const draft = summarizeStock(rows, labels, code);
+        expect(draft.totals).toEqual([40, 40, 40]);
+        expect(draft.total).toBe(120);
+        expect(draft.text.startsWith(p.model_number + " proposed split")).toBe(true);
+        rows[0].counts[labels.length - 1] = "27";
+        expect(summarizeStock(rows, labels, code).text).toContain(labels.at(-1) + " 27");
+        params.set("samples","1");
+        expect(resolveBrief(params)?.stock).toBeUndefined();
+      }
+    }
+  });
+  it("rejects unknown products, missing plans and invalid quantity grids", () => {
+    expect(resolveBrief(new URLSearchParams({from:"/products",productId:"other",plan:"stock120"}))).toBeUndefined();
+    expect(resolveBrief(new URLSearchParams({from:"/products",productId:stockId}))).toBeUndefined();
+    const rows = stockExample();
+    expect(summarizeStock(rows, ["S", "M"]).total).toBe(0);
+    rows[0].counts[0] = "-12";
+    expect(summarizeStock(rows).text).toBe("");
   });
 });

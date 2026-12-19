@@ -1,7 +1,8 @@
+import { modelMentions } from "@/lib/buyer-comparisons";
 import { BuyingChoices } from "@/components/BuyingChoices";
 import { stockLink } from "@/lib/buyer-brief";
 import { ServiceDecision } from "@/components/BuyerTools";
-import { buyerUpdateDate, buyerUpdatePaths } from "@/lib/buyer-update";
+import { buyerUpdatePaths, buyerReviewDate } from "@/lib/buyer-update";
 import { formatCataloguePrice } from "@/lib/catalog-pricing";
 import ProductCard from "./ProductCard";
 import ResourceQuoteLink from "./ResourceQuoteLink";
@@ -29,11 +30,12 @@ const briefFiles: Record<string, string> = {
 export default function ManufacturerPageTemplate({page}:{page:ManufacturerPage}) {
   const path = manufacturerPath(page.slug);
   const models=manufacturerModels(page);
+  const { mentions } = modelMentions(path);
   const brief = briefFiles[page.slug];
   const examples = models.filter(model => formatCataloguePrice(model)).sort((a, b) => Number(a.price_from) - Number(b.price_from));
   const migrated=migratedArticle(page);
   const decision=manufacturerDecisions[page.slug];
-  const updatedAt = buyerUpdatePaths.has(path) ? buyerUpdateDate : page.updatedAt ?? sourcingUpdatedAt;
+  const updatedAt = buyerReviewDate(path, page.updatedAt ?? sourcingUpdatedAt);
   const updatedDate = new Intl.DateTimeFormat("en-GB", {
     day: "numeric",
     month: "long",
@@ -43,6 +45,7 @@ export default function ManufacturerPageTemplate({page}:{page:ManufacturerPage})
   return <main id="main-content">
     <JsonLd data={buildBreadcrumbJsonLd([{name:"Home",path:"/"},{name:"Manufacturers",path:"/manufacturers"},{name:page.h1,path:manufacturerPath(page.slug)}])}/>
     <JsonLd data={{"@context":"https://schema.org","@type":page.assessmentOnly?"WebPage":"Service","@id":absoluteUrl(manufacturerPath(page.slug))+"#service",name:page.h1,...(!page.assessmentOnly?{serviceType:page.h1,provider:{"@id":ORGANIZATION_ID},areaServed:companyInfo.exportMarkets}:{}),description:page.intro,url:absoluteUrl(manufacturerPath(page.slug))}}/>
+    {mentions && <JsonLd data={{"@context":"https://schema.org","@type":"WebPage",url:absoluteUrl(path),name:page.h1,mainEntity:{"@id":absoluteUrl(path)+"#service"},mentions}}/>}
     <JsonLd data={{"@context":"https://schema.org","@type":"FAQPage",mainEntity:manufacturerFaq(page).map(([q,a])=>({"@type":"Question",name:q,acceptedAnswer:{"@type":"Answer",text:a}}))}}/>
     <header className="d-article-head"><nav className="d-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/manufacturers">Manufacturers</Link></nav><p className="d-eyebrow">{page.assessmentOnly ? "Category feasibility enquiry" : "Manufacturing & sourcing"}</p><h1>{page.h1}</h1><p>{page.description}</p><p className="d-fineprint">By <Link href="/about">DIYASI</Link> · Published <time dateTime="2026-10-31">31 October 2026</time> · Updated <time dateTime={updatedAt}>{updatedDate}</time></p></header>
     <ServiceDecision path={path} />

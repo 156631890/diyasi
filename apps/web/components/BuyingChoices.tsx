@@ -2,7 +2,7 @@ import Link from "next/link";
 import { productByModel } from "@/lib/collections";
 import { buyerComparisons } from "@/lib/buyer-comparisons";
 import { companyInfo } from "@/lib/site-info";
-import { costPath, labelPath, oemPath, stockLink, stockPath } from "@/lib/buyer-brief";
+import { costPath, labelPath, oemPath, stockLink, stockPath, stockStyles, sizeLabels } from "@/lib/buyer-brief";
 import { PairButton } from "./SampleList";
 import s from "./BuyerTools.module.css";
 
@@ -34,6 +34,34 @@ export function BuyingChoices({ path, compact = false }: { path: string; compact
   return <section className={s.panel} aria-label={topic.q}><h2>{topic.q}</h2>{content}</section>;
 }
 
+export function WholesalePlan({ path }: { path: string }) {
+  const options = stockStyles(path);
+  if (!options.length) return null;
+  const mens = path.startsWith("/products/mens-");
+  const initial = options.find(p => p.model_number === (mens ? "M007" : "DYS201"));
+  return <form className={s.pack} method="get" action="/contact#quote-form">
+    <input type="hidden" name="from" value={path} />
+    <input type="hidden" name="plan" value="stock120" />
+    <div><strong>Plan a 120-piece wholesale order</strong>
+      <p>One style, three colours of 40 each. Edit the mix and request a stock check.</p>
+      {mens && (path === "/products/mens-underwear"
+        ? <Link className={s.link} href="/products/mens-boxer-briefs">Compare plain and printed boxer briefs</Link>
+        : <Link className={s.link} href="/products/mens-underwear">See all men’s cuts</Link>)}
+    </div>
+    <label>Style and size range
+      <select name="productId" defaultValue={initial?.slug}>
+        {options.map(p => {
+          const labels = sizeLabels(p.size);
+          return <option key={p.slug} value={p.slug}>
+            {p.model_number} · {labels[0]}–{labels.at(-1)} · {p.fit}
+          </option>;
+        })}
+      </select>
+    </label>
+    <button type="submit" className={s.button}>Edit size mix</button>
+  </form>;
+}
+
 export function FirstOrder({ path }: { path: string }) {
   const startup = path === "/guides/starting-an-underwear-brand";
   const moq = path === "/guides/underwear-moq-explained";
@@ -43,6 +71,11 @@ export function FirstOrder({ path }: { path: string }) {
     <p>{startup ? "A first stock request for DYS201 could use three colours with 40 pieces each. Edit the split, check availability and compare the landed cost before fixing your retail price."
       : moq ? "A proposed 120-piece split across three colours works only if finished stock is available. For new production, confirm the minimum per style, colour and size. Labels and packaging can have separate minimums."
       : "Spread development and freight across the units you expect to sell. For a 120-piece order with six units set aside for samples, enter 120 purchased and 114 sellable. Use your own supplier prices."}</p>
+    {startup && <div className={s.routes}>
+      <div><strong>1. Check your margin</strong>Deduct your target profit, sales fees and fulfilment cost from the retail price. Compare what remains with the landed cost per sellable piece.</div>
+      <div><strong>2. Approve the sample</strong>Record the style, size, measurements after washing and label artwork revision. Keep one approved sample for bulk inspection.</div>
+      <div><strong>3. Agree on reorders</strong>Get the size mix, packaging minimums and repeat lead time in writing. Track sales by size before choosing the next split.</div>
+    </div>}
     <div className={s.actions}>
       <Link prefetch={false} className={s.button} href={stockLink(path)}>Edit a DYS201 stock request</Link>
       <Link className={s.link} href={costPath + "#cost-calculator"}>Calculate landed cost</Link>

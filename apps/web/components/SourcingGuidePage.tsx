@@ -1,4 +1,4 @@
-import { buyerUpdateDate, buyerUpdatePaths } from "@/lib/buyer-update";
+import { buyerReviewDate } from "@/lib/buyer-update";
 import { FirstOrder } from "@/components/BuyingChoices";
 import ArticleSourcingLink from "@/components/ArticleSourcingLink";
 import Link from "next/link";
@@ -11,7 +11,7 @@ import { manufacturerPages } from "@/lib/manufacturer-pages";
 
 export default function SourcingGuidePage({guide:g}:{guide:SourcingGuide}) {
  const path=`/guides/${g.slug}`;
- const updated = buyerUpdatePaths.has(path) ? buyerUpdateDate : guideDate;
+ const updated = buyerReviewDate(path, guideDate);
  return <main id="main-content">
   <JsonLd data={{"@context":"https://schema.org","@type":"Article",headline:g.title,description:g.description,datePublished:guideDate,dateModified:updated,inLanguage:"en",author:{"@id":ORGANIZATION_ID},publisher:{"@id":ORGANIZATION_ID},mainEntityOfPage:absoluteUrl(path)}}/>
   <JsonLd data={buildBreadcrumbJsonLd([{name:"Home",path:"/"},{name:"Buying guides",path:"/guides"},{name:g.title,path}])}/>

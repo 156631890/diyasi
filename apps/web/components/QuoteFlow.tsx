@@ -1,7 +1,7 @@
 "use client";
 import manifest from "@/data/public-manifest.json";
 import { getPublicProduct } from "@/lib/public-routing";
-import { modelCode, stockId, stockExample, summarizeStock, type BuyerBrief } from "@/lib/buyer-brief";
+import { modelCode, sizes, stockExample, summarizeStock, type BuyerBrief } from "@/lib/buyer-brief";
 import StockGrid from "./StockGrid";
 import Link from "next/link";
 
@@ -73,10 +73,21 @@ export default function QuoteFlow({
   const [model, setModel] = useState(editableProductId ?? "");
   const picked = getPublicProduct(model);
   const product = editableProductId === undefined ? originalProduct : picked ? modelCode(picked.id) + " · " + picked.title : undefined;
-  const [grid, setGrid] = useState(stockExample);
+  const { code, labels } = brief?.split ?? { code: "DYS201", labels: sizes };
+  const [grid, setGrid] = useState(() => stockExample(labels));
   const [attached, setAttached] = useState(Boolean(brief?.stock));
   const samples = useSampleList();
   const chosen = includeSamples ? samples.chosen : [];
+  const [checkEdge, setCheckEdge] = useState(false);
+  const [checkFinish, setCheckFinish] = useState(false);
+  const [checkKnit, setCheckKnit] = useState(false);
+  const finishes = chosen.flatMap(p => p.model_number === "DYS323" ? ["DYS323 bonded gusset for edge lift"]
+    : p.model_number === "DYS314" ? ["DYS314 stitched gusset for puckering"] : []);
+  const sampleChecks = finishes.length ? [
+    checkEdge ? "Please confirm the laser-cut leg edge on the selected seamless samples and check for curling after washing." : "",
+    checkFinish ? "Please check the " + finishes.join(" and the ") + " after washing and confirm the wash method." : "",
+    checkKnit ? "Please confirm separately whether circular-knit development is possible and what minimum applies." : ""
+  ].filter(Boolean) : [];
   const [stage, setStage] = useState<1 | 2>(1);
   const [status, setStatus] = useState<
     "ready" | "submitting" | "submitted" | "failed" | "uncertain"
@@ -101,7 +112,7 @@ export default function QuoteFlow({
     notes: brief?.notes ?? "",
     website: "",
   });
-  const stock = attached && model === stockId && form.projectRoute === "ready-stock" && form.category === "Women's underwear" ? summarizeStock(grid) : null;
+  const stock = attached && model === editableProductId && form.projectRoute === "ready-stock" && form.category === category ? summarizeStock(grid, labels, code) : null;
   const quantity = stock ? String(stock.total) : form.quantity;
   const started = useRef(false);
   const submission = useRef<{ body: string; id: string } | null>(null);
@@ -140,6 +151,7 @@ export default function QuoteFlow({
       `Project route: ${form.projectRoute}`,
       `Estimated quantity: ${quantity}`,
       stock?.text ?? "",
+      ...sampleChecks,
       `Target market: ${form.market}`,
       `Material direction: ${form.material}`,
       `Color direction: ${form.color}`,
@@ -237,6 +249,12 @@ export default function QuoteFlow({
       </div>
 
       {includeSamples && <aside className="d-inquiry-samples" aria-label="Selected samples"><strong>Selected samples</strong>{chosen.length ? <ul>{chosen.map(p => <li key={p.slug}><span>{p.model_number} · {p.product_name}</span><label>Estimated pieces for {p.model_number}<input className="input" type="number" min="1" max="9999999" inputMode="numeric" value={sampleQuantities[p.slug] ?? ""} onChange={event => setSampleQuantities(current => ({ ...current, [p.slug]: event.target.value }))} placeholder="Optional" /></label><button type="button" aria-label={`Remove ${p.model_number} from inquiry`} onClick={() => samples.toggle(p.slug)}>Remove</button></li>)}</ul> : <p>No styles selected. You can still send a general inquiry or <Link href="/products">browse the collection</Link>.</p>}<p className="d-fineprint">These styles and any per-style quantities will be included in your request. This is a sample inquiry, not a purchase.</p></aside>}
+      {finishes.length > 0 && <fieldset className="grid gap-3 text-sm [&_label]:text-sm">
+        <legend className="mb-2 font-semibold">Optional sample checks</legend>
+        <label><input type="checkbox" checked={checkEdge} onChange={e => setCheckEdge(e.target.checked)} /> Confirm the laser-cut leg edge and check for curling after washing.</label>
+        <label><input type="checkbox" checked={checkFinish} onChange={e => setCheckFinish(e.target.checked)} /> Check the {finishes.join(" and the ")} after washing.</label>
+        <label><input type="checkbox" checked={checkKnit} onChange={e => setCheckKnit(e.target.checked)} /> Ask about circular-knit development and minimums separately.</label>
+      </fieldset>}
       {stage === 2 && stock && <p className="whitespace-pre-line text-sm">{stock.text}{"\n"}Total · {quantity} pieces</p>}
       {stage === 1 ? (
         <div className="grid gap-4 md:grid-cols-2">
@@ -296,7 +314,7 @@ export default function QuoteFlow({
               </p>
             ) : null}
           </div>
-          {stock ? <div className="min-w-0 md:col-span-2"><StockGrid rows={grid} onChange={setGrid} onDetach={() => {
+          {stock ? <div className="min-w-0 md:col-span-2"><StockGrid rows={grid} labels={labels} code={code} onChange={setGrid} onDetach={() => {
             update("quantity", stock.total ? quantity : "");
             setAttached(false);
           }} /></div> : <label className="grid gap-2 text-sm font-semibold text-[#1d2521]">

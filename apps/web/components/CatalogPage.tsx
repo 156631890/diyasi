@@ -1,4 +1,4 @@
-import { BuyingChoices } from "@/components/BuyingChoices";
+import { BuyingChoices, WholesalePlan } from "@/components/BuyingChoices";
 import SeamlessGrid from "@/components/SeamlessGrid";
 import { StylePair } from "@/components/BuyerTools";
 import { collectionManufacturers } from "@/lib/sourcing-topics";
@@ -82,7 +82,7 @@ export function catalogMetadata(
     title: `${collection ? collection.seoTitle : "Wholesale Underwear | Cotton, Lace & Men's Styles"}${page > 1 ? ` · Page ${page}` : ""}`,
     description:
       collection?.description ??
-      "Source wholesale underwear from DIYASI in Yiwu, China. Compare 45 cotton, lace, seamless and men's styles, then request samples and a confirmed bulk quote.",
+      "Compare 45 wholesale underwear styles from DIYASI in Yiwu, China. Plan a 120-piece size mix for one style, check stock and request samples or a quote.",
     path: path + (page > 1 ? `?page=${page}` : ""),
     ...(collection ? { image: { url: collectionImage(collection), alt: collection.title } } : {}),
   });
@@ -205,6 +205,7 @@ export default function CatalogPage({
         ))}
       </div>
       {collection?.slug === "seamless-underwear" && page === 1 && !q && !search.sort && <StylePair kind="catalogue" />}
+      {page === 1 && !q && !search.sort && <WholesalePlan path={path} />}
       {collection && page === 1 && !q && !search.sort && <BuyingChoices path={path} compact />}
       <section className="d-catalog-body">
         <form action={path} method="get" className="d-catalog-toolbar">
