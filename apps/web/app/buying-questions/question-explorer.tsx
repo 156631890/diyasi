@@ -1,19 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { buyerAnswers } from "@/lib/buyer-answers";
 import type { Source, Topic } from "./questions";
+import { questionIndex, quickById } from "./search";
 import styles from "./questions.module.css";
-
-const quickLinks = [
-  { id: "seamless-with-cotton-gusset", label: "Seamless & cotton gussets" },
-  { id: "bikini-vs-brazilian", label: "Bikini vs Brazilian" },
-  { id: "boyshort-stretch-fit", label: "Boyshort stretch & fit" },
-  { id: "style-color-fabric-moq", label: "Minimum order quantities" },
-];
-
-function normalize(value: string) {
-  return value.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-}
 
 function revealAnswer(id: string, resetFilters: () => void) {
   const answer = document.getElementById(id)?.closest("details");
@@ -21,6 +12,11 @@ function revealAnswer(id: string, resetFilters: () => void) {
   answer.open = true;
   if (answer.closest("[hidden]")) resetFilters();
   return requestAnimationFrame(() => answer.scrollIntoView({ block: "start" }));
+}
+
+function EvidenceLink({ id }: { id: string }) {
+  const quick = quickById.get(id);
+  return quick ? <li><a href={quick.href}>{quick.evidence}</a></li> : null;
 }
 
 export default function QuestionExplorer({ topics, buyers, sources }: {
@@ -31,22 +27,8 @@ export default function QuestionExplorer({ topics, buyers, sources }: {
   const [query, setQuery] = useState("");
   const [topic, setTopic] = useState("");
   const [buyer, setBuyer] = useState("");
-  const normalizedQuery = normalize(query);
-  const terms = normalizedQuery.split(" ").filter(Boolean).map((term) => {
-    if (term === "moq") return "minimum";
-    return term.length > 4 && term.endsWith("s") && !term.endsWith("ss") ? term.slice(0, -1) : term;
-  });
-  const exactQuestion = topics.flatMap((group) => group.questions).find((item) =>
-    [item.question, ...(item.aliases ?? [])].some((value) => normalize(value) === normalizedQuery),
-  );
-  const shown = new Set(
-    topics.flatMap((group) => group.questions.filter((item) => {
-      if ((topic && group.id !== topic) || (buyer && item.buyer !== buyer)) return false;
-      if (exactQuestion) return item.id === exactQuestion.id;
-      const searchable = normalize([group.title, item.question, item.scene, ...(item.aliases ?? []), ...item.answer].join(" "));
-      return terms.every((term) => searchable.includes(term));
-    }).map((item) => item.id)),
-  );
+  const find = useMemo(() => questionIndex(topics), [topics]);
+  const shown = find(query, topic, buyer);
 
   function reset() {
     setQuery("");
@@ -98,14 +80,18 @@ export default function QuestionExplorer({ topics, buyers, sources }: {
           {(query || topic || buyer) && <button type="button" onClick={reset}>Clear search and filters</button>}
         </div>
       </section>
-      <nav className={styles.quickLinks} aria-label="Common buying questions">
-        {quickLinks.map((link) => {
+      {!query && !topic && !buyer && <nav className={styles.quickLinks} aria-label="Common buying questions">
+        {buyerAnswers.map((link) => {
           const href = `#${link.id}`;
-          return <a key={link.id} href={href} onClick={() => {
-            if (window.location.hash === href) revealAnswer(link.id, reset);
-          }}>{link.label}</a>;
+          return <div key={link.id}>
+            <a href={href} onClick={() => {
+              if (window.location.hash === href) revealAnswer(link.id, reset);
+            }}>{link.label}</a>
+            <p>{link.answer}</p>
+            <a href={link.href}>{link.evidence}</a>
+          </div>;
         })}
-      </nav>
+      </nav>}
       {shown.size === 0 && <p className={styles.empty}>No matching answers. Try a shorter search or select another topic or buyer type.</p>}
       {topics.map((group) => (
         <section className={styles.topic} key={group.id} aria-labelledby={group.id} hidden={!group.questions.some((item) => shown.has(item.id))}>
@@ -117,6 +103,7 @@ export default function QuestionExplorer({ topics, buyers, sources }: {
                 <p className={styles.context}>{item.scene} · {buyers[item.buyer]}</p>
                 {item.answer.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
                 <ul className={styles.references} aria-label="Sources and related guides">
+                  <EvidenceLink id={item.id} />
                   {item.sources.map((id) => <li key={id}><a href={sources[id].href}>{sources[id].label}</a></li>)}
                 </ul>
                 <a className={styles.permalink} href={`#${item.id}`}>Link to this answer</a>

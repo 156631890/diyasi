@@ -4,8 +4,8 @@
     "keyword": "private label underwear manufacturer",
     "title": "Private Label Underwear Manufacturer in China",
     "h1": "Private Label Underwear Manufacturer",
-    "description": "Source private-label underwear from DIYASI in Yiwu, China. Start with catalogue styles, then confirm labels, packaging, samples and order-specific minimums.",
-    "updatedAt": "2026-12-10",
+    "description": "Develop private label underwear in Yiwu, China. Compare a stock base with a labelled sample and check garment, elastic and packaging minimums separately.",
+    "updatedAt": "2026-12-23",
     "intro": "DIYASI is a private label underwear manufacturer in Yiwu, China, working from existing underwear models or a development brief agreed with the buyer. Finished stock starts at 100–120 pieces with available sizes and colours mixed. For garments made using stocked materials, the starting quantity is 100–120 pieces per style in one size and colour. That garment quantity does not automatically cover custom elastic, printed packaging or a new fabric. Start by identifying the base model, what your brand needs to change, and who approves each component. This page separates those decisions so a familiar catalogue design can become a documented branded product, with a physical sample and written quotation before production.",
     "models": [
       "DYS201",
@@ -87,6 +87,39 @@
       {
         "title": "Build a reorderable brand record",
         "text": "Before production, agree how a replacement material or unavailable trim will be handled. Request approval before substitution, record the affected size and colour allocation, and identify whether another sample is required. Keep the final quotation, sample comments, artwork and packing instruction together. For a repeat order, compare the current materials and specifications with that record before assuming the earlier price and schedule still apply. A small first run is most useful when it creates a clear manufacturing reference for the next order, not merely a batch carrying your name."
+      },
+      {
+        "id": "sample-brief",
+        "title": "Which parts of my first private label order need a minimum?",
+        "text": "For an LS006 Brazilian brief, keep the approved lace and fit constant and price the label and pack separately. If a supplier quotes 500 labels for 120 garments, using one label per garment leaves 380. This example assumes no spoilage. Confirm who owns the surplus, how long it can be held and what happens if your care wording changes.",
+        "references": [
+          [
+            "Compare white label and private label routes",
+            "/oem-odm"
+          ],
+          [
+            "Build a first order quote",
+            "/resources/underwear-manufacturer-for-startup-brands#section-4"
+          ]
+        ],
+        "rows": [
+          [
+            "Ask for",
+            "What the answer should cover"
+          ],
+          [
+            "Base sample",
+            "LS006 size, lace shade, trim and fit revision"
+          ],
+          [
+            "Branded sample",
+            "Logo size, care label position, packing proof and separate setup fees"
+          ],
+          [
+            "Reorder",
+            "Unused labels by version, storage term and replacement cost"
+          ]
+        ]
       }
     ],
     "specificFaq": [
@@ -99,8 +132,8 @@
     "keyword": "low moq underwear manufacturer",
     "title": "Low MOQ Underwear Manufacturer | Small Batches",
     "h1": "Low MOQ Underwear Manufacturer",
-    "description": "Compare low MOQ underwear manufacturer options at DIYASI. Check finished stock, size and colour allocation, custom component minimums and a sample before ordering.",
-    "updatedAt": "2026-12-10",
+    "description": "Check when 100–120 pieces can include mixed sizes and colours, when one size needs its own run and how custom labels affect small underwear orders.",
+    "updatedAt": "2026-12-23",
     "intro": "Finished stock orders start at 100–120 pieces and can mix available sizes and colours. When garments are made with stocked fabric and trims, the minimum is 100–120 pieces per style in a single colour and size. Original designs are quoted after the fabric and trim minimums have been checked. Send the model, quantity and requested assortment to confirm availability and timing.",
     "models": [
       "DYS201",
@@ -210,6 +243,21 @@
       {
         "title": "Sample allocation for a low MOQ underwear order",
         "text": "For example, a request for 120 pieces in two colours and three sizes has six stock combinations. Write down the quantity needed in each, then ask which combinations already exist. If a missing combination has to be made, request a separate quote for that size and colour. Keep branded waistband and pack quantities on their own lines."
+      },
+      {
+        "id": "sample-brief",
+        "title": "Can a small run include custom labels?",
+        "text": "Ask for three lines on the quote. The first covers the garment by style, colour and size. The second covers labels and application. The third covers retail packaging. For an existing DYS201 style, ask which changes can be made to finished stock and which require production before agreeing on a launch date.",
+        "references": [
+          [
+            "Check the garment and packaging minimums",
+            "/resources/private-label-underwear-moq-guide#moq-allocation"
+          ],
+          [
+            "Check whether sizes can be combined",
+            "/buying-questions#moq-mixed-sizes"
+          ]
+        ]
       }
     ],
     "specificFaq": [
@@ -222,7 +270,7 @@
     "keyword": "custom underwear manufacturer",
     "title": "Custom Underwear Manufacturer for Brands",
     "h1": "Custom Underwear Manufacturer",
-    "description": "Develop custom underwear for your brand with DIYASI. Submit fit, fabric, quantity and artwork requirements for feasibility review, samples and a written quote.",
+    "description": "Send a reference garment or a tech pack to a Yiwu underwear manufacturer. Compare pattern fees, fit revisions, fabric minimums and the first sample.",
     "intro": "DIYASI is an underwear manufacturer in Yiwu that reviews custom projects against a selected catalogue design or a buyer-supplied technical brief. When choosing a custom underwear manufacturer, distinguish a label change from a new pattern, fabric or construction. Most current catalogue models list 120 pieces per style; a different development needs its own minimum and feasibility review. Send measurements, material references, quantities and branding requirements together so the factory can identify the decisions that affect the sample. No custom design is treated as production-ready until its specification, sample, price and delivery terms have been agreed in writing.",
     "models": [
       "DYS201",
@@ -248,22 +296,55 @@
       {
         "title": "Freeze the inputs before approving bulk production",
         "text": "Fit, grading, component composition, colour, logo placement and packing all need an agreed version. If a later change affects one of them, review its effect on the other approvals. A different elastic can alter the fit even when the pattern stays unchanged. Ask the team to separate development charges from repeatable unit costs and identify what a reorder can reuse. The resulting approval record should explain exactly what the factory is making and what the buyer will inspect, without relying on the memory of an earlier conversation."
+      },
+      {
+        "id": "sample-brief",
+        "title": "What belongs in a custom underwear tech pack?",
+        "text": "A reference sample shows the shape, but the factory still needs the measurements and changes you want. For example, to keep the DYS201 waist and change the rise, mark both endpoints on a photo. State which size the figures describe and which measurements must stay fixed. Ask for a revised drawing before paying for a second sample.",
+        "references": [
+          [
+            "Build the measurement sheet",
+            "/news/underwear-tech-pack-measurement-specification"
+          ],
+          [
+            "Plan the sample timeline",
+            "/resources/underwear-sampling-lead-time-guide"
+          ]
+        ],
+        "rows": [
+          [
+            "What you can send",
+            "What to agree before cutting"
+          ],
+          [
+            "Reference garment",
+            "Which points to copy or change, base size and sample fee"
+          ],
+          [
+            "Original pattern",
+            "File version, size grading, ownership and revision charges"
+          ],
+          [
+            "Artwork and trims",
+            "Scale, placement, approved materials and separate minimums"
+          ]
+        ]
       }
     ],
     "specificFaq": [
       "Can you develop underwear from my own specification?",
       "Submit the technical specification, measurements, references, quantity and artwork for feasibility review. New patterns, materials and component changes require their own sample, minimum and schedule confirmation."
     ],
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "slug": "seamless-underwear-manufacturer",
     "keyword": "seamless underwear manufacturer",
     "title": "Seamless Underwear Manufacturer | Laser-Cut OEM",
     "h1": "Seamless Underwear Manufacturer",
-    "description": "Compare DIYASI laser-cut seamless models, bonded and sewn gussets, fabric composition and fit checks before private-label sampling.",
-    "updatedAt": "2026-11-26",
-    "intro": "DIYASI's published seamless underwear range provides laser-cut styles for brands assessing smooth edges and different gusset constructions. This seamless underwear manufacturer page refers to the listed models, not a blanket claim that every garment is circular knitted or entirely free of seams. DYS323 lists an 80% polyamide, 20% spandex body and a 100% cotton gusset. The catalogue reference is 120 pieces per style, subject to the proposed assortment and materials. Select a model, examine its actual construction and confirm changes with the Yiwu team before accepting a sample schedule, branding method or bulk quotation.",
+    "description": "Compare a laser-cut seamless underwear manufacturer’s samples by edge, lining and wash checks. Request a quote for bonded or stitched cotton gussets.",
+    "updatedAt": "2026-12-23",
+    "intro": "DIYASI manufactures laser-cut seamless underwear in Yiwu, China. The listed styles use an 80% polyamide, 20% spandex body with a 100% cotton gusset. Choose a bonded or stitched lining and confirm the cut, sizes and branding. The catalogue reference is 120 pieces per style. A circular-knit construction needs a separate feasibility check.",
     "models": [
       "DYS323",
       "DYS314",
@@ -315,6 +396,39 @@
             "Check the seam feel and leg edges when seated. Note whether the waist or leg edge rolls."
           ]
         ]
+      },
+      {
+        "id": "sample-brief",
+        "title": "How should a brand compare two seamless underwear manufacturers?",
+        "text": "Send the same pattern, size, lining requirement and wash instructions to both suppliers. Ask each to identify which joins are bonded and which are stitched. Photograph the lining edge before and after washing. Request a fresh sample if the approved adhesive, thread or body material changes.",
+        "references": [
+          [
+            "Compare two low-rise Brazilian styles",
+            "/resources/gusset-construction-womens-underwear-comfort-qc#section-3"
+          ],
+          [
+            "Browse laser-cut styles",
+            "/products/seamless-underwear"
+          ]
+        ],
+        "rows": [
+          [
+            "Construction request",
+            "Evidence to compare"
+          ],
+          [
+            "Bonded lining",
+            "DYS323 reference, inside photo and recorded edge lift after washing"
+          ],
+          [
+            "Stitched lining",
+            "DYS311 reference, seam position, puckering and stitch condition"
+          ],
+          [
+            "Circular-knit body",
+            "Separate feasibility review, machine capability and a sample of the actual knit"
+          ]
+        ]
       }
     ],
     "specificFaq": [
@@ -327,7 +441,7 @@
     "keyword": "mens underwear manufacturer",
     "title": "Men's Underwear Manufacturer | Private Label OEM",
     "h1": "Men's Underwear Manufacturer",
-    "description": "Source men's briefs, trunks and boxer briefs with DIYASI. Compare pouch, waistband, leg coverage and sample measurements before a private-label order.",
+    "description": "Source men’s briefs, trunks and boxer briefs in Yiwu. Compare cuts, specify a custom logo waistband and approve the sample across sizes before production.",
     "intro": "DIYASI is a Yiwu underwear manufacturer with a published men's range covering briefs, trunks and boxer briefs. For a private-label or custom order, start with model-specific pouch, waistband and size information, then record the changes your brand needs. M001 lists a polyester-spandex body and modal gusset; its source size range runs from S to 3XL. These details belong to that model and do not describe every men's style. The catalogue reference is 120 pieces per style, with allocation and customization confirmed separately. Use a sample to agree fit, leg coverage, branding and the written production specification.",
     "models": [
       "M001",
@@ -358,13 +472,32 @@
       {
         "title": "Men’s underwear manufacturer sample brief",
         "text": "For a boxer brief, send the requested inside leg, relaxed leg opening and waistband height beside the sample size. If a buyer reports that the leg rides up, record which model and size they wore, what movement triggered it and how the approved reference behaved. Ask the sample room to change one dimension at a time, then repeat the fitting."
+      },
+      {
+        "id": "sample-brief",
+        "title": "How do I approve a custom waistband on men’s boxer briefs?",
+        "text": "Use a plain boxer brief such as M007 as a starting point. Ask the factory to mark the centre front, seam and logo repeat on the actual elastic loop. Check the smallest and largest sizes relaxed and at the agreed wearing stretch. A logo centred on a flat artwork file may land across a seam when the loop closes.",
+        "references": [
+          [
+            "Review logo methods and repeat placement",
+            "/resources/custom-waistband-underwear-manufacturer"
+          ],
+          [
+            "Select plain or printed boxer briefs",
+            "/products/mens-boxer-briefs"
+          ],
+          [
+            "Compare the waist and leg charts",
+            "/news/trunks-vs-boxer-briefs-sourcing-notes#section-4"
+          ]
+        ]
       }
     ],
     "specificFaq": [
       "Can men's sizes and colours be mixed?",
       "Finished stock starts at 100–120 pieces and can mix available colours and sizes. Production from stocked materials starts at 100–120 pieces per style in one size and colour. For a new design, send the fabric, waistband and size split for a project-specific minimum."
     ],
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "slug": "shapewear-manufacturer",

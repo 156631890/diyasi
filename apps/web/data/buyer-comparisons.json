@@ -1,7 +1,7 @@
 {
   "/news/womens-boyshorts-vs-long-leg-underwear": {
-    "q": "How do you compare boyshort stretch and fit?",
-    "answer": "Match the wearer’s waist and hip first. Both size M charts below list a 74.9–80 cm waist and 101.6–106.7 cm hip, so you can test leg coverage on the same wearer.",
+    "q": "How do you compare boyshort underwear for stretch and fit?",
+    "answer": "Choose two cuts for the same wearer. Measure each leg opening relaxed, under the same pull and again after resting. Then sit, stand and walk in each pair. Record any rolling, pressure or loss of coverage.",
     "models": [
       [
         "DYS214",
@@ -12,7 +12,7 @@
         "High waist and longer leg. Check where the hem grips the thigh."
       ]
     ],
-    "check": "Measure each leg opening flat before stretching, at the same test load and after an equal rest. Record any change from the starting width.",
+    "check": "For a 79 cm waist and 105 cm hip, both reference charts point to M. The DYS215 boxer chart points to L for the same measurements.",
     "label": "Check size ranges across 45 styles",
     "link": "/news/underwear-size-range-catalogue-study"
   },
@@ -34,8 +34,8 @@
     "link": "/resources/us-eu-underwear-size-labeling-preparation-startup-brands"
   },
   "/news/100-cotton-vs-cotton-spandex-underwear-labels": {
-    "q": "Is 95% cotton the same as pure cotton?",
-    "answer": "A 95/5 fabric contains 5% spandex. A separate cotton lining or decorative trim can have a different composition.",
+    "q": "Is 95% cotton and 5% spandex a good choice for underwear?",
+    "answer": "It can suit a close-fitting brief that needs to stretch as you move. Check whether the leg and waistband return to shape after wear. A fibre percentage cannot tell you how tight the finished elastic feels.",
     "models": [
       [
         "DYS201",
@@ -51,8 +51,8 @@
     "link": "/news/cotton-gusset-vs-cotton-underwear-components"
   },
   "/news/trunks-vs-boxer-briefs-sourcing-notes": {
-    "q": "Which is longer, trunks or boxer briefs?",
-    "answer": "Trunks often have shorter legs, but the category alone cannot tell you which sample is longer. These two listings use different measurement labels.",
+    "q": "Which length should I compare?",
+    "answer": "Measure from the crotch seam to the inside hem on both samples. A catalogue “leg” and an inseam can start at different points.",
     "models": [
       [
         "M006",
@@ -63,7 +63,7 @@
         "Regular-rise boxer brief · listed four-inch inseam."
       ]
     ],
-    "check": "Both list stretch polyester and modal lining. Ask for crotch seam to inner hem on both samples in the same size before comparing lengths.",
+    "check": "For an 82 cm waist, both charts suggest M. The length column reads 21 cm on M006 and 24.1 cm on M007. Ask the maker to mark both endpoints before comparing those figures.",
     "label": "See the men's boxer brief range",
     "link": "/products/mens-boxer-briefs"
   },
@@ -136,8 +136,8 @@
     "link": "/news/trunks-vs-boxer-briefs-sourcing-notes"
   },
   "/news/thong-vs-g-string-t-string-underwear-buyers": {
-    "q": "How do the backs differ?",
-    "answer": "Look at the fabric between the legs and where it meets the waistband. A thong typically has a broader rear strip than a G-string.",
+    "q": "How does a G-string differ from a T-string?",
+    "answer": "Measure the narrowest part of the back, then trace the strap up to the waistband. A single strap can form a T, while a split strap forms a Y. Both designs may appear under a T-string label.",
     "models": [
       [
         "DYS204",

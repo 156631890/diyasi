@@ -464,24 +464,24 @@
   },
   {
     "slug": "underwear-manufacturer-for-startup-brands",
-    "title": "Underwear Manufacturer for Startup Brands: First RFQ Checklist",
+    "title": "How to Compare Underwear Manufacturers for a First Order",
     "category": "Private label sourcing",
     "publishedAt": "2026-10-07",
-    "updatedAt": "2026-12-10",
-    "desc": "Choose an underwear manufacturer for startup brands with a comparable first-order brief. Specify a sample, quantity split, branding and approval steps.",
+    "updatedAt": "2026-12-23",
+    "desc": "Use a first-order quote template to compare ready stock and a branded run. Check size splits, sample fees, label minimums and reorder terms for one style.",
     "models": [
       "DYS201",
       "DYS224",
       "M001"
     ],
-    "answer": "Choose an underwear manufacturer for startup brands with a comparable first-order brief. After choosing your product direction, use this first-order handoff to request a comparable quotation. Identify the source model, what changes, the quantities and the question each sample must resolve. The worksheet is an execution record; customer research and brand positioning belong in the separate brand launch guide.",
+    "answer": "Ask each underwear manufacturer to quote the same model, sizes and destination twice. First request available stock, then a version carrying your label. Compare what each quote includes before deciding whether the lower garment price will reduce your first order cost.",
     "sections": [
       {
-        "title": "Low MOQ underwear manufacturer: limit the first assortment",
+        "title": "How many styles should a new brand sample?",
         "text": "Choose a few styles with distinct jobs rather than many near-duplicates. DYS201 can be a low-rise bikini reference, DYS224 a regular-rise cotton thong and M001 a men’s no-fly brief. They are examples for a sample shortlist, not evidence of demand. Build the range around your own customer research and available order budget."
       },
       {
-        "title": "Underwear manufacturer for boutiques: prepare a line sheet",
+        "title": "What belongs on a boutique line sheet?",
         "text": "Record model, fit, rise, listed sizes, component composition and planned color allocation. A boutique buyer needs accurate differences between styles, not a promise that a generic size letter fits every wearer. Keep sample status and quotation status beside each line so an unapproved variation is not treated as ready for sale.",
         "rows": [
           [
@@ -511,12 +511,20 @@
         ]
       },
       {
-        "title": "OEM vs ODM underwear manufacturing for a first collection",
+        "title": "Should you start with an existing pattern or your own?",
         "text": "An existing manufacturer design may reduce the number of fit decisions, while your own design needs a more complete pattern and measurement brief. Confirm who supplies each file and who approves changes. Do not assume an existing base guarantees available fabric, a custom component or a fixed bulk delivery date."
       },
       {
-        "title": "How to prepare underwear quotation brief: separate costs",
-        "text": "Send the style list, quantities, materials, branding, packing and delivery destination. Ask for sample fees, artwork or setup charges, packaging and freight as separate items. Review payment and delivery terms in the actual quotation. No website price, sales projection or profitability claim replaces your own first-order calculation."
+        "title": "First underwear order quote template",
+        "text": "You can adapt this request. “Please quote 120 DYS201 briefs in one available colour, split into 20 S, 40 M, 40 L and 20 XL, for delivery to [city and country]. What can ship from confirmed stock? Please also price a separate run with our care label. Show minimums by colour and size, the sample and setup fees, unused label quantities, freight, dispatch dates and reorder terms.” Replace the example split and destination with your own. Availability needs written confirmation.",
+        "modelExample": [
+          "Start with the ",
+          {
+            "href": "/products/low-rise-cotton-bikini-brief-dys201",
+            "label": "low-rise cotton bikini specification"
+          },
+          " or substitute one reference from your own range."
+        ]
       },
       {
         "title": "Compare the first two quotations",
@@ -555,25 +563,25 @@
   },
   {
     "slug": "underwear-sampling-lead-time-guide",
-    "title": "Underwear Sampling Lead Time Guide: The 5–7 Day Brief",
+    "title": "Underwear Sample Lead Time and Delivery Planning",
     "category": "Private label sourcing",
     "publishedAt": "2026-10-07",
-    "updatedAt": "2026-12-18",
-    "desc": "Use this underwear sampling lead time guide to prepare a complete brief, confirm the 5–7 day sample stage and separate approval, production and shipping.",
+    "updatedAt": "2026-12-23",
+    "desc": "DIYASI’s catalogue sample guide is 5–7 days after confirmation. Plan artwork, fit review, revisions and courier time separately for a private label order.",
     "models": [
       "DYS201",
       "DYS323",
       "M005"
     ],
-    "answer": "This underwear sampling lead time guide explains the 5–7 day sample guidance for DIYASI catalogue styles. Confirm the start after the team checks the model, materials, artwork and changes. Sample preparation, your approval, courier delivery and bulk production are separate milestones. A dispatch plan must be confirmed for the actual brief; do not treat the sample guidance as a guaranteed arrival date.",
+    "answer": "Allow roughly 5–7 days for a DIYASI catalogue sample once the model, size, materials and brief are confirmed. Ask for a dispatch date and a delivery estimate separately. A new pattern, custom waistband or revised sample needs its own schedule.",
     "sections": [
       {
-        "title": "How to request underwear samples from factory",
+        "title": "What should I send before requesting a sample date?",
         "text": "Send model numbers, sample size, selected colors, intended market and the reason for the sample. Say whether you need a base garment for fit review or a branded garment with packaging. Attach artwork and mark every change to fabric, fit or components. Missing decisions need clarification before a meaningful schedule can be agreed."
       },
       {
-        "title": "OEM underwear sampling 5-7 days: define the start",
-        "text": "Ask the team to acknowledge the approved sample brief and confirm material availability and the planned sample completion point. Keep the quotation and shipping arrangement together with that acknowledgment. Revised artwork, unavailable components or pattern changes need a revised plan, rather than an invented second sample duration.",
+        "title": "How to work back from a sample delivery date",
+        "text": "Start with the date the sample needs to be in your hands. Deduct the courier estimate and time for destination clearance, then ask the factory which day it can dispatch. Work back through sampling and artwork approval to the material confirmation date. Agree whether each estimate counts working or calendar days. Leave a separate slot for a revised fit sample.",
         "rows": [
           [
             "Milestone",
@@ -606,11 +614,11 @@
         "text": "A garment sample can answer a pattern question even when the nominated elastic has not arrived. Ask which decisions remain valid with a temporary trim. A sample made with substitute elastic might allow a review of pocket position while leaving waistband recovery and the finished waist measurement unresolved. Have the sample room mark the temporary component on the dispatch sheet. Build two lines into the schedule. One ends when the pattern comments are returned. The other begins when the nominated trim is received and ends with a revised sample using that trim. Ask whether a fresh booking, fee or shipment is required for the second line. Keep a production start date open until the outstanding decisions and the factory’s current capacity are confirmed."
       },
       {
-        "title": "Sample review: compare garment and brief",
+        "title": "What can a fit sample approve?",
         "text": "Measure the sample using the agreed points, then inspect body and gusset composition, coverage, seam placement and waistband. For DYS323, review the bonded cotton gusset and cut edges; for M005, review the modal pouch separately from the polyester/spandex body. Photographs can support the record but should not replace a physical fit assessment."
       },
       {
-        "title": "Underwear manufacturing cost breakdown for samples",
+        "title": "Which sampling charges should be quoted separately?",
         "text": "Request sample fees, development or artwork charges, packaging and courier costs in the actual quotation. Confirm any fee credit against a later bulk order in writing. Keep the approved sample, dated revision list and final component files so a subsequent production quote is based on the version you really approved."
       },
       {
@@ -1084,11 +1092,11 @@
   },
   {
     "slug": "bikini-vs-brazilian-underwear",
-    "title": "Bikini vs Brazilian Underwear: Coverage, Fit and Sample Measurements",
+    "title": "Bikini vs Brazilian Underwear by Back Coverage and Fit",
     "category": "Buyer selection guides",
     "publishedAt": "2026-10-07",
-    "updatedAt": "2026-12-10",
-    "desc": "Compare bikini vs Brazilian underwear sample measurements, including rear coverage, rise and leg openings. Check differences on finished samples of the same size.",
+    "updatedAt": "2026-12-23",
+    "desc": "A bikini usually covers more of the seat. A Brazilian curves higher at the back. Compare low-rise samples, actual size M measurements and leg edges.",
     "coverAlt": "DIYASI DYS201 low-rise cotton bikini brief",
     "models": [
       "DYS201",
@@ -1096,7 +1104,7 @@
       "DYS323",
       "DYS214"
     ],
-    "answer": "Compare bikini vs Brazilian underwear sample measurements, including rear coverage, rise and leg openings. Bikini underwear usually covers more of the seat. A Brazilian brief usually has a narrower back that exposes more of the lower buttocks, while a thong typically has a narrower back still. Rise describes waist height and varies within each cut. Compare the back view of the same sample size before choosing between them.",
+    "answer": "Bikini briefs usually cover more of the seat. A Brazilian brief curves inward at the back and shows more of the lower seat while keeping a wider panel than a thong. Two pairs can look alike from the front, so compare the rear leg line first. The rise tells you where the waist sits.",
     "sections": [
       {
         "title": "How do bikini and Brazilian briefs differ in the back?",
@@ -1181,8 +1189,48 @@
         "text": "For DYS214, measure the side and leg opening, then test movement and seated comfort. A short-leg pattern does not establish an identical fit to a bikini or longer-leg brief. If you want to compare only the coverage, keep other variables as similar as possible or identify every difference in your review record."
       },
       {
-        "title": "Bikini vs Brazilian underwear sample measurements",
-        "text": "Position both samples with the waist relaxed and use the same size and measuring surface. Mark the centre back, the narrowest gusset point and the leg opening on separate photos. Compare rear panel width at the same height. A wider waistband alone cannot tell you whether the back offers more coverage."
+        "title": "Size M comparison of a bikini and a Brazilian brief",
+        "text": "DYS201 and DYS323 both list a 73–77 cm waist and 96–100 cm hip in their metric M charts. Yet the finished dimensions differ. Lay both samples flat without pulling, mark the same height below the waistband and compare the width of the rear panel there. The full flat hip width in this table includes the front and cannot by itself measure how much of the seat is covered.",
+        "rows": [
+          [
+            "Factory measurement, M",
+            "DYS201 bikini",
+            "DYS323 Brazilian"
+          ],
+          [
+            "Flat waist width",
+            "34 cm",
+            "32 cm"
+          ],
+          [
+            "Flat hip width",
+            "36 cm",
+            "34 cm"
+          ],
+          [
+            "Side seam",
+            "6.1 cm",
+            "7.6 cm"
+          ],
+          [
+            "Rise",
+            "20.3 cm",
+            "23 cm"
+          ]
+        ],
+        "modelExample": [
+          "Check the ",
+          {
+            "href": "/products/low-rise-cotton-bikini-brief-dys201",
+            "label": "DYS201 factory sheet"
+          },
+          " and ",
+          {
+            "href": "/products/bonded-brazilian-seamless-brief-dys323",
+            "label": "DYS323 factory sheet"
+          },
+          ". Use the centimetre ranges here and confirm the DYS323 inch values before printing a size guide."
+        ]
       }
     ],
     "faq": [
@@ -1205,6 +1253,18 @@
       [
         "What should I send the factory to confirm back coverage?",
         "Send front/back reference views and the intended wearer measurements. Ask for model-specific samples and component specifications rather than accepting bikini, Brazilian or brief names as a complete pattern description."
+      ],
+      [
+        "How does a Brazilian differ from a hipster or French cut?",
+        "A Brazilian describes the shape of the back. Hipsters usually sit near the hips and have wider sides. A French cut has a higher opening at the side of the leg. Check the rear photo, side depth and front rise separately because these features can overlap."
+      ],
+      [
+        "Which cut works better under a light dress?",
+        "Try both pairs under the dress in daylight and sit down. If you see an outline but the fabric colour blends in, compare a flatter leg edge. If the whole panel shows, try another shade or check the dress fabric. Choose the cut with the coverage you want when moving."
+      ],
+      [
+        "Are Brazilian briefs the same as cheeky briefs or thongs?",
+        "Cheeky and Brazilian cuts can overlap. Both usually leave part of the seat uncovered while keeping a fabric panel across the back. A thong typically narrows to a strip between the cheeks. Compare back views of the same size and rise to see how much panel remains."
       ]
     ],
     "references": [
@@ -1241,20 +1301,20 @@
   },
   {
     "slug": "seamless-vs-no-show-underwear",
-    "title": "Seamless vs No-Show Underwear: Construction and Fit",
+    "title": "Seamless vs No-Show Underwear Under Leggings",
     "category": "Buyer selection guides",
     "publishedAt": "2026-10-07",
-    "updatedAt": "2026-12-10",
-    "desc": "Compare seamless vs no-show underwear with a repeatable sample review. Separate construction, gusset attachment and visibility under intended clothing.",
+    "updatedAt": "2026-12-23",
+    "desc": "Seamless describes construction. No-show depends on what is visible under clothing. Check leg edges, colour contrast and gusset joins before and after washing.",
     "models": [
       "DYS323",
       "DYS314",
       "DYS322"
     ],
-    "answer": "Seamless vs no-show underwear is a comparison between construction language and a wearing outcome. A garment marketed as seamless can still have a sewn or bonded gusset. No-show describes the intended appearance under clothing, which depends on fit, edge, coverage, color and the outer garment. Use a controlled sample comparison before choosing the construction for your range.",
+    "answer": "Seamless underwear can still show through leggings. A smooth leg opening can sit beside a visible waistband, gusset seam or contrasting panel. No-show describes what you can see under a particular outfit. Check it in the colour, size and lighting you plan to use.",
     "sections": [
       {
-        "title": "Seamless underwear manufacturer: identify seams and joins",
+        "title": "Which seams can a seamless brief still have?",
         "text": "Inspect the whole garment, including the gusset and any panel joins. DYS323 uses a bonded cotton gusset; DYS314 uses a sewn cotton gusset. Both are listed with polyamide-spandex bodies. Record cut edges, attachment points and any stitching so the product description matches the sample. Laser cutting is an edge-finishing method; bonding is a joining method. A knitted-seamless construction requires a separate specification. Do not infer that production route from the laser-cut catalogue examples shown here.",
         "rows": [
           [
@@ -1285,7 +1345,7 @@
         ]
       },
       {
-        "title": "Laser cut underwear manufacturer: assess edge stability",
+        "title": "How does a laser-cut edge change after washing?",
         "modelExample": [
           "Compare the ",
           {
@@ -1302,15 +1362,15 @@
         "text": "Review the cut edge before and after the agreed wash and stretch procedure. Look for rolling, distortion and an outline under the selected clothing. For a bonded attachment, inspect the bond edge; for a sewn attachment, check seam placement and bulk. Retain the reviewed sample and the test conditions."
       },
       {
-        "title": "Compare visibility under intended clothing",
-        "text": "Use the same wearer, intended size, lighting and outer garment where practical. Review standing, movement and seated positions. Compare color, coverage, edges and opacity separately. If the two models use different fabrics or coverage, record that difference instead of attributing the full result to the seamless label."
+        "title": "Is the visible line caused by the colour or the edge?",
+        "text": "Keep the outer garment, wearer and light fixed. Try the same cut in two colours. If a patch fades with a closer shade, colour contrast is a likely contributor. If a ridge stays in the same place, turn the garment inside out and line it up with the elastic, bond or seam. Repeat after sitting, walking and washing."
       },
       {
         "title": "Write the final product and sampling brief",
         "text": "Describe the body blend, gusset material, attachment and fit accurately. Choose claim language supported by your sample review. Catalogue MOQ is 120 pieces per style, and the sample guidance is 5–7 days after review of the model, materials and changes. Confirm the branding and final care instructions for the selected construction."
       },
       {
-        "title": "No show underwear sample test under leggings",
+        "title": "How to test no-show underwear under leggings",
         "text": "A no show underwear sample test under leggings should hold the sample size, outer garment and observation conditions constant. Record the waistband, leg edge and gusset areas while standing, sitting and moving. Keep the observations with the model and size rather than turning one successful combination into a general no-show guarantee.",
         "rows": [
           [
@@ -1507,16 +1567,16 @@
   },
   {
     "slug": "private-label-underwear-moq-guide",
-    "title": "Underwear MOQ Explained: A Private Label Allocation Worksheet",
+    "title": "Can You Mix Underwear Sizes and Colours at the MOQ?",
     "category": "Planning your collection",
     "publishedAt": "2026-09-17",
-    "desc": "Plan garment and component quantities by model, size and colour. Reconcile a revised allocation before assuming an unchanged order total keeps the same MOQ and price.",
+    "desc": "Split a 120-piece stock request across sizes and colours. See when new production, custom labels and packaging need separate minimums.",
     "models": [
       "DYS201",
       "LS006",
       "DYS323"
     ],
-    "answer": "Read underwear MOQ explained by style, colour, size and component. Understand underwear MOQ explained by style, size/color allocation and custom components. Most specification tables in the current DIYASI catalogue list 120 pieces per style, with mixed sizes and colors subject to confirmation. That is a catalogue starting quantity, not a universal minimum for custom fabric, colors, waistbands or packaging.",
+    "answer": "An underwear MOQ is the smallest quantity a supplier will accept on a stated basis. For ready stock, ask which sizes and colours of one style can be mixed. For a new run, get the minimum for each style, colour and size in writing. Check elastic, labels and packaging separately.",
     "sections": [
       {
         "title": "Separate the garment quantity from the component minimum",
@@ -1545,8 +1605,8 @@
         ]
       },
       {
-        "title": "Plan an assortment you can actually test",
-        "text": "For illustration, 120 pieces split equally across two colors and four sizes would create eight SKUs with 15 units each. This is planning arithmetic, not an approved factory allocation. Ask whether the style supports that mix and adjust it to your customer size distribution. Starting with fewer silhouettes makes it easier to compare fit feedback and reorder demand."
+        "title": "How would a 120-piece mixed stock request work?",
+        "text": "For one style, propose three colours of 40 pieces. In each colour, request 8 S, 12 M, 12 L and 8 XL. That gives 24 S, 36 M, 36 L and 24 XL across the order. Ask which combinations are available before substituting another colour or size. A new production run using stocked fabric and trims can require 100–120 units for a single style, colour and size."
       },
       {
         "title": "Before approving the order",
@@ -1566,6 +1626,10 @@
       [
         "Can I put my logo on 120 pieces?",
         "The factory must confirm the logo method and component minimum for the selected style. A catalogue garment quantity alone does not establish a custom-label minimum."
+      ],
+      [
+        "What if one colour is unavailable?",
+        "Ask the supplier to mark available units for each size, keep the missing units open and re-quote alternatives. If you move the shortfall into another colour, check that the final size totals and the matching labels still suit your plan."
       ]
     ],
     "references": [
@@ -1574,7 +1638,7 @@
         "https://www.diyasiunderwear.com/products"
       ]
     ],
-    "updatedAt": "2026-12-11T09:00:00+08:00",
+    "updatedAt": "2026-12-23",
     "relatedManufacturers": [
       "low-moq-underwear-manufacturer",
       "private-label-underwear-manufacturer"
@@ -1723,16 +1787,16 @@
   },
   {
     "slug": "unit-cost-custom-underwear-manufacturing",
-    "title": "Underwear Manufacturing Cost Breakdown and Landed Cost Calculator",
+    "title": "Underwear Manufacturing Cost per Unit and Calculator",
     "category": "Cost planning",
     "publishedAt": "2026-01-22",
-    "desc": "Compare underwear order costs per sellable unit, then reconcile replacements and confirmed credits after receiving. Keep proposed remedies out of the final cost until agreed.",
+    "desc": "Enter garment, packaging, sampling, freight and import costs. Compare cost per purchased and sellable piece with a worked example for 300 units.",
     "models": [
       "DYS201",
       "LS006",
       "DYS323"
     ],
-    "answer": "Use this underwear manufacturing cost breakdown to compare garment price, branding, packaging and freight. Use the calculator below once you have an itemized quotation. It divides your actual order and delivery costs by the quantity you expect to sell. No factory price is prefilled: every amount comes from you, in one currency. The breakdown helps you catch omitted charges or double counting before comparing two offers.",
+    "answer": "To estimate the landed cost of underwear, add the garments, packaging, development, freight and import charges in one currency. Divide by the number of pieces you expect to sell. This calculation covers a buyer’s order. Setting up a manufacturing plant would require a separate equipment, premises and labour budget.",
     "sections": [
       {
         "title": "Build a cost breakdown",
@@ -1777,8 +1841,30 @@
         "text": "Run the calculation separately for each quotation. Do not remove development charges on a reorder unless the supplier confirms they will not recur. Include a previously purchased component only when it creates a new charge; keep its remaining balance in your stock record. Compare total cash committed as well as cost per sellable unit."
       },
       {
-        "title": "Compare cost per saleable piece",
-        "text": "For an illustrative order, 300 pieces at USD 1.50 give a garment subtotal of USD 450. If quoted packaging adds USD 30, the subtotal becomes USD 480 before freight, duties and other costs. Divide the final total by saleable units. These figures illustrate the calculation only. Enter the amounts from your own quotation in the calculator."
+        "title": "What happens to unit cost if 12 pieces cannot be sold?",
+        "text": "Illustrative figures only. At USD 1.50 per garment plus USD 0.10 for packing, 300 pieces cost USD 480 before other charges. Add USD 60 for development, USD 90 for freight and USD 30 for import costs. The same USD 660 is spread across fewer pieces if 12 are set aside. Confirm credits or replacements before revising the total.",
+        "rows": [
+          [
+            "Basis",
+            "Calculation",
+            "Unit cost"
+          ],
+          [
+            "All 300 purchased",
+            "USD 660 ÷ 300",
+            "USD 2.20"
+          ],
+          [
+            "288 sellable",
+            "USD 660 ÷ 288",
+            "USD 2.29"
+          ],
+          [
+            "Reorder without a new development fee, if agreed",
+            "USD 600 ÷ 288",
+            "USD 2.08"
+          ]
+        ]
       },
       {
         "title": "Reconcile the estimate after receiving, credits and replacements",
@@ -1798,7 +1884,7 @@
         "https://www.diyasiunderwear.com/products"
       ]
     ],
-    "updatedAt": "2026-12-11T09:00:00+08:00",
+    "updatedAt": "2026-12-23",
     "relatedManufacturers": [
       "low-moq-underwear-manufacturer",
       "private-label-underwear-manufacturer"
@@ -2220,20 +2306,42 @@
   },
   {
     "slug": "gusset-construction-womens-underwear-comfort-qc",
-    "title": "What Is a Gusset? Cotton Linings in Seamless Underwear",
+    "title": "What Is a Gusset in Underwear? Cotton Lining and Seams",
     "category": "Fit & quality",
     "publishedAt": "2026-04-13",
-    "desc": "Seamless underwear can have a cotton gusset. Compare two laser-cut briefs with 100% cotton linings, see how each lining is attached and choose a sample.",
+    "desc": "A gusset is the panel inside the crotch. See how a seamless brief can keep a 100% cotton lining, why one end may be open and what to check after washing.",
     "models": [
       "DYS323",
       "DYS314",
       "DYS201"
     ],
-    "answer": "A gusset is the panel at the crotch of a pair of underwear. You can have a smooth leg edge and a cotton lining in the same garment. DIYASI DYS323 has laser-cut edges and a bonded 100% cotton gusset. DYS314 also has a 100% cotton gusset, sewn into a high-waist full brief. Look at the lining specification and an inside photograph when choosing a sample.",
+    "answer": "The gusset is the panel at the crotch of your underwear. The gusset lining is the layer against your skin. A label that says “100% cotton gusset” describes that component. You can keep a cotton lining and still choose a smooth, laser-cut leg edge.",
     "sections": [
       {
-        "title": "Where is the gusset, and why does it look like a pocket?",
-        "text": "Turn the garment inside out and look at the crotch area. You may see an extra layer joined along its sides, with one end left open or with all edges attached. That open end can create a pocket-like appearance. Construction varies, so an opening alone does not show that a garment is defective, and a fully attached panel is not automatically better. Compare it with the approved product design and inspect the edge finish."
+        "title": "What is a gusset lining and why does it look like a pocket?",
+        "text": "Turn the garment inside out and look at the crotch area. You may see an extra layer joined along its sides, with one end left open or with all edges attached. That open end can create a pocket-like appearance. Construction varies, so an opening alone does not show that a garment is defective, and a fully attached panel is not automatically better. Compare it with the approved product design and inspect the edge finish.",
+        "rows": [
+          [
+            "Term on the listing",
+            "What to check inside the garment"
+          ],
+          [
+            "Lined gusset",
+            "Identify the extra layer against the skin and read its fibre composition."
+          ],
+          [
+            "Floating lining",
+            "Lift the free end and check whether the outer panel underneath is continuous."
+          ],
+          [
+            "Open or split gusset",
+            "Look for a functional opening through the garment, sometimes with overlapping panels. Ask the supplier what opens."
+          ],
+          [
+            "Double gusset",
+            "Ask for a cross-section showing each layer and join. The name alone does not specify the material or function."
+          ]
+        ]
       },
       {
         "title": "A cotton gusset does not mean cotton underwear",
@@ -2267,8 +2375,8 @@
         ]
       },
       {
-        "title": "Can seamless underwear have a cotton gusset?",
-        "text": "Yes. The leg edge and the way the lining is attached are separate choices. DYS323 and DYS314 both list an 80% polyamide, 20% spandex body with a 100% cotton gusset. Choose DYS323 to inspect a bonded lining on a low-rise Brazilian brief, or DYS314 to inspect a stitched lining on a high-rise full brief. Their coverage differs, so a fit difference between these samples cannot be attributed to bonding alone. For a private-label comparison, request the same cut and size with both attachment options and confirm feasibility.",
+        "title": "Do you need to give up a cotton gusset for a seamless finish?",
+        "text": "No. A laser-cut leg edge and a cotton gusset can work together. Turn the garment inside out to check the lining and how it attaches. DIYASI DYS323 has a bonded lining and DYS314 has a stitched one. Both list an 80% polyamide, 20% spandex body and a 100% cotton gusset. The high-waist full brief and the low-rise Brazilian also differ in coverage.",
         "rows": [
           [
             "Check",
@@ -2304,6 +2412,19 @@
             "DYS314 stitched-gusset full brief: specification and sample options",
             "/products/seamless-high-waist-full-brief-dys314"
           ]
+        ],
+        "modelExample": [
+          "For two low-rise Brazilian styles, compare ",
+          {
+            "href": "/products/bonded-brazilian-seamless-brief-dys323",
+            "label": "DYS323 with a bonded gusset"
+          },
+          " and ",
+          {
+            "href": "/products/seamless-low-rise-brazilian-brief-dys311",
+            "label": "DYS311 with a stitched gusset"
+          },
+          ". DYS311 also has a two-panel back. To isolate the join, ask whether both finishes can be sampled on one pattern."
         ]
       },
       {
@@ -2341,8 +2462,8 @@
         ]
       },
       {
-        "title": "Cotton gusset underwear specification",
-        "text": "A cotton gusset underwear specification needs composition, dimensions, placement and attachment as separate fields. DYS201 and DYS323 are different catalogue construction references; the presence of cotton does not establish identical assembly. Record the selected sample and approved inside view so future checks use the same garment revision.",
+        "title": "How to check a bonded or stitched cotton gusset after washing",
+        "text": "Before washing, take an inside photo and mark which edges should be attached. Wash and dry both samples as agreed. On the bonded sample, look for a new gap along a previously attached edge. On the stitched sample, compare puckering and broken stitches with the original photo. A purposefully open end should match the approved construction drawing.",
         "rows": [
           [
             "Specification field",
@@ -2379,6 +2500,14 @@
       [
         "What should underwear gusset attachment inspection record?",
         "Identify whether the model uses stitching, bonding or combined attachment, then inspect edge lifting, seam condition and placement against the approved sample. Use the agreed care check where required; no attachment method alone proves a health benefit."
+      ],
+      [
+        "Can seamless underwear have a 100% cotton gusset?",
+        "Yes. DYS323 and DYS311 both pair a polyamide and spandex body with a 100% cotton gusset. Check the attached lining and the leg edge separately under the clothing you plan to wear."
+      ],
+      [
+        "How do I measure gusset width?",
+        "Lay the brief flat without stretching it. Mark the narrowest point between the leg openings, then measure across from edge to edge. Record whether the measurement includes the binding. If the liner is narrower, measure that layer separately at the same point."
       ]
     ],
     "references": [
@@ -2391,7 +2520,7 @@
         "https://www.oeko-tex.com/en/our-standards/oeko-tex-standard-100"
       ]
     ],
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-23",
     "relatedManufacturers": [
       "seamless-underwear-manufacturer",
       "mens-underwear-manufacturer",
@@ -2615,20 +2744,20 @@
   },
   {
     "slug": "us-eu-underwear-size-labeling-preparation-startup-brands",
-    "title": "Underwear Sizing Chart: US and EU Size Label Preparation",
+    "title": "Underwear Size Chart by Model for US and EU Buyers",
     "category": "Sizing & labeling",
     "publishedAt": "2026-05-26",
-    "desc": "Prepare an underwear sizing chart for US and EU buyers. Separate body and garment measurements, record units and check size labels against your approved sample.",
+    "desc": "Use waist and hip measurements to pick a sample size. Compare the DYS201 and DYS323 charts with finished widths and check US and EU labels before printing.",
     "models": [
       "DYS201",
       "DYS323",
       "DYS219"
     ],
-    "answer": "Prepare an underwear sizing chart for US and EU buyers. Start with the actual model chart, then build a separate finished-garment measurement sheet. The DYS201 and DYS323 references below show wearer waist and hip ranges; they are not US/EU conversion tables. Use samples to establish fit and confirm destination-specific label requirements before printing.",
+    "answer": "Measure the waist and the fullest part of the hip with the tape level. Find both numbers in the same row on the model’s body chart. If they fall in different rows, ask for both sizes to try. Keep the flat measurements of the sewn garment on a separate sheet.",
     "sections": [
       {
-        "title": "Use measurements rather than conversion guesses",
-        "text": "Define body measurements, finished-garment measurements, measurement methods and tolerances. Fit-check the intended size range and translate the instructions clearly. Do not relabel an existing S/M/L range as US or EU sizing without checking the actual measurements.",
+        "title": "How to read an international underwear size chart",
+        "text": "What if your waist points to M and your hips to L? Try both sizes in the same style. Check the smaller one for pressure at the leg and pulling across the seat. On the larger one, check that the waist stays in place when you sit and stand. Record which measurement to follow on the retail chart for that model.",
         "rows": [
           [
             "Prepare",
@@ -2681,6 +2810,10 @@
       [
         "Can I use US EU underwear size conversion measurements without a sample?",
         "Use a conversion only as a preliminary reference. Compare actual body and garment measurements and review the intended fit on model-specific samples before approving sizes; letter labels alone do not prove equivalence."
+      ],
+      [
+        "Are UK and EU men’s underwear sizes consistent?",
+        "A size letter or a country label alone is insufficient. Ask for the waist range, the units and the definition of each length. A 32-inch waist is about 81.3 cm. Compare that number with the selected model’s waist row before checking the fit and the retail label."
       ]
     ],
     "references": [
@@ -2697,7 +2830,7 @@
         "https://www.ginetex.net/"
       ]
     ],
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-23",
     "relatedManufacturers": [
       "underwear-factory",
       "private-label-underwear-manufacturer"

@@ -1,4 +1,5 @@
 import { modelMentions } from "@/lib/buyer-comparisons";
+import { articleRequests } from "@/lib/buyer-brief";
 import { BuyingChoices } from "@/components/BuyingChoices";
 import { StylePair } from "@/components/BuyerTools";
 import ModelExample from "@/components/ModelExample";
@@ -26,6 +27,9 @@ const relatedBuyingQuestions: Record<string, { id: string; label: string }> = {
   "seamless-vs-no-show-underwear": { id: "seamless-with-cotton-gusset", label: "Check whether seamless underwear can have a cotton gusset" },
   "gusset-construction-womens-underwear-comfort-qc": { id: "cotton-gusset-meaning", label: "Check what a 100% cotton gusset claim covers" },
   "underwear-sampling-lead-time-guide": { id: "sample-lead-time-deadline", label: "Plan sample approvals around a fixed launch date" },
+  "us-eu-underwear-size-labeling-preparation-startup-brands": { id: "body-vs-garment-chart", label: "Check whether your chart describes the wearer or the garment" },
+  "private-label-underwear-moq-guide": { id: "style-color-fabric-moq", label: "Check which order minimum applies" },
+  "underwear-manufacturer-for-startup-brands": { id: "catalogue-vs-original-development", label: "Compare an existing pattern with original development" },
 };
 export function generateStaticParams() {
   return resourceArticles.map((a) => ({ slug: a.slug }));
@@ -138,6 +142,20 @@ export default async function ResourceDetailPage({ params }: Props) {
         </aside>
         <article className="d-article-body">
           <p className="d-article-answer">{a.answer}</p>
+          {slug === "bikini-vs-brazilian-underwear" && (
+            <p>See the <Link href="/products/bikini-panties">three cotton bikini cuts</Link> or compare
+              the <Link href="/products/brazilian-panties">lace-trim and laser-cut Brazilian briefs</Link>.</p>
+          )}
+          {slug === "gusset-construction-womens-underwear-comfort-qc" && (
+            <p><Link href="/products/seamless-underwear">Select a laser-cut brief</Link> or
+              check <Link href="/manufacturers/seamless-underwear-manufacturer">how to specify the gusset for a private label sample</Link>.</p>
+          )}
+          {slug === "us-eu-underwear-size-labeling-preparation-startup-brands" && (
+            <p><a href="#model-size-reference" className="d-text-link">Find your waist and hip row</a></p>
+          )}
+          {slug === "unit-cost-custom-underwear-manufacturing" && (
+            <p><a href="#cost-calculator">Calculate the landed cost</a> or <a href="#section-4">check the 300-piece example</a>.</p>
+          )}
           {relatedBuyingQuestions[slug] && (
             <p><Link className="d-text-link" href={`/buying-questions#${relatedBuyingQuestions[slug].id}`}>
               {relatedBuyingQuestions[slug].label}
@@ -288,7 +306,7 @@ export default async function ResourceDetailPage({ params }: Props) {
               Share your selected styles, target market, planned quantity and
               branding needs.
             </p>
-            <ResourceQuoteLink resourceSlug={a.slug} />
+            <ResourceQuoteLink resourceSlug={a.slug} label={articleRequests.get("/resources/" + slug)?.action} />
           </section>
           <RelatedManufacturers slugs={a.relatedManufacturers} />
         </article>

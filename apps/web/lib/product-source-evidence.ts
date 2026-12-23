@@ -15,6 +15,9 @@ const womensWaistHipRows: SizeRow[] = [
   { size: "XL", waistCm: "83–87", secondaryCm: "106–110" },
 ];
 
+export const dys323ChartNote =
+  "The DYS323 chart lists 96–100 cm for the M hip, but the inch row reads 37.75–38.25 in. The upper values disagree. Confirm the intended range with the factory before converting sizes or printing labels.";
+
 // These are transcriptions of the size-chart images attached to the original
 // manufacturer listings, not approved finished-garment specifications.
 export const productSourceEvidence: Record<string, ProductSourceEvidence> = {
@@ -33,8 +36,7 @@ export const productSourceEvidence: Record<string, ProductSourceEvidence> = {
       "https://diyasiapparel.com/product/laser-cut-brazilian-seamless-panties-oem-one-piece-bonded-gusset-underwear-manufacturer/",
     catalogueNote:
       "Both DIYASI listings describe a 120-piece catalogue minimum with mixed sizes and colors. Confirm the selected colors, logo process and any custom-component minimums in the quotation; the listings do not document a bonded-gusset test result.",
-    sizeChartNote:
-      "The original catalogue chart gives body waist and hip ranges. Use the separate finished garment table above for garment widths and lengths.",
+    sizeChartNote: "The chart gives body ranges. Use the separate finished garment table above for widths and lengths. " + dys323ChartNote,
     secondaryHeader: "Hip (cm)",
     sizeRows: womensWaistHipRows,
   },

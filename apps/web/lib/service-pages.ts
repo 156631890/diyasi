@@ -24,21 +24,21 @@ export type ServicePageContent = {
 };
 export const servicePages: Record<string, ServicePageContent> = {
   "oem-odm": {
-    title: "OEM vs ODM Underwear Manufacturing for Private Labels",
+    title: "White Label and Private Label Underwear, OEM and ODM",
     eyebrow: "Private label & OEM",
-    metaTitle: "OEM vs ODM Underwear Manufacturing for Private Labels",
+    metaTitle: "White Label and Private Label Underwear, OEM and ODM",
     description:
-      "Compare OEM vs ODM underwear manufacturing for your private label. Define design responsibilities, sample approval, component minimums and production terms.",
+      "Choose a stock style, add private labels or develop a new underwear pattern. Compare changes to fit, artwork, minimums and sample approval for OEM and ODM.",
     image: "/media/editorial/cotton-lace-story.png",
     imageAlt: "Cotton, lace and fabric details for collection planning",
-    introTitle: "OEM vs ODM: who supplies the design and what needs approval?",
+    introTitle: "Which underwear manufacturing route fits your brief?",
     intro:
       "Build your underwear collection from a reviewed catalogue style or an agreed development brief. Compare cotton, lace and seamless options, then confirm fit, materials, labels and packaging with our Yiwu team. Most listed styles start from 120 pieces per style; custom fabrics, colours and components may require different minimums. Request a sample review before confirming production.",
     ctaLabel: "Request Samples & a Quote",
     sections: [
       {
         title: "Begin with a real style",
-        body: "Choose from our current cotton, lace and seamless underwear catalogue. Compare the silhouette, composition and source size range before narrowing the sample selection.",
+        body: "For a white label request, start with an existing style and ask which branding changes are possible without altering the cut. For private label, specify the logo, care label, waistband and pack. If the fit also changes, mark which measurements need a new pattern and sample. Agree on the actual work even if two suppliers use these names differently.",
         items: [
           "Define your intended wearer and market.",
           "Shortlist model numbers, sizes and your expected quantity per style.",
@@ -271,20 +271,20 @@ export const servicePages: Record<string, ServicePageContent> = {
       "These links explain the standards. They do not establish that a specific DIYASI product or facility currently holds a certificate. Request current documents and verify their scope.",
   },
   fabrics: {
-    title: "Underwear Fabrics and Finishes: Cotton, Lace, Seamless",
+    title: "Underwear Fabrics for Cotton, Lace and Seamless Styles",
     eyebrow: "Fabrics & finishes",
-    metaTitle: "Underwear Fabrics and Finishes: Cotton, Lace, Seamless",
+    metaTitle: "Underwear Fabrics for Cotton, Lace and Seamless Styles",
     description:
-      "Choose fabrics for finished underwear. Compare cotton-spandex, lace and seamless polyamide styles by body, gusset, fabric weight and leg finish.",
+      "Compare underwear fabrics by blend, weight, lining and edge softness. Request swatches for a finished garment or clarify a fabric-only enquiry.",
     image: "/media/editorial/cotton-lace-story.png",
     imageAlt: "Illustrative cotton, lace and fabric still life",
-    introTitle: "The right fabric starts with the right brief.",
+    introTitle: "How to compare underwear fabric suppliers",
     intro:
-      "Choose a material against the intended fit and use. Composition alone does not tell you the fabric weight, finish, stretch recovery or performance after washing. Check those details on the sample you approve.",
+      "Ask suppliers to send swatches for the body, lining and trim in the same colour and finish. DIYASI’s catalogue covers finished garments. If you need fabric by the roll, confirm whether it can be supplied separately and request usable width, dye-lot minimum and price per metre or kilogram.",
     sections: [
       {
         title: "Cotton, with room to move",
-        body: "Most current cotton styles list 95% cotton and 5% spandex. The cotton-rich body and added stretch appear across bikinis, thongs, high-waisted briefs and boyshorts.",
+        body: "Most cotton styles list 95% cotton and 5% spandex. DYS214 uses a 170 g/m² combed cotton blend. Compare the inside of the finished boyshort with the swatch after washing. If 100% cotton is required, request a separate body specification.",
         items: [
           "Compare rise, leg coverage and waistband construction.",
           "Review shrinkage and colorfastness expectations.",
@@ -304,7 +304,7 @@ export const servicePages: Record<string, ServicePageContent> = {
       },
       {
         title: "A smooth, seamless finish",
-        body: "Current seamless styles list an 80% polyamide / 20% spandex body and a cotton gusset. Some gussets are bonded and others stitched; the two construction routes should be reviewed separately.",
+        body: "DYS323 combines a 160 g/m² body of 80% polyamide and 20% spandex with a bonded cotton gusset. DYS311 has a stitched cotton gusset. Compare the body first, then the join and the leg opening. A smooth swatch can feel different once an edge is attached.",
         items: [
           "Check edge stability after washing.",
           "Compare bonded and stitched gusset attachment.",
@@ -321,6 +321,10 @@ export const servicePages: Record<string, ServicePageContent> = {
           "Match certificate holder, product scope and validity.",
         ],
       },
+    ],
+    faqs: [
+      ["How do I compare seamless underwear fabrics for softness?", "Use two unlabelled swatches of the same colour and wash state. Compare the skin-facing side relaxed and under the same stretch. Then try a finished sample to check the leg edge, gusset and waistband separately. Repeat after the agreed wash."],
+      ["Which details belong in a fabric quote?", "Request the fibre blend, knit structure, fabric weight, finish and colour reference for each component. If buying finished underwear, add the model, sizes, edge treatment and expected quantities. Ask which charges apply to samples and bulk production."],
     ],
     sources: [
       [
