@@ -52,6 +52,30 @@ export default function ManufacturerPageTemplate({page}:{page:ManufacturerPage})
     <BuyingChoices path={path} />
     <div className="d-article-layout"><aside className="d-article-aside"><p className="d-eyebrow">Plan your order</p><nav aria-label="Page contents"><a href="#specifications">Specifications</a><a href="#decision-record">Approval checklist</a><a href="#production">Order workflow</a><a href="#questions">Questions</a></nav><Link className="d-text-link" href={`/contact?from=${encodeURIComponent(path)}#quote-form`}>Discuss your brief</Link></aside>
     <article className="d-article-body"><p className="d-article-answer">{page.intro}</p>
+      {page.slug === "lingerie-supplier" && (
+        <p>
+          For an LS006 reorder, ask for the available quantity by size and color today.
+          Then ask whether the next lot can match the approved lace pattern and shade.
+          If the trim changes, request a swatch before combining the two lots.
+          Compare <Link href="/products/lace-underwear">lace cuts by model</Link> before accepting a substitute.
+        </p>
+      )}
+      {page.slug === "private-label-lingerie" && (
+        <p>
+          LS005 is a thong and LS006 is a Brazilian brief. Even if both use the same label,
+          ask for a photo of its placement inside each sample. Check whether the label sits
+          against lace or the cotton body and whether stitching shows outside. Keep one
+          approval photo per style with the <Link href="/packaging">label and pack specifications</Link>.
+        </p>
+      )}
+      {page.slug === "underwear-factory" && (
+        <p>
+          Choose one lot for the walkthrough. Start with a carton mark and trace the model,
+          color and quantity back to a packing list, an inspection record and the signed sample.
+          Note which records are missing and who will provide them.
+          Use the <Link href="/factory">workshop photos and inspection steps</Link> to plan which stations to visit.
+        </p>
+      )}
       {page.assessmentOnly && <p><strong>Capability requires confirmation.</strong> This page is a procurement assessment, not an offer of a verified production range for this category.</p>}
       {brief && <section id="quote-reference">
         <h2>Order quantities, unit prices and sample costs</h2>

@@ -28,6 +28,15 @@ export default function LocalizedLandingPage({
   const home = ru ? "/ru" : "/es";
   const homeLabel = ru ? "Главная" : "Inicio";
   const buyingGuide = spanishBuyingGuidance[page.path];
+  const earlyGuide = page.path === "/es/fabricante-ropa-interior-china" ||
+    (page.path.startsWith("/es/productos/") && page.englishPath.startsWith("/products/"));
+  const buyingGuidePanel = buyingGuide && <section className="page-section card p-6">
+        <h2 className="card-title-standard">{buyingGuide.title}</h2>
+        <p className="page-reference-body mt-4">{buyingGuide.body}</p>
+        <nav aria-label="Guías de compra relacionadas" className="mt-5 flex flex-wrap gap-5">
+          {buyingGuide.links.map(({ label, href }) => <Link key={href} href={href} className="text-sm underline">{label}</Link>)}
+        </nav>
+      </section>;
   const breadcrumbs =
     page.path === home
       ? [{ name: homeLabel, path: home }]
@@ -102,6 +111,7 @@ export default function LocalizedLandingPage({
         </div>
       </section>
 
+      {earlyGuide && buyingGuidePanel}
       {(page.englishPath === "/" || page.englishPath.startsWith("/products")) && <LocalizedCatalog locale={locale} englishPath={page.englishPath} />}
 
       {(page.englishPath === "/" || page.englishPath === "/low-moq" || page.englishPath === "/factory" || page.englishPath === "/oem-odm" || page.englishPath === "/packaging") && <div className="page-section card p-6"><LocalizedSampleReview locale={locale} models={page.englishPath === "/packaging" ? ["LS006", "DYS201"] : ["DYS201", "DYS323"]} /></div>}
@@ -192,13 +202,7 @@ export default function LocalizedLandingPage({
       ) : null}
 
       {page.englishPath !== "/" && !page.englishPath.startsWith("/products") && <LocalizedCatalog locale={locale} englishPath={page.englishPath} />}
-      {buyingGuide && <section className="page-section card p-6">
-        <h2 className="card-title-standard">{buyingGuide.title}</h2>
-        <p className="page-reference-body mt-4">{buyingGuide.body}</p>
-        <nav aria-label="Guías de compra relacionadas" className="mt-5 flex flex-wrap gap-5">
-          {buyingGuide.links.map(({ label, href }) => <Link key={href} href={href} className="text-sm underline">{label}</Link>)}
-        </nav>
-      </section>}
+      {!earlyGuide && buyingGuidePanel}
       <section className="page-section">
         <h2 className="card-title-standard text-[#1d2521]">
           {ru ? "Частые вопросы" : "Preguntas frecuentes"}

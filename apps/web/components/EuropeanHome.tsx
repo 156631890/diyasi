@@ -43,6 +43,16 @@ export default function EuropeanHome({ locale }: { locale: keyof typeof copy }) 
     <header className="d-article-head"><p className="d-eyebrow">DIYASI · Yiwu</p><h1>{title}</h1><p>{intro}</p></header>
     <section className="d-section d-article-body"><h2>{order}</h2><p>{minimum}</p><p><Link href="/products">{catalog}</Link> · <Link href="/contact#quote-form">{quote}</Link></p>
       <LocalizedSampleReview locale={locale} models={["DYS201", "DYS323"]} />
+      {locale === "fr" && <section>
+        <h2>Pourquoi comparer deux échantillons en taille M ?</h2>
+        <p>À plat, la ceinture du bikini DYS201 mesure 34 cm en M, contre 32 cm pour le modèle brésilien DYS323. Les 2 cm d’écart correspondent à la largeur du vêtement au repos. Pour valider la coupe, essayez les deux modèles et vérifiez le maintien après lavage.</p>
+        <p>Pour un premier devis, indiquez la référence, la taille, le coloris et le lieu de livraison. Demandez le prix de chaque échantillon et le coût du transport. Si vous ajoutez votre logo, vérifiez le <Link href="/fr/manufacturers/private-label-underwear-manufacturer">minimum pour les étiquettes de votre marque</Link>.</p>
+      </section>}
+      {locale === "it" && <section>
+        <h2>Come confrontare due campioni in taglia M</h2>
+        <p>Nella taglia M, la vita misurata in piano è di 34 cm per il bikini DYS201 e di 32 cm per la brasiliana DYS323. La differenza di 2 cm riguarda la larghezza del capo a riposo. Verifica la vestibilità e la tenuta dell’elastico dopo il lavaggio prima di confermare le taglie.</p>
+        <p>Indica modello, taglia, colore e destinazione. Chiedi il prezzo di ciascun campione e le spese di spedizione separatamente. Se prevedi più colori, verifica le <Link href="/it/manufacturers/low-moq-underwear-manufacturer">quantità minime per taglia e colore</Link>.</p>
+      </section>}
       <h2>{services}</h2>{Object.entries(sourcingLocales[locale].pages).map(([slug, [name, description]]) =>
         <section key={slug}><h3><Link href={`/${locale}/manufacturers/${slug}`}>{name}</Link></h3><p>{description}</p></section>
       )}

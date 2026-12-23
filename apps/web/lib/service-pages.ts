@@ -189,14 +189,14 @@ export const servicePages: Record<string, ServicePageContent> = {
         caption: "Dispatch area · carton loading for shipment",
       },
     ],
-    title: "DIYASI Underwear Factory: Stitching and Quality Control",
+    title: "Inside the DIYASI underwear factory in Yiwu",
     eyebrow: "Factory & Quality",
-    metaTitle: "Underwear Factory Quality Control: How to Check Stitching",
+    metaTitle: "Yiwu Underwear Factory Photos & Quality Checks",
     description:
-      "Learn how to check underwear quality, stitching and seam recovery against your sample. Review DIYASI factory photographs and inspection steps. Request current records for your selected style and order.",
+      "See the DIYASI sewing workshop, storage and dispatch areas in Yiwu. Download the audit checklist and request inspection records for your style.",
     image: "/media/home/factory-2.jpg",
     imageAlt: "DIYASI production and manufacturing workspace",
-    introTitle: "How to check underwear quality: stitching, seams and stretch",
+    introTitle: "How to check underwear quality against an approved sample",
     intro:
       "Check underwear stitching on the approved reference and the incoming sample side by side. Turn the garment inside out and look at the side seam, leg opening and gusset separately. Photograph skipped stitches or exposed edges with a ruler beside the seam. The factory photographs show sewing workstations, storage and dispatch. For your underwear order, use an approved sample and written specification to define fabric, construction, dimensions and inspection requirements. Ask for current records for the line and style you choose.",
     sections: [
@@ -244,6 +244,7 @@ export const servicePages: Record<string, ServicePageContent> = {
           "Retain inspection and packing records.",
           "Confirm shipment documents and delivery terms.",
         ],
+        link: ["Define inspection limits and defect categories", "/news/underwear-aql-inspection-defect-checklist"],
       },
       {
         title: "Plan a buyer audit",
@@ -253,7 +254,7 @@ export const servicePages: Record<string, ServicePageContent> = {
           "Review a dated sample approval, material records and inspection checklist for the order.",
           "Verify any certificate by number, holder, site, validity dates and product scope before using it in a claim.",
         ],
-        link: ["Request samples or an audit discussion", "/contact#quote-form"],
+        link: ["Request factory information for your style", "/contact?from=%2Ffactory#quote-form"],
       },
     ],
     sources: [

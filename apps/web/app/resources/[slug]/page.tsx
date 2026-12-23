@@ -143,6 +143,32 @@ export default async function ResourceDetailPage({ params }: Props) {
               {relatedBuyingQuestions[slug].label}
             </Link></p>
           )}
+          {a.slug === "underwear-manufacturer-for-startup-brands" && (
+            <section>
+              <h2>Compare two quotes for the same first order</h2>
+              <p>
+                Suppose you want 120 DYS201 bikinis in four sizes. Ask for a stock
+                quote with the size split attached, then a second quote for a new run
+                with your label. With stocked materials, the production minimum
+                applies to a single size and color per style. Ask which sizes can
+                share the same label order and who keeps any unused labels.
+                Check the <Link href="/guides/underwear-moq-explained">minimums by component</Link>{" "}
+                before comparing unit prices.
+              </p>
+            </section>
+          )}
+          {a.slug === "traceless-vs-seamless-underwear-yoga-brands" && (
+            <section>
+              <h2>What shows through leggings after washing?</h2>
+              <p>
+                Compare the same size under one pair of leggings in the same light.
+                Photograph the leg opening and gusset separately before and after
+                the agreed wash. If a ridge appears, mark its location on the photo.
+                A rolled edge, a lifted bond and a visible stitch need different corrections.
+                Keep the unworn reference with the <Link href="/factory">inspection record</Link>.
+              </p>
+            </section>
+          )}
           {a.slug === "yiwu-underwear-manufacturer" && <p><Link href="/manufacturers">Compare manufacturing and sourcing routes</Link></p>}
           {a.slug === "private-label-underwear-manufacturer" && (
             <p>

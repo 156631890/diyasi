@@ -39,30 +39,34 @@ export default function ContactPage() {
             <span>/</span>
             <span>Contact</span>
           </nav>
-          <p className="d-eyebrow">A shared beginning</p>
-          <h1>Request underwear samples and quote.</h1>
+          <p className="d-eyebrow">DIYASI · Yiwu, China</p>
+          <h1>Request underwear samples and a quote</h1>
           <p>
-            Request underwear samples and quote details with your model numbers,
-            sizes, colors, artwork and packaging brief. Catalogue MOQ is 120
-            pieces per style; sample guidance is 5–7 days after brief review.
+            Send the model number, sample size, destination and quantity by
+            color. For a catalogue sample, allow 5–7 days after we confirm the
+            brief and materials. Ask for courier time and cost separately.
+          </p>
+          <p>
+            <a className="d-text-link" href="#quote-form">Go to the enquiry form</a>
           </p>
         </div>
       </section>
       <section className="d-contact-layout">
         <aside>
-          <p className="d-eyebrow">A conversation with DIYASI</p>
-          <h2>
-            How to prepare
-            <br />
-            <em>underwear quotation brief details.</em>
-          </h2>
+          <p className="d-eyebrow">Order minimums</p>
+          <h2>Can I mix sizes and colors?</h2>
           <p>
-            Bring a style number, a fabric idea or a first sketch. We will
-            review your market, quantity, branding and packaging together.
+            <strong>Ready stock.</strong> Orders start at 100–120 pieces and can
+            mix available sizes and colors. Ask us to confirm the split for each model.
+          </p>
+          <p>
+            <strong>New production with stocked materials.</strong> Allow 100–120
+            pieces per style in one size and one color. We check custom designs,
+            labels and packaging separately.
           </p>
           <dl className="d-contact-facts">
             <div>
-              <dt>Email the atelier</dt>
+              <dt>Email our team</dt>
               <dd>
                 <a href={"mailto:" + companyInfo.emailPrimary}>
                   {companyInfo.emailPrimary}
@@ -95,12 +99,14 @@ export default function ContactPage() {
             View location
           </a>
           <div className="d-source-links">
-            <h3>Before you begin</h3>
+            <h3>Example stock request</h3>
             <p>
-              Most listed catalogue styles start at 120 pieces, subject to
-              confirmation. Custom fabrics, colors, labels and packaging have
-              their own requirements.
+              “Can you supply 120 pieces of DYS201 in one color, with 24 S, 36 M,
+              36 L and 24 XL? Please quote one size M sample and delivery separately.”
+              Replace the example with your own split. Availability needs confirmation.
             </p>
+            <Link href="/news/underwear-size-range-catalogue-study">Check size ranges by model</Link>
+            <Link href="/resources/accurate-underwear-yoga-wear-manufacturing-quote">Prepare an itemized quote request</Link>
             <Link href="/resources/private-label-underwear-moq-guide">
               Underwear MOQ explained
             </Link>
