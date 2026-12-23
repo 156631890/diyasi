@@ -32,6 +32,8 @@ const buyingQuestionsEntry: IndexableContentEntry = {
 const staticPageDates: Readonly<Record<string, string>> = {
   "/": "2026-12-07",
   "/products": "2026-11-15",
+  "/products/bikini-panties": "2026-12-23",
+  "/products/brazilian-panties": "2026-12-23",
   "/products/seamless-underwear": "2026-12-02",
   "/oem-odm": "2026-12-07",
   "/resources": "2026-10-31",

@@ -1,3 +1,4 @@
+import retiredStyles from "@/data/retired-styles.json";
 import styles from "@/data/selection-styles.json";
 
 export function stockStyles(from: string) {
@@ -51,6 +52,12 @@ export function resolveBrief(search: Pick<URLSearchParams, "get">): BuyerBrief |
     if (/^\/(news|resources|products|manufacturers)\/[a-z0-9-]+$/.test(from) || from === "/fabrics")
       return { topic: "Sample shortlist", notes: "Please confirm sample availability, cost and lead time for each selected model." };
     return;
+  }
+  if (productId && search.get("source") === "product" && Object.prototype.hasOwnProperty.call(retiredStyles, productId)) {
+    return {
+      topic: "Alternative style request",
+      notes: `My previous reference is ${productId}. Please suggest a current alternative and confirm the fit, fabric, minimum order and sample availability.`
+    };
   }
   if (from === costPath) {
     const units = search.get("units") || "";

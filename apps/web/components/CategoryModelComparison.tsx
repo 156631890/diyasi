@@ -3,6 +3,8 @@ import { catalogProducts } from "@/lib/catalog-source";
 import { localizedFabric, localizedProductName, type CatalogLocale } from "@/lib/catalog-locales";
 const examples:Record<string,string[]>={
  "womens-panties":["DYS201","LS006","DYS323","DYS214"],
+ "bikini-panties":["DYS201","DYS202","DYS206"],
+ "brazilian-panties":["LS006","DYS306","DYS323","DYS311"],
  "cotton-underwear":["DYS201","DYS219","DYS224"],
  "cotton-thongs":["DYS224","DYS230","DYS204"],
  "lace-underwear":["LS005","LS005-142","LS006"],
