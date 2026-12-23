@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { compareLegOpening, type LegWidths } from "@/lib/leg-opening";
 import ProcurementWorksheet, { type Worksheet } from "./ProcurementWorksheet";
+import { useHydrated } from "./useHydrated";
 import styles from "./LegOpeningCheck.module.css";
 
 const fields = [
@@ -12,6 +13,7 @@ const fields = [
 ] as const;
 
 export default function LegOpeningCheck({ sheet }: { sheet: Worksheet }) {
+  const hydrated = useHydrated();
   const [widths, setWidths] = useState<LegWidths>({ relaxed: "", extended: "", rested: "" });
   const result = compareLegOpening(widths);
   const ready = result.extension !== undefined;
@@ -22,7 +24,7 @@ export default function LegOpeningCheck({ sheet }: { sheet: Worksheet }) {
   }
   return (
     <ProcurementWorksheet sheet={sheet} extraRows={rows}>
-      <fieldset id="boyshort-stretch" className={styles.check}>
+      <fieldset id="boyshort-stretch" disabled={!hydrated} aria-busy={!hydrated} className={styles.check}>
         <legend>Leg opening stretch calculator</legend>
         <p>Enter flat widths in cm at the same two marks. Use the same pull and rest time for each sample.</p>
         <div className={styles.inputs}>

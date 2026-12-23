@@ -3,6 +3,7 @@ import manifest from "@/data/public-manifest.json";
 import { getPublicProduct } from "@/lib/public-routing";
 import { modelCode, sizes, stockExample, summarizeStock, type BuyerBrief } from "@/lib/buyer-brief";
 import StockGrid from "./StockGrid";
+import { useHydrated } from "./useHydrated";
 import Link from "next/link";
 
 import { FormEvent, useEffect, useRef, useState } from "react";
@@ -70,6 +71,7 @@ export default function QuoteFlow({
   initialRoute,
   includeSamples = false,
 }: QuoteFlowProps) {
+  const ready = useHydrated();
   const [model, setModel] = useState(editableProductId ?? "");
   const picked = getPublicProduct(model);
   const product = editableProductId === undefined ? originalProduct : picked ? modelCode(picked.id) + " · " + picked.title : undefined;
@@ -257,7 +259,7 @@ export default function QuoteFlow({
       </fieldset>}
       {stage === 2 && stock && <p className="whitespace-pre-line text-sm">{stock.text}{"\n"}Total · {quantity} pieces</p>}
       {stage === 1 ? (
-        <div className="grid gap-4 md:grid-cols-2">
+        <fieldset disabled={!ready} aria-busy={!ready} className="grid min-w-0 gap-4 md:grid-cols-2">
           {editableProductId !== undefined && <label className="grid gap-2 text-sm font-semibold md:col-span-2">
             Catalogue reference (optional)
             <select className="input" value={model} onChange={event => setModel(event.target.value)}>
@@ -337,7 +339,7 @@ export default function QuoteFlow({
               onChange={(event) => update("market", event.target.value)}
             />
           </label>
-        </div>
+        </fieldset>
       ) : (
         <div className="grid gap-4 md:grid-cols-2">
           <label className="grid gap-2 text-sm font-semibold text-[#1d2521]">
@@ -448,7 +450,7 @@ export default function QuoteFlow({
         <button
           className="btn btn-primary disabled:cursor-not-allowed disabled:opacity-60"
           type="submit"
-          disabled={status === "submitting" || status === "submitted" || (stock !== null && !stock.total)}
+          disabled={!ready || status === "submitting" || status === "submitted" || (stock !== null && !stock.total)}
         >
           {stage === 1
             ? "Continue"
