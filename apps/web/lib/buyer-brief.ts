@@ -74,6 +74,53 @@ enquiryTemplates.set("/resources/underwear-manufacturer-for-startup-brands", fir
 enquiryTemplates.set("/guides/starting-an-underwear-brand", firstOrder);
 enquiryTemplates.set("/guides", firstOrder);
 
+// Displayed in the article and used only for an editable enquiry, never a selection.
+export const articleRequests = new Map<string, BuyerBrief & { action: string }>([
+  ["/news/womens-boyshorts-vs-long-leg-underwear", {
+    topic: "Boyshort fit check", action: "Request boyshort fit samples",
+    notes: "Can I compare a boyshort and a long-leg sample for the same wearer? Please send the body size charts and the finished rise, inseam and relaxed leg opening by model. Include the sample fee and timing."
+  }],
+  ["/news/womens-boxer-vs-boyshort-underwear-names", {
+    topic: "Women’s boxer sizing", action: "Request matching sample sizes",
+    notes: "Please compare the waist and hip ranges of the women’s boxer and boyshort. Which sizes would fit the same wearer? Please include the waistband depth and leg opening on each sample."
+  }],
+  ["/news/trunks-vs-boxer-briefs-sourcing-notes", {
+    topic: "Men’s inseam comparison", action: "Request matching inseam measurements",
+    notes: "Please mark the length and inseam endpoints on the M006 and M007 charts. Can you quote samples in comparable waist sizes and confirm the leg openings and front rise?"
+  }],
+  ["/news/100-cotton-vs-cotton-spandex-underwear-labels", {
+    topic: "Cotton fabric sample", action: "Request a fabric and label check",
+    notes: "Please confirm the body, gusset and trim fibre percentages separately and send the care label proof. Which cotton fabric samples can I compare for fit and dimensional change after washing?"
+  }],
+  ["/resources/gusset-construction-womens-underwear-comfort-qc", {
+    topic: "Cotton gusset comparison", action: "Request inside photos and samples",
+    notes: "Please show the inside of the bonded and stitched cotton gussets, confirm the lining composition and indicate which edges should be attached. Can I compare both joins on the same cut?"
+  }],
+  ["/resources/bikini-vs-brazilian-underwear", {
+    topic: "Bikini and Brazilian fit", action: "Request a back coverage comparison",
+    notes: "Please send front and back views of a bikini and Brazilian brief for the same wearer size. Include the flat hip width, rise, leg opening and rear panel measurements with a quote for each sample."
+  }],
+  ["/resources/us-eu-underwear-size-labeling-preparation-startup-brands", {
+    topic: "Size chart confirmation", action: "Request size and label confirmation",
+    notes: "Please confirm the body size ranges in centimetres and inches, and send a separate finished garment chart with measuring points and tolerances. Which samples can I check before printing the size label?"
+  }],
+  ["/resources/underwear-sampling-lead-time-guide", {
+    topic: "Sample schedule", action: "Request a sample schedule",
+    notes: "Please confirm the brief and materials you need to start, expected sample dispatch date, courier time, charges and time allowed for a revision."
+  }],
+  ["/resources/private-label-underwear-moq-guide", {
+    topic: "Minimum order breakdown", action: "Check my minimum order",
+    notes: "Can you separate stock availability from a new production run? Please list the minimum by style, colour and size, plus any separate minimums for elastic, labels and packaging."
+  }],
+  ["/resources/seamless-vs-no-show-underwear", {
+    topic: "Leg edge and visibility", action: "Request edge and lining samples",
+    notes: "Please identify the leg finish and gusset attachment on the proposed samples. Can I compare the edges before and after washing under the intended outer garment?"
+  }],
+]);
+for (const [path, { topic, notes }] of articleRequests) {
+  enquiryTemplates.set(path, { topic, notes });
+}
+
 // Only known entry points can seed the form. Never copy arbitrary URL text into an inquiry.
 export function resolveBrief(search: Pick<URLSearchParams, "get">): BuyerBrief | undefined {
   const from = search.get("from") || "/resources/" + (search.get("resource") || "");

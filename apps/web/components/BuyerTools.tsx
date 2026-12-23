@@ -29,15 +29,15 @@ export function StylePair({ kind }: { kind: "gusset" | "cut" | "catalogue" | "de
   const cut = kind === "cut";
   const models: Model[] = cut ? ["DYS201", "LS006"] : ["DYS323", "DYS314"];
   const heading = {
-    gusset: "Bonded or stitched?",
-    cut: "Compare the back coverage",
+    gusset: "Can seamless underwear keep a cotton gusset?",
+    cut: "Which cut covers more of the back?",
     catalogue: "Choose by gusset finish and cut",
     development: "Specify the join on your sample",
   }[kind];
   return <section className={s.panel} aria-label={heading}>
     <h2>{heading}</h2>
-    <p>{cut ? "Both styles use a 95% cotton, 5% spandex body. Compare the rear panel and the leg edge on samples in the same size."
-      : kind === "gusset" ? "Both seamless styles have a 100% cotton gusset."
+    <p>{cut ? "Start with the bikini for more coverage or the Brazilian for a higher curve across the seat. Both examples have a 95% cotton, 5% spandex body."
+      : kind === "gusset" ? "Yes. Both styles pair laser-cut leg edges with a 100% cotton lining. Compare the join where the lining meets the body."
       : kind === "catalogue" ? "Both have laser-cut edges and a 100% cotton gusset. Choose a style for its size chart. For a circular-knit brief, request a separate capability check in the sample form."
       : "Ask for the same base pattern in both finishes to isolate the effect of the join. Record edge lift, puckering and measurements after washing."}</p>
     <div className={s.pair}>
@@ -50,6 +50,8 @@ export function StylePair({ kind }: { kind: "gusset" | "cut" | "catalogue" | "de
       <PairButton className={s.button} ids={models.map(model => product(model).slug)} />
       {kind === "catalogue" && <Link className={s.link} href={seamlessPath}>Develop an OEM style</Link>}
       {cut && <Link className={s.link} href={url("DYS323")}>See the polyamide Brazilian · DYS323</Link>}
+      {cut && <a className={s.link} href="#section-6">Compare size M measurements</a>}
+      {kind === "gusset" && <a className={s.link} href="#section-3">Compare two low-rise Brazilian styles</a>}
       {kind === "development" && <>
         <a className={s.link} href={wash} download>Wash check sheet (CSV)</a>
         <Link className={s.link} href={"/contact?from=" + encodeURIComponent(seamlessPath) + "#quote-form"}>Specify a join or label change</Link>

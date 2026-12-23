@@ -1,4 +1,5 @@
 import { modelMentions } from "@/lib/buyer-comparisons";
+import { articleRequests } from "@/lib/buyer-brief";
 import { BuyingChoices } from "@/components/BuyingChoices";
 import ModelExample from "@/components/ModelExample";
 import ArticleSourcingLink from "@/components/ArticleSourcingLink";
@@ -13,6 +14,7 @@ import ProductCard from "@/components/ProductCard";
 import NewsCard from "@/components/NewsCard";
 import ContentFaq from "@/components/ContentFaq";
 import ProcurementWorksheet from "@/components/ProcurementWorksheet";
+import LegOpeningCheck from "@/components/LegOpeningCheck";
 import { newsWorksheets } from "@/lib/procurement-worksheets";
 import { collectionKeywordGuides, keywordLink, uniqueKeywordLinks } from "@/lib/keyword-content";
 import { catalogProducts } from "@/lib/catalog-source";
@@ -41,6 +43,7 @@ export default async function NewsDetailPage({ params }: Props) {
   const article = findNewsArticle((await params).slug);
   if (!article) notFound();
   const path = `/news/${article.slug}`;
+  const request = articleRequests.get(path);
   const related = article.models.map((model) => catalogProducts.find((product) => product.model_number === model)!);
   const sources = related.flatMap((product) => product.source_urls.map((url) => ({ label: `${product.model_number} original product specification`, url })));
   const reading = uniqueKeywordLinks([
@@ -96,7 +99,8 @@ export default async function NewsDetailPage({ params }: Props) {
           {article.slug === "womens-boyshorts-vs-long-leg-underwear" && (
             <p><Link href="/buying-questions#boyshort-stretch-fit" className="d-text-link">
               Compare boyshort stretch and fit on samples
-            </Link>{" · "}<a href="#boyshort-fit-record" className="d-text-link">Fill in the sample fit sheet</a></p>
+            </Link>{" · "}<a href="#boyshort-stretch" className="d-text-link">Calculate leg stretch</a>{" · "}
+              <a href="#boyshort-fit-record" className="d-text-link">Fill in the sample fit sheet</a></p>
           )}
           {article.slug === "underwear-size-range-catalogue-study" && (
             <section>
@@ -134,7 +138,9 @@ export default async function NewsDetailPage({ params }: Props) {
             <h2>Download the data</h2>
             {article.downloads.map(({ label, href }) => <a key={href} href={href} download>{label}</a>)}
           </section>}
-          {newsWorksheets[article.slug] && <ProcurementWorksheet sheet={newsWorksheets[article.slug]} />}
+          {article.slug === "womens-boyshorts-vs-long-leg-underwear"
+            ? <LegOpeningCheck sheet={newsWorksheets[article.slug]} />
+            : newsWorksheets[article.slug] && <ProcurementWorksheet sheet={newsWorksheets[article.slug]} />}
           <section className="d-reading">
             <h2>Put your research to work</h2>
             {reading.map(({ label, href }) => <Link key={href} className="d-text-link" href={href}>{label}</Link>)}
@@ -152,7 +158,9 @@ export default async function NewsDetailPage({ params }: Props) {
           <section className="d-service-cta">
             <h2>A starting point for your collection.</h2>
             <p>Share your selected model numbers, intended market and sample requirements with the DIYASI team.</p>
-            {article.slug === "underwear-size-range-catalogue-study"
+            {request
+              ? <Link href={`/contact?from=${encodeURIComponent(path)}#quote-form`} className="d-button">{request.action}</Link>
+              : article.slug === "underwear-size-range-catalogue-study"
               ? <Link href="/contact?from=%2Fnews%2Funderwear-size-range-catalogue-study#quote-form" className="d-button">Request measurements by size</Link>
               : <Link href="/contact" className="d-button">Discuss your collection</Link>}
           </section>

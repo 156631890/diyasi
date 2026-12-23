@@ -67,8 +67,8 @@ export function FirstOrder({ path }: { path: string }) {
   const moq = path === "/guides/underwear-moq-explained";
   if (!startup && !moq && path !== "/guides/underwear-manufacturing-cost") return null;
   return <section className={s.panel}>
-    <h2>{startup ? "Plan your first 120 pieces" : moq ? "Can you mix colours and sizes?" : "What should a first run cost per sellable piece?"}</h2>
-    <p>{startup ? "A first stock request for DYS201 could use three colours with 40 pieces each. Edit the split, check availability and compare the landed cost before fixing your retail price."
+    <h2>{startup ? "How do I start an underwear brand with one style?" : moq ? "Can you mix colours and sizes?" : "What should a first run cost per sellable piece?"}</h2>
+    <p>{startup ? "Choose one cut for one customer, test the fit and price the packed garment before ordering. For example, request 120 DYS201 bikinis in three stock colours of 40. Check availability and compare the landed cost with a second quote for a branded run."
       : moq ? "A proposed 120-piece split across three colours works only if finished stock is available. For new production, confirm the minimum per style, colour and size. Labels and packaging can have separate minimums."
       : "Spread development and freight across the units you expect to sell. For a 120-piece order with six units set aside for samples, enter 120 purchased and 114 sellable. Use your own supplier prices."}</p>
     {startup && <div className={s.routes}>
@@ -80,6 +80,7 @@ export function FirstOrder({ path }: { path: string }) {
       <Link prefetch={false} className={s.button} href={stockLink(path)}>Edit a DYS201 stock request</Link>
       <Link className={s.link} href={costPath + "#cost-calculator"}>Calculate landed cost</Link>
       <Link className={s.link} href={labelPath}>Check custom label minimums</Link>
+      {startup && <Link className={s.link} href="/resources/underwear-manufacturer-for-startup-brands#section-4">Use the first order quote template</Link>}
     </div>
   </section>;
 }

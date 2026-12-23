@@ -1,4 +1,5 @@
 import { moqRoutes } from "@/lib/moq-routes";
+import { buyerAnswers } from "@/lib/buyer-answers";
 import { SITE_DESCRIPTION, SITE_NAME, absoluteUrl } from "@/lib/seo";
 import { companyInfo } from "@/lib/site-info";
 import { catalogProducts, catalogUpdatedAt } from "@/lib/catalog-source";
@@ -23,6 +24,9 @@ export async function GET() {
       catalogUpdatedAt +
       ". Photographs are original manufacturer product images. Editorial fabric still lifes are illustrative.",
     "Final composition, size/color availability, customization, quantities, pricing and delivery are confirmed in writing for each order.",
+    "",
+    "## Fit and sourcing questions",
+    ...buyerAnswers.map(item => `- [${item.label}](${absoluteUrl(item.href)}) ${item.answer}`),
     "",
     "## Main pages",
     ...[

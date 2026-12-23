@@ -4,11 +4,11 @@ export const collections = [
   {
     slug: "womens-panties",
     title: "Wholesale Women's Panties",
-    seoTitle: "Wholesale Women's Panties | Cotton, Lace & Seamless",
+    seoTitle: "Wholesale Women’s Panties in Cotton, Lace and Seamless Cuts",
     short: "For her",
     eyebrow: "Everyday, considered",
     description:
-      "Compare 29 wholesale women's panties in cotton, lace and seamless styles. Edit a 120-piece size and colour mix per style, check stock and request samples.",
+      "Compare 29 women’s styles from a Yiwu panties manufacturer. Plan a 120-piece wholesale mix for one style and check sizes, colours and samples.",
     imageModel: "LS006",
   },
   {
@@ -34,7 +34,7 @@ export const collections = [
   {
     slug: "cotton-underwear",
     title: "Wholesale Cotton Underwear",
-    seoTitle: "Wholesale Cotton Underwear | Briefs, Bikinis & Thongs",
+    seoTitle: "Wholesale Cotton Underwear, Boyshorts and Briefs",
     short: "Cotton",
     eyebrow: "Soft by nature",
     description:
@@ -54,7 +54,7 @@ export const collections = [
   {
     slug: "lace-underwear",
     title: "Wholesale Lace Panties & Thongs",
-    seoTitle: "Wholesale Lace Panties & Thongs | Cotton-Lace Styles",
+    seoTitle: "Wholesale Lace Panties and Cotton Briefs with Lace Trim",
     short: "Lace",
     eyebrow: "The delicate details",
     description:
@@ -63,22 +63,22 @@ export const collections = [
   },
   {
     slug: "seamless-underwear",
-    title: "Wholesale Seamless Underwear: Laser-Cut Styles",
-    seoTitle: "Wholesale Seamless Panties | Compare Laser-Cut Styles",
+    title: "Wholesale Seamless Underwear",
+    seoTitle: "Wholesale Seamless Underwear with Laser-Cut Edges",
     short: "Seamless",
     eyebrow: "Less is lovely",
     description:
-      "Compare laser-cut Brazilian briefs, high-waist briefs and thongs for wholesale. Choose bonded or sewn cotton gussets and request samples by model.",
+      "Compare laser-cut underwear with bonded or stitched cotton gussets. Choose a Brazilian, full brief or thong for a wholesale or private label sample.",
     imageModel: "DYS323",
   },
   {
     slug: "thongs",
     title: "Wholesale Thongs: Cotton, Lace & Seamless",
-    seoTitle: "Wholesale Thongs | Cotton, Lace & Seamless Styles",
+    seoTitle: "Wholesale Thongs in Cotton, Lace and Seamless Styles",
     short: "Thongs & tangas",
     eyebrow: "Find your shape",
     description:
-      "Compare wholesale thongs in cotton, lace and laser-cut fabrics by rear panel width and edge finish. Compare rise, back width and gusset placement before sample approval.",
+      "Compare wholesale thongs by back width, rise and gusset. Choose a high-waist cotton style, lace trim or a laser-cut edge and request a sample.",
     imageModel: "DYS224",
   },
   {
@@ -94,21 +94,21 @@ export const collections = [
   {
     slug: "mens-underwear",
     title: "Wholesale Men's Underwear",
-    seoTitle: "Wholesale Men's Underwear | Briefs & Boxer Briefs",
+    seoTitle: "Wholesale Men’s Underwear, Trunks and Boxer Briefs",
     short: "For him",
     eyebrow: "Made for the everyday",
     description:
-      "Source wholesale men's underwear across 16 briefs, trunks and boxer briefs. Check pouch fabric and inseam, then plan a 120-piece size mix by style.",
+      "Compare 16 men’s styles for wholesale. Choose briefs, trunks or fitted boxer briefs, check pouch fabric and request stock by size for one model.",
     imageModel: "M001",
   },
   {
     slug: "mens-boxer-briefs",
     title: "Wholesale Men's Boxer Briefs",
-    seoTitle: "Wholesale Men's Boxer Briefs | Plain & Printed Styles",
+    seoTitle: "Wholesale Men’s Boxer Briefs in Plain and Printed Styles",
     short: "Boxer briefs",
     eyebrow: "Longer leg, considered fit",
     description:
-      "Compare five wholesale men's boxer briefs by cut, print and pouch fabric. Pick a style and edit a 120-piece size mix for a stock check and quote.",
+      "Compare five men’s boxer brief styles by inseam, waistband and print. Edit a 120-piece size mix for a stock check or request custom waistband details.",
     imageModel: "M005",
   },
 ] as const;

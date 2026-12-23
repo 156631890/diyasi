@@ -1,8 +1,8 @@
 [
   {
     "slug": "100-cotton-vs-cotton-spandex-underwear-labels",
-    "title": "100% Cotton vs Cotton-Spandex Underwear: Read the Label",
-    "description": "Is 95% cotton underwear the same as 100% cotton? Compare the body, gusset and trim on three styles and see what to ask for on the sample label.",
+    "title": "100% Cotton vs Cotton Spandex Underwear for Daily Wear",
+    "description": "How does 95% cotton and 5% spandex compare with pure cotton? Check stretch, wash recovery and the lining before choosing a fabric or approving a label.",
     "category": "Cotton buying trends",
     "coverModel": "DYS201",
     "coverAlt": "DIYASI DYS201 low-rise cotton-spandex bikini brief from the current catalogue",
@@ -12,7 +12,7 @@
       "DYS202",
       "DYS223"
     ],
-    "intro": "Searches for 100% cotton underwear show why a fibre percentage belongs near the top of a buyer's product brief. The phrase has a precise meaning; it cannot be applied to a 95% cotton and 5% spandex body just because cotton is the main fibre. DIYASI's DYS201, DYS202 and DYS223 are cotton-spandex catalogue styles. They can anchor an everyday-cotton range, while a brand seeking an all-cotton garment needs a separately verified material and sample.",
+    "intro": "A 95% cotton, 5% spandex body is a cotton blend. Choose it when you want a cotton-rich fabric with added stretch. If you need a pure cotton body, ask for a separate 100% cotton specification. Check the lining, trim and elastic on their own lines.",
     "sections": [
       {
         "title": "Start with the fabric bill, not the category name",
@@ -49,10 +49,11 @@
         ]
       },
       {
-        "title": "Compare the intended use on real samples",
+        "title": "How to compare cotton and cotton spandex after washing",
         "paragraphs": [
           "An all-cotton fabric and a cotton-spandex fabric may feel or recover differently, but performance depends on knit, weight, finish and construction as well as fibre content. Set a fit and care review for the selected silhouette. Compare finished measurements before and after the agreed care method rather than declaring one blend universally better.",
-          "DYS201 is a low-rise bikini, DYS202 a regular-rise bikini and DYS223 a regular-rise brief. Those differences also affect the wearing result. Keep the fabric comparison on the same pattern where possible, or record the pattern difference so it is not mistaken for a fibre effect."
+          "DYS201 is a low-rise bikini, DYS202 a regular-rise bikini and DYS223 a regular-rise brief. Those differences also affect the wearing result. Keep the fabric comparison on the same pattern where possible, or record the pattern difference so it is not mistaken for a fibre effect.",
+          "Lay both garments flat and mark the same two points on a hip panel. Record the width before washing and after drying as directed. A panel that goes from 40 cm to 39 cm has shortened by 2.5% across that width. This is an example of dimensional change. To check recovery, stretch the dry garment under an agreed load and measure again after rest."
         ]
       },
       {
@@ -87,14 +88,26 @@
       {
         "label": "Ask about a verified fabric",
         "href": "/contact"
+      },
+      {
+        "label": "Compare cotton lining with a cotton body",
+        "href": "/news/cotton-gusset-vs-cotton-underwear-components"
+      },
+      {
+        "label": "Check shrinkage separately from recovery",
+        "href": "/news/underwear-wash-test-shrinkage-recovery-checklist"
       }
     ],
     "publishedAt": "2026-09-27T08:34:53+08:00",
-    "updatedAt": "2026-10-07",
+    "updatedAt": "2026-12-23",
     "faq": [
       [
         "Can a 95/5 blend be described as 100% cotton?",
         "No. The listed 95% cotton / 5% spandex body is a cotton-spandex blend. Describe the actual component composition and confirm the final label for the order."
+      ],
+      [
+        "Is elastane the same as spandex in a 95/5 blend?",
+        "Spandex and elastane are names for the stretch fibre. Check that the other 95% is identified as cotton. An unspecified “cotton blend” could contain other fibres. Verify the required fibre names for the market where you will sell the garment."
       ]
     ],
     "relatedManufacturers": [
@@ -215,8 +228,8 @@
   },
   {
     "slug": "cotton-gusset-vs-cotton-underwear-components",
-    "title": "Cotton Gusset vs Cotton Underwear: Read the Parts",
-    "description": "A cotton gusset describes the lining. Compare a polyamide brief with a cotton lining and a cotton-rich boyshort with a blended gusset, component by component.",
+    "title": "What Does a Cotton Gusset Mean on an Underwear Label?",
+    "description": "A cotton gusset is the crotch lining. Compare a 100% cotton lining with a 95/5 blend and see which parts of a brief each fabric claim covers.",
     "category": "Material clarity",
     "coverModel": "DYS323",
     "coverAlt": "DIYASI DYS323 seamless brief with a polyamide-spandex body and cotton gusset",
@@ -226,7 +239,7 @@
       "DYS311",
       "DYS201"
     ],
-    "intro": "A shopper may search for cotton underwear and then find a seamless style described as having a cotton gusset. Those statements answer different questions. DIYASI's DYS323 and DYS311 list polyamide-spandex bodies with cotton gussets; DYS201 lists a cotton-spandex fabric. Buyers should keep body and lining specifications separate when building a product page, a packaging claim and a sample brief. The distinction helps shoppers choose accurately without suggesting that a cotton-lined seamless brief is an all-cotton garment.",
+    "intro": "A cotton gusset is a cotton-containing panel inside the crotch of underwear. If the label says “100% cotton gusset”, that percentage describes the lining. The rest of the brief can be made from a different fabric, including a polyamide blend.",
     "sections": [
       {
         "title": "Draw a simple component map",
@@ -301,14 +314,22 @@
       {
         "label": "Request component details",
         "href": "/contact"
+      },
+      {
+        "label": "Read the DYS214 boyshort composition",
+        "href": "/products/everyday-cotton-boyshort-dys214"
       }
     ],
     "publishedAt": "2026-09-27T08:34:53+08:00",
-    "updatedAt": "2026-10-07",
+    "updatedAt": "2026-12-23",
     "faq": [
       [
         "Does a cotton gusset make the whole garment cotton?",
         "No. A gusset is one component. Confirm and describe the body, gusset and other relevant components separately."
+      ],
+      [
+        "How can I tell if the crotch lining is pure cotton?",
+        "Look for a percentage next to “gusset”, “liner” or “crotch lining”. DYS323 lists 100% cotton for that panel. DYS214 lists 95% cotton and 5% spandex for its gusset. If you only see a body percentage, ask for the lining specification before making a claim."
       ]
     ],
     "relatedManufacturers": [
@@ -662,8 +683,8 @@
   },
   {
     "slug": "womens-boxer-vs-boyshort-underwear-names",
-    "title": "Women's Boxer vs Boyshort Underwear: Name the Fit",
-    "description": "Compare women's boxers and boyshorts by side seam, rise and leg coverage. See the size M measurements for DYS214 and request a matching DYS215 sample.",
+    "title": "Women’s Boxers vs Boyshorts by Cut, Coverage and Size",
+    "description": "Compare a fitted women’s boxer with a boyshort and a brief. See how one wearer can take a medium in one style and a large in another.",
     "category": "Fit and silhouettes",
     "coverModel": "DYS215",
     "coverAlt": "DIYASI DYS215 wide-waistband cotton boxer as a real women's underwear style",
@@ -673,7 +694,7 @@
       "DYS214",
       "DYS210"
     ],
-    "intro": "Boyshort and women's boxer are familiar search terms, but brands do not always use them for the same leg length or coverage. That makes the actual product more important than a category name. DIYASI lists DYS215 as a wide-waistband cotton boxer, DYS214 as an everyday cotton boyshort and DYS210 as a long-leg high-waist brief. These three references let a buyer build a clear range only after measuring rise, inseam, leg opening and rear coverage on the selected sizes.",
+    "intro": "Women’s boxers can be loose shorts or fitted underwear. A boyshort usually has a close fit and a short leg that crosses the upper thigh. A brief curves around the leg instead. Check the opening and side view when a shop uses “boxer” and “boyshort” for similar cuts.",
     "sections": [
       {
         "title": "Describe the silhouette in measurements and views",
@@ -743,6 +764,45 @@
           "Can one product appear under both search filters? Only if the retailer's filter definitions remain clear and the product details prevent confusion.",
           "What should a sample brief include? List intended rise, leg length, coverage, body fit, sizes and the catalogue model used as a reference."
         ]
+      },
+      {
+        "title": "Why a medium boyshort can fit like a large boxer",
+        "paragraphs": [
+          "Consider a wearer with a 79 cm waist and a 105 cm hip. Both measurements fall inside the M row of DYS214 and the L row of DYS215. Order by the waist and hip ranges first. Compare the waistband depth, flat leg opening and seated coverage on those two samples.",
+          "If a buyer wants a hipster instead, check whether the sample has a curved leg opening with wider sides or a short, straight thigh panel. Send a side photo with the desired hem marked."
+        ],
+        "rows": [
+          [
+            "Sample size",
+            "Waist",
+            "Hip"
+          ],
+          [
+            "DYS214 boyshort M",
+            "74.9–80 cm",
+            "101.6–106.7 cm"
+          ],
+          [
+            "DYS215 boxer M",
+            "72.3–77.4 cm",
+            "97.7–102.8 cm"
+          ],
+          [
+            "DYS215 boxer L",
+            "78.7–83.8 cm",
+            "104.1–109.2 cm"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "DYS214 original size chart",
+            "href": "/media/catalog/4e1ccc90187800e36ac9.jpg"
+          },
+          {
+            "label": "DYS215 original size chart",
+            "href": "/media/catalog/8b38d9242dc779208b55.jpg"
+          }
+        ]
       }
     ],
     "reading": [
@@ -764,7 +824,7 @@
       }
     ],
     "publishedAt": "2026-09-27T08:34:53+08:00",
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-23",
     "faq": [
       [
         "How do I distinguish women’s boxers and boyshorts?",
@@ -2310,8 +2370,8 @@
   },
   {
     "slug": "thong-vs-g-string-t-string-underwear-buyers",
-    "title": "G String vs Thong: Coverage, Fit and T-String Differences",
-    "description": "Compare a G-string, thong and T-string by rear panel, strap width and gusset placement. Use the same sample size to check the differences before ordering.",
+    "title": "G-String vs T-String vs Thong Back Coverage",
+    "description": "A G-string usually has a narrow back. A T-back describes the strap junction. Compare three underwear cuts by rear width, rise and waistband shape.",
     "category": "Buying notes",
     "coverModel": "DYS230",
     "coverAlt": "Mint green DIYASI DYS230 T-string with a narrow front panel and slim side straps",
@@ -2321,7 +2381,7 @@
       "DYS204",
       "DYS224"
     ],
-    "intro": "Compare a G-string, thong and T-string by rear panel, strap width and gusset placement. A G-string usually has a very narrow, string-like back, while a thong generally has a wider strip of fabric at the back. Both provide limited rear coverage, and neither name determines the rise or fabric. T-string describes another narrow-strap arrangement, but suppliers do not use these labels consistently. DIYASI lists DYS224 as a thong, DYS204 as a G-string and DYS230 as a low-rise T-string. Compare their front and back photographs, the actual panel width and the sample fit instead of treating a name as a fixed pattern.",
+    "intro": "A thong usually has a narrow strip of fabric at the back. A G-string uses a finer strap. A T-back describes how a vertical rear strap meets the waistband. Brands also use T-string for variations on that shape, so check the back view as well as the name.",
     "sections": [
       {
         "title": "G-string vs thong: a quick comparison",
@@ -2458,7 +2518,7 @@
       }
     ],
     "publishedAt": "2026-09-23T14:34:40+08:00",
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-23",
     "faq": [
       [
         "What is the difference between a G-string and a thong?",
@@ -2467,6 +2527,10 @@
       [
         "How should thong and string coverage be compared?",
         "In common usage a G-string often has a narrower string-like back than a thong, while T-string can refer to the arrangement of narrow straps. These are useful starting descriptions rather than a universal measurement standard. In particular, the DYS230 description refers to a minimal Y-shaped back despite the T-string product name."
+      ],
+      [
+        "Can a T-string have a Y-shaped back?",
+        "Yes. The DIYASI DYS230 listing calls the style a T-string and shows a split Y-shaped back. Put a back view and the width at each junction in the sample brief so the maker can reproduce the intended shape."
       ]
     ],
     "relatedManufacturers": [
@@ -2477,8 +2541,8 @@
   },
   {
     "slug": "underwear-fabric-gsm-thickness-opacity-guide",
-    "title": "Underwear Fabric GSM: Weight, Thickness & Opacity",
-    "description": "Does a higher GSM make underwear more opaque? Compare two factory fabric weights and check show-through under the same stretch and lighting.",
+    "title": "Underwear Fabric GSM, Thickness and Opacity",
+    "description": "Check how cotton and seamless briefs look under stretch. Compare 160 and 170 g/m² body fabric references and run a simple opacity check on your samples.",
     "category": "Materials & sourcing",
     "coverModel": "DYS323",
     "coverAlt": "Rear view of a black DIYASI DYS323 Brazilian brief with smooth laser-cut leg edges",
@@ -2488,7 +2552,7 @@
       "DYS201",
       "LS006"
     ],
-    "intro": "GSM means grams per square metre: the mass of a defined area of fabric. It helps describe material weight, but it is not a direct measurement of thickness, opacity, softness or finished-garment quality. For underwear sourcing, record GSM alongside fibre composition, construction, finish and sample observations. The public specifications for DIYASI's DYS323, DYS201 and LS006 do not state GSM, so buyers should request the actual material data instead of estimating it from photographs.",
+    "intro": "GSM is the weight of a square metre of fabric. Thickness measures depth, while opacity describes how much shows through. To choose a soft, opaque brief, check the skin-facing side by touch and the stretched panel against the same background in the same light.",
     "sections": [
       {
         "title": "Keep weight, thickness and opacity as separate requirements",
@@ -2528,7 +2592,21 @@
         "title": "Compare the same component and finishing state",
         "paragraphs": [
           "DYS201 lists a 95% cotton and 5% spandex body. DYS323 lists an 80% polyamide and 20% spandex body with a cotton gusset. LS006 combines a cotton-spandex body with polyamide-spandex lace. Request information for the specific component being compared, rather than a single unexplained weight for the whole garment.",
-          "Garment weight includes its pattern area, trims and multiple components, so weighing a finished brief does not directly give the body's GSM. If the supplier measures a fabric specimen, record its area, preparation and method. Use a qualified laboratory when the purchasing requirement calls for standardised verification."
+          "Garment weight includes its pattern area, trims and multiple components, so weighing a finished brief does not directly give the body's GSM. If the supplier measures a fabric specimen, record its area, preparation and method. Use a qualified laboratory when the purchasing requirement calls for standardised verification.",
+          "The DYS323 body fabric is listed at 160 g/m² and the DYS214 boyshort at 170 g/m². The first uses a polyamide blend and the second a cotton blend. The 10 g/m² difference cannot establish which is thicker or less see-through. For a closer comparison, request both swatches in the intended colour and check each at the extension it will reach in wear."
+        ],
+        "modelExample": [
+          "See the ",
+          {
+            "href": "/products/bonded-brazilian-seamless-brief-dys323",
+            "label": "DYS323 fabric and garment sheet"
+          },
+          " and the ",
+          {
+            "href": "/products/everyday-cotton-boyshort-dys214",
+            "label": "DYS214 boyshort measurements"
+          },
+          "."
         ]
       },
       {
@@ -2573,11 +2651,15 @@
       }
     ],
     "publishedAt": "2026-09-23T14:34:40+08:00",
-    "updatedAt": "2026-10-07",
+    "updatedAt": "2026-12-23",
     "faq": [
       [
         "Does GSM alone establish fabric opacity?",
         "No. Fabric weight is only one factor. Review the actual fabric structure, color, stretch and sample under the intended wearing conditions."
+      ],
+      [
+        "How can I check a pale brief for show-through?",
+        "Place a contrasting card behind one layer of the body fabric. Inspect it relaxed and stretched to the intended fit under the same light. Repeat after washing. Test the gusset separately because its extra layer can hide what shows through the single body panel."
       ]
     ],
     "relatedManufacturers": [
@@ -2588,8 +2670,8 @@
   },
   {
     "slug": "tanga-vs-bikini-vs-thong-coverage-guide",
-    "title": "Tanga vs Bikini vs Thong: Specify Underwear Coverage",
-    "description": "Compare tanga, bikini and thong coverage using the back panel, sides and leg line. Match a sample to your own range before naming the fit.",
+    "title": "Tanga vs Bikini vs Thong Underwear Coverage",
+    "description": "Compare the back and sides of a tanga, bikini and thong. Check where the leg edge crosses the seat and how much fabric stays in place when you sit.",
     "category": "Buying notes",
     "coverModel": "DYS208",
     "coverAlt": "Pale neutral DIYASI DYS208 cotton tanga with a striped waistband detail",
@@ -2599,7 +2681,7 @@
       "DYS202",
       "DYS229"
     ],
-    "intro": "Tanga is a variable retail term, so an underwear sourcing brief should pair it with front-and-back references and measurements. In the DIYASI catalogue, DYS208 provides a cotton tanga direction between a classic brief and a minimal thong in visual coverage. Compare it with DYS202 bikini and DYS229 thong by the actual back panel and side construction. Do not assume every supplier uses tanga to mean the same amount of coverage.",
+    "intro": "A tanga often exposes more of the seat than a classic bikini and leaves a wider back than a thong. The exact cut varies by brand. Look at the rear panel below the waistband, then check where the leg edge rests when seated.",
     "sections": [
       {
         "title": "Use one identifiable style for each comparison",
@@ -2694,14 +2776,22 @@
       {
         "label": "Plan the size-set review",
         "href": "/news/underwear-size-set-sample-grading-checklist"
+      },
+      {
+        "label": "Choose a rise in the bikini collection",
+        "href": "/products/bikini-panties"
       }
     ],
     "publishedAt": "2026-09-23T14:34:40+08:00",
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-23",
     "faq": [
       [
         "How should tanga, bikini and thong coverage be specified?",
         "The selected DYS208, DYS202 and DYS229 styles all list 95% combed cotton and 5% spandex, with sizes S through XL. They nevertheless have different shapes and waistband details. The shared blend is a material reference, not proof of identical stretch, weight or fit."
+      ],
+      [
+        "Which style should I try between a bikini and a thong?",
+        "Start with the DYS208 tanga beside the DYS202 bikini and DYS229 thong. Photograph the three backs at the same scale. Mark the edge that gives the coverage you want, then check that the preferred sample stays in place after walking."
       ]
     ],
     "relatedManufacturers": [
@@ -3410,8 +3500,8 @@
   },
   {
     "slug": "womens-boyshorts-vs-long-leg-underwear",
-    "title": "Women’s Boyshorts vs Long-Leg Underwear: Stretch, Fit and Size",
-    "description": "Compare women’s boyshorts vs long-leg underwear for stretch and fit. Measure inseam, leg opening and rise on the same size before approving a sample.",
+    "title": "Boyshort Underwear Fit Guide for Stretch, Size and Ride-Up",
+    "description": "Compare women’s boyshorts and long-leg briefs with three size charts. Calculate leg stretch and check how much the hem moves when you sit or walk.",
     "category": "Buying notes",
     "coverModel": "DYS214",
     "coverAlt": "Rear view of a pale pink DIYASI DYS214 cotton boyshort showing the back coverage and leg openings",
@@ -3421,7 +3511,7 @@
       "DYS215",
       "DYS210"
     ],
-    "intro": "Compare women’s boyshorts vs long-leg underwear for stretch and fit. Start with the waist and hip ranges for each model, then try the garments on the same wearer. A medium DYS214 boyshort lists hips of 101.6 to 106.7 cm, while the medium DYS215 boxer lists 97.7 to 102.8 cm. To compare stretch and fit, measure the leg opening relaxed, extended and again after rest. During wear, check whether the hem stays in place when walking and sitting.",
+    "intro": "A well-fitting boyshort covers the seat and lets you sit without the leg edge digging in or rolling up. Start with the waist and fullest hip on the chart for that style. Compare how far the hem stretches and how closely it returns to its starting width. A wider stretch alone tells you little about where the hem will settle.",
     "sections": [
       {
         "title": "Compare three cotton silhouettes",
@@ -3457,7 +3547,7 @@
         "paragraphs": [
           "Ask for front rise, back rise, side length, inseam where applicable, and relaxed leg-opening measurements. Mark the measurement endpoints on a drawing. A longer side can result from a higher waist, a longer leg, or both; side length alone cannot tell the buyer which change has been made.",
           "Start with the wearer’s waist and hip measurements and check whether the selected model’s size chart lists body or garment dimensions. If body measurements fall between sizes, try both adjacent sizes when available. Check which gives enough room at the seat without a loose waist or tight leg. On each sample, measure the leg opening flat and relaxed, and record whether the finished specification uses flat width or circumference.",
-          "The chart figures below are wearer sizing references in centimetres. For example, a 105 cm hip is within the M range on DYS214 and DYS210 and the L range on DYS215. Check the waist range as well before selecting samples. The long-leg and boyshort charts list the same M ranges, although the leg patterns differ. Measure the garments themselves for leg width, inseam and recovery."
+          "For a 79 cm waist and 105 cm hip, start with M in DYS214 or DYS210 and L in DYS215. In DYS215 the L row spans 78.7–83.8 cm at the waist and 104.1–109.2 cm at the hip. These are body measurements. The DYS214 factory sheet gives a flat hip width of 40.2 cm in M. Use that figure to check a garment on a table, never as a hip circumference."
         ],
         "rows": [
           [
@@ -3494,6 +3584,14 @@
             "label": "DYS210 original size chart",
             "href": "/media/catalog/7f92f7cf73d9d454f445.jpg"
           }
+        ],
+        "modelExample": [
+          "Check the ",
+          {
+            "href": "/products/everyday-cotton-boyshort-dys214",
+            "label": "DYS214 finished measurements"
+          },
+          ". The factory sheet includes XS and 2XL, while the catalogue range is S–XL. For a size outside that range, ask which samples can be made before setting a size run."
         ]
       },
       {
@@ -3522,10 +3620,11 @@
         ]
       },
       {
-        "title": "Choose a clear role for each style",
+        "title": "Boyshorts under shorts, skirts and light fabrics",
         "paragraphs": [
-          "A brand might select a boyshort as an alternative to bikini briefs, a wide-waistband boxer for a particular styling direction, and a longer brief for customers requesting additional leg coverage. These are assortment choices to validate with customers, rather than predictions of which silhouette will sell fastest.",
-          "Keep the first sample comparison focused on one size reference and an agreed fabric direction. Once the shape is selected, review the required size set and colour allocation. Include the exact model, measurement revisions and intended use in the enquiry so the factory can assess the request."
+          "For everyday wear, sit for a few minutes and walk up a step. If the waistband feels right but the inner hem bunches, try a different inseam or leg opening before going up a whole size. For extra thigh coverage under a skirt, include a longer brief in that comparison.",
+          "Under shorts, sit down and check both hems from the side. A longer style that stays covered while standing may show when the outer shorts ride up. With light fabric, compare two shades in daylight on the intended wearer. A visible patch of colour and a raised seam need different changes.",
+          "For a first range, keep a short leg for the shorter outer garment and a longer sample for the skirt test. Record the size, colour and change you want on each sample before asking for a quote."
         ]
       },
       {
@@ -3537,9 +3636,11 @@
         ]
       },
       {
-        "title": "How to compare boyshort underwear for stretch and fit",
+        "title": "How much does the leg opening stretch and recover?",
         "paragraphs": [
-          "Mark the same points on the leg opening of each sample, then measure relaxed width and recovery after the same stretch and rest interval. Record whether the hem rolls while seated and whether the inner leg moves when walking. Compare these observations with the inseam length so a change in coverage is not mistaken for a change in elasticity."
+          "Take three flat widths at the same marks. Divide the increase under load by the starting width to find extension. For the change after rest, use the rested width minus the starting width, divided by the starting width. Multiply each result by 100.",
+          "Example only. A 20 cm hem stretches to 25 cm and rests at 20.4 cm. It extends by 25% and ends 2% wider. A second hem that also reaches 25 cm but rests at 21 cm ends 5% wider. It stretches just as far but returns less closely to the original width.",
+          "Use the same load, hold time, rest interval and wash state for both samples. This comparison helps you decide what to recheck on the wearer. Agree a separate test method and acceptance limit for production."
         ]
       }
     ],
@@ -3563,10 +3664,22 @@
       {
         "label": "Review cotton underwear development basics",
         "href": "/resources/cotton-underwear-oem-guide-daily-basics-startups"
+      },
+      {
+        "label": "How a women’s boxer differs from a boyshort",
+        "href": "/news/womens-boxer-vs-boyshort-underwear-names"
+      },
+      {
+        "label": "Compare body and garment measurements",
+        "href": "/resources/us-eu-underwear-size-labeling-preparation-startup-brands"
+      },
+      {
+        "label": "General enquiries",
+        "href": "/contact"
       }
     ],
     "publishedAt": "2026-09-22T16:14:08+08:00",
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-23",
     "faq": [
       [
         "How do I compare boyshort and long-leg coverage?",
@@ -3575,6 +3688,14 @@
       [
         "Does more stretch mean better boyshort fit?",
         "Check how easily the leg opening extends, how much it returns to its relaxed width and how it feels on the wearer. Stretch and recovery describe different things, and the finished hem can feel different from the body fabric."
+      ],
+      [
+        "How do I check plus-size boyshorts for bunching?",
+        "Fit the actual size you need. A hem that digs in and moves upward may need a wider opening or a different inseam. Loose folds under the seat can point to excess length instead. Check after sitting and walking before changing the waist size. The three charts here stop at XL. Ask for measurements and a fit sample before extending the range."
+      ],
+      [
+        "Which nude shade will show least under light shorts?",
+        "Place two shades against the intended skin tone under the actual outer fabric. Compare them in daylight, first standing and then sitting. A closer colour match can reduce contrast, but a raised hem may still leave a line."
       ]
     ],
     "relatedManufacturers": [
@@ -3704,8 +3825,8 @@
   },
   {
     "slug": "mens-briefs-vs-trunks-private-label-fit",
-    "title": "Briefs vs Boxer Briefs vs Trunks: Fit & Coverage",
-    "description": "Compare briefs, boxer briefs and trunks by leg coverage, rise and pouch fit, with actual DIYASI models and a sample measurement checklist.",
+    "title": "Briefs vs Trunks vs Boxer Briefs for Men",
+    "description": "Briefs leave the thigh free. Trunks add a short fitted leg and boxer briefs usually extend farther. Check low and mid rises separately from leg length.",
     "category": "Buying notes",
     "coverModel": "M008",
     "coverAlt": "Grey DIYASI M008 men's bikini brief showing the low-rise waistband and shaped no-fly front",
@@ -3716,7 +3837,7 @@
       "M004",
       "M005"
     ],
-    "intro": "The main difference between briefs and boxer briefs is leg coverage: briefs have leg openings without a thigh-length leg, while boxer briefs extend down the thigh with a close-fitting leg. Trunks are the shorter-leg option within this comparison. None of these names fixes the rise, pouch volume or waistband tension. This guide compares the cuts first, then uses DIYASI's M001 brief, M008 bikini brief, M004 trunk and M005 boxer brief to show what to check on an actual garment. A style name alone does not prove support, moisture management or a particular comfort outcome.",
+    "intro": "Choose briefs to keep fabric off the thigh, trunks for a short fitted leg or boxer briefs for more thigh coverage. A low-rise trunk sits lower at the waist. It can have the same leg length as a mid-rise trunk. Compare where the waistband sits and where the leg finishes in two separate checks.",
     "sections": [
       {
         "title": "Briefs, boxer briefs and trunks at a glance",
@@ -3819,10 +3940,14 @@
       {
         "label": "Prepare a custom men's waistband",
         "href": "/resources/waistband-customization-mens-boxer-briefs-private-label"
+      },
+      {
+        "label": "Choose a plain or printed boxer brief",
+        "href": "/products/mens-boxer-briefs"
       }
     ],
     "publishedAt": "2026-09-22T16:14:08+08:00",
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-23",
     "faq": [
       [
         "What is the difference between briefs and boxer briefs?",
@@ -3831,6 +3956,10 @@
       [
         "How should men’s briefs and trunks be compared?",
         "The current catalogue lists these styles in S through 3XL. Each describes a polyester-spandex body and modal lining at the pouch or gusset, without publishing exact fibre percentages. Request the final component composition before preparing labels or making a fabric claim."
+      ],
+      [
+        "How do I compare a low-rise trunk with a regular trunk?",
+        "Align the crotch points and measure to the top of each front waistband. Then measure the inside leg separately. If the hem sits well but the waistband shows above your trousers, ask for a lower front rise while keeping the approved inseam."
       ]
     ],
     "relatedManufacturers": [
@@ -5237,11 +5366,11 @@
   },
   {
     "slug": "trunks-vs-boxer-briefs-sourcing-notes",
-    "title": "Trunks vs Boxer Briefs: Inseam, Fit & Sourcing Guide",
-    "description": "Trunks or boxer briefs? Compare a listed five-inch leg and four-inch inseam, then confirm the measuring points before choosing the longer cut.",
+    "title": "Trunks vs Boxer Briefs and Boxers by Fit and Leg Length",
+    "description": "Trunks usually have shorter fitted legs, boxer briefs extend farther and boxers are looser. Compare waist sizes and chart lengths on two actual styles.",
     "category": "Buying notes",
     "publishedAt": "2026-09-18T09:54:32+08:00",
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-23",
     "coverModel": "M006",
     "coverAlt": "DIYASI M006 men's trunk with a branded waistband",
     "imageCaption": "M006 is listed as a trunk in the DIYASI catalogue. Confirm the finished inseam and other measurements for your selected size.",
@@ -5250,10 +5379,10 @@
       "M007",
       "M002"
     ],
-    "intro": "The practical starting point for choosing between trunks and boxer briefs is the intended leg length and fit. Category names vary, so a sourcing brief should specify the finished inseam, leg opening, rise and waistband rather than asking for a silhouette by name alone.",
+    "intro": "Men’s trunks are close-fitting underwear with a short leg. Boxer briefs usually cover more thigh, while traditional boxer shorts hang more loosely. For a fitted pair under trousers, first choose where the hem should sit. Then check the inseam and leg opening on a sample in your size.",
     "sections": [
       {
-        "title": "Turn the silhouette into measurable details",
+        "title": "Boxers, trunks or boxer briefs for everyday wear?",
         "modelExample": [
           "Use the ",
           {
@@ -5273,7 +5402,7 @@
           " and measure from the same point."
         ],
         "paragraphs": [
-          "Trunks usually describe a shorter leg, while boxer briefs generally extend further down the thigh. There is no single inseam that every supplier uses for those names. Request measurements for the actual model and sample size, and agree where each measurement begins and ends.",
+          "Choose loose boxers for more room through the leg. Try trunks if a short, fitted hem sits comfortably above the widest part of the thigh. Try a longer boxer brief if that edge rolls up or if you prefer fabric lower on the thigh. Test both while sitting and walking in the same trousers.",
           "The DIYASI catalogue includes M006 as a trunk, M007 as a boxer brief and M002 as a long-leg boxer. These give buyers different starting silhouettes to discuss. Their category descriptions are not a substitute for an approved size chart or a fit assessment."
         ],
         "rows": [
@@ -5312,6 +5441,45 @@
           "Start a sample comparison with a consistent size reference and record the wearer's observations about the waistband, pouch and legs. If a sample rides up or feels restrictive, describe the location and conditions rather than assuming that changing the category name will solve it. The production team can then assess the relevant measurement, material or construction.",
           "Once the fit direction is chosen, agree the size grading, colour allocation and waistband artwork. Printed and plain styles should be identified by their exact model reference, because similar model names can describe different products in a catalogue. Confirm sample charges, component minimums and production milestones in the written quotation."
         ]
+      },
+      {
+        "title": "Trunks and boxer briefs size guide for three waist ranges",
+        "paragraphs": [
+          "Read the waist row first, then check what the chart calls length. These two charts use centimetres and leave the measuring points for length undefined. The M rows differ by 3.1 cm in that column. Treat the difference as a reason to request matching measurement photos before choosing the longer inseam.",
+          "If a waist measurement falls in a gap, such as 87 cm between the M and L rows, request the adjacent samples or the relaxed and extended waistband limits. Avoid assigning the same size letter across brands."
+        ],
+        "rows": [
+          [
+            "Waist on chart",
+            "M006 trunk length",
+            "M007 boxer brief length"
+          ],
+          [
+            "M · 80–85 cm",
+            "21 cm",
+            "24.1 cm"
+          ],
+          [
+            "L · 90–95 cm",
+            "22 cm",
+            "24.8 cm"
+          ],
+          [
+            "XL · 100–105 cm",
+            "23 cm",
+            "25.5 cm"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "M006 original size chart",
+            "href": "/media/catalog/26ba65a0a8da195f1e1e.jpg"
+          },
+          {
+            "label": "M007 original size chart",
+            "href": "/media/catalog/27977d5d69715b9237d7.jpg"
+          }
+        ]
       }
     ],
     "reading": [
@@ -5326,12 +5494,28 @@
       {
         "label": "Prepare sizes and labels for your market",
         "href": "/resources/us-eu-underwear-size-labeling-preparation-startup-brands"
+      },
+      {
+        "label": "Compare briefs and trunks by rise",
+        "href": "/news/mens-briefs-vs-trunks-private-label-fit"
+      },
+      {
+        "label": "Source men’s underwear by cut",
+        "href": "/products/mens-underwear"
+      },
+      {
+        "label": "General enquiries",
+        "href": "/contact"
       }
     ],
     "faq": [
       [
         "How should trunk and boxer-brief inseam be measured?",
-        "Trunks usually describe a shorter leg, while boxer briefs generally extend further down the thigh. There is no single inseam that every supplier uses for those names. Request measurements for the actual model and sample size, and agree where each measurement begins and ends."
+        "Lay the sample flat. Start where the inner leg meets the crotch seam and follow the inside seam to the hem. If there is a gusset or no clear seam intersection, mark the agreed starting point on a photo and use it for both samples. Record the size and units. A side measurement from the waistband gives a different length."
+      ],
+      [
+        "Is a trunk the same as a loose boxer?",
+        "A trunk fits close to the seat and thigh. A loose boxer has more room at the leg opening. If a supplier calls both “boxers”, ask for a flat leg width and a back view before choosing."
       ]
     ],
     "relatedManufacturers": [
@@ -5342,8 +5526,8 @@
   },
   {
     "slug": "types-of-underwear-for-women",
-    "title": "Types of Underwear for Women: Styles, Coverage and Fit",
-    "description": "Compare types of underwear for women by rise, rear coverage and leg opening. Shortlist briefs, bikinis, thongs and boyshorts for a sample review.",
+    "title": "Types of Underwear for Women by Cut, Rise and Coverage",
+    "description": "Find the difference between briefs, bikinis, hipsters, boyshorts, Brazilian cuts, tangas and thongs by looking at the waist, back and leg opening.",
     "category": "Style guides",
     "coverModel": "DYS201",
     "coverAlt": "DIYASI DYS201 low-rise bikini brief, a cotton-spandex example of the bikini underwear shape",
@@ -5357,7 +5541,7 @@
       "DYS224",
       "DYS204"
     ],
-    "intro": "Compare types of underwear for women by rise, rear coverage and leg opening. Common types of underwear for women include briefs, bikinis, hipsters, boyshorts, Brazilian or cheeky cuts, tangas, thongs and G-strings. Their main differences are how much of the back and hips they cover, how high the waistband sits, and the shape of the leg opening. Cotton and lace describe materials; seamless describes construction or an edge treatment. Those labels can apply to several shapes. Use the comparisons below to identify a silhouette, then check the exact product's front, back and size information.",
+    "intro": "Choose the back coverage first. A brief or boyshort usually covers more of the seat, a bikini offers a curved leg opening and a Brazilian cut generally shows more of the lower seat. A tanga, thong or G-string narrows the back further. Choose the rise separately.",
     "sections": [
       {
         "title": "Women's underwear types at a glance",
@@ -5481,10 +5665,18 @@
       {
         "label": "Compare cotton and seamless constructions",
         "href": "/resources/cotton-vs-seamless-underwear-buyers-guide"
+      },
+      {
+        "label": "Compare bikini rises",
+        "href": "/products/bikini-panties"
+      },
+      {
+        "label": "Compare Brazilian cuts and edges",
+        "href": "/products/brazilian-panties"
       }
     ],
     "publishedAt": "2026-11-15",
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-23",
     "faq": [
       [
         "What are the main types of underwear for women?",
@@ -5501,6 +5693,10 @@
       [
         "Which underwear type is most comfortable?",
         "There is no universal best cut. Compare the exact size, waistband, leg edges, gusset and material during movement, using your own fit preferences."
+      ],
+      [
+        "How does a French cut differ from a bikini or Brazilian?",
+        "French cut describes a leg opening that rises higher at the side. A bikini describes a brief shape, while a Brazilian cut usually has a narrower back. On a high-leg sample, check the rear panel separately if you want to keep seat coverage."
       ]
     ],
     "relatedManufacturers": [

@@ -6,8 +6,8 @@ import { buyers, sources, topics } from "./questions";
 import styles from "./questions.module.css";
 
 const path = "/buying-questions";
-const title = "Underwear Buying & Sourcing Questions";
-const description = "Get 100 practical answers on underwear fit, fabrics, minimum orders, sampling, labels, quality and shipping for brands, shops and wholesale buyers.";
+const title = "Underwear Buying Questions on Fit, Fabrics and MOQ";
+const description = "Search 100 underwear sourcing questions. Compare fit charts, cotton gussets and leg lengths, then check stock, labels and sample costs for your first order.";
 
 export const metadata = {
   ...buildMetadata({ title, description, path }),
@@ -34,7 +34,7 @@ export default function BuyingQuestionsPage() {
             <span aria-current="page">Buying questions</span>
           </nav>
           <h1>Underwear buying &amp; sourcing questions</h1>
-          <p>Compare cuts and fabrics, prepare a sample brief and check what to agree before a wholesale or private-label order.</p>
+          <p>Search 100 answers by style, material or order question. Each answer links to a product, buying guide or reference you can check.</p>
           <p className={styles.byline}>By <Link href="/about">DIYASI</Link>, an underwear manufacturer in Yiwu, China.</p>
         </div>
       </header>

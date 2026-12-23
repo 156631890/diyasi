@@ -1,0 +1,35 @@
+.check {
+  margin: 1.5rem 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+  scroll-margin-top: 7rem;
+}
+.check legend {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #392726;
+  padding: 0;
+}
+.check p { font-size: .95rem; margin: .6rem 0; }
+.inputs, .readings { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.inputs label { font-size: .93rem; font-weight: 600; }
+.inputs input { margin-top: .4rem; min-height: 46px; font-size: 16px; font-weight: 400; }
+.readings {
+  grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr));
+  gap: .35rem;
+  padding: .85rem 1rem;
+  margin: 1rem 0;
+  border-left: 3px solid #315944;
+  background: #e4ecdf;
+  color: #23432f;
+  font-size: 1rem;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+}
+.readings span { display: flex; justify-content: space-between; gap: .5rem; flex-wrap: wrap; }
+@media (max-width: 620px) {
+  .inputs { grid-template-columns: 1fr; gap: .7rem; }
+  .inputs label { display: grid; align-items: center; grid-template-columns: 1fr 1.05fr; gap: .75rem; }
+  .inputs input { margin: 0; }
+}

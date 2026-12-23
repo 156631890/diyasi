@@ -51,6 +51,7 @@ export const sources: Record<string, Source> = {
   women: { label: "Women’s underwear collection", href: "/products/womens-panties" },
   lace: { label: "Lace underwear collection", href: "/products/lace-underwear" },
   cotton: { label: "Cotton underwear collection", href: "/products/cotton-underwear" },
+  blends: { label: "Pure cotton and cotton-spandex wash comparison", href: "/news/100-cotton-vs-cotton-spandex-underwear-labels" },
   men: { label: "Men’s underwear collection", href: "/products/mens-underwear" },
   trunks: { label: "Trunks vs boxer briefs sourcing guide", href: "/news/trunks-vs-boxer-briefs-sourcing-notes" },
   gusset: { label: "Gusset construction and quality checks", href: "/resources/gusset-construction-womens-underwear-comfort-qc" },

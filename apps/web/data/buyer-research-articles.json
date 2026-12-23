@@ -1,8 +1,8 @@
 [
   {
     "slug": "us-knit-underwear-imports-2025",
-    "title": "US Knit Underwear Imports in 2025: Four Categories Compared",
-    "description": "Compare US knit underwear imports across four cotton and man-made fibre codes. Download the data and check scope before using it in a sourcing decision.",
+    "title": "US Knitted Underwear Imports by HS Code in 2025",
+    "description": "Four US knit underwear import categories totalled $2.415 billion in 2025, down 9.1%. Compare cotton and man-made fibres by HS code and download the data.",
     "relatedManufacturers": [
       "private-label-underwear-manufacturer",
       "mens-underwear-manufacturer"
@@ -10,7 +10,7 @@
     "sourcingTopic": "brand",
     "category": "Industry insights",
     "publishedAt": "2026-11-19",
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-23",
     "coverModel": "M007",
     "coverAlt": "DIYASI M007 boxer brief shown as a knit underwear sourcing example",
     "imageCaption": "DIYASI M007 is a catalogue example. The trade figures cover U.S. aggregate imports and do not identify the suppliers or models included.",
@@ -30,8 +30,9 @@
     ],
     "sections": [
       {
-        "title": "The four selected import categories",
+        "title": "Underwear product classification by garment group and fibre",
         "paragraphs": [
+          "For this US knitted underwear market comparison, start with the garment group. Within the four codes below, 610711 and 610712 cover men’s and boys’ underpants and briefs. Codes 610821 and 610822 cover women’s and girls’ briefs and panties. Each pair separates cotton from man-made fibres. A retail name such as “seamless” does not identify the fibre or tariff line. Verify the actual article against the current tariff schedule before filing.",
           "The comparison covers men's and boys' knit underpants and briefs and women's and girls' knit briefs and panties, each split into cotton and man-made fibers. The selected codes exclude other fiber categories and other garment groups in headings 6107 and 6108. The figures therefore describe four codes within the market.",
           "We calculated changes as (2025 value ÷ 2024 value − 1) × 100. Table values are rounded for reading. The downloadable CSV retains whole dollars so the changes and totals can be recalculated."
         ],
@@ -93,7 +94,8 @@
         "paragraphs": [
           "The man-made fiber code accounted for 57.4% of the combined value of the two selected women's and girls' codes in 2025, down from 60.7% in 2024. That share uses only codes 610821 and 610822 as the denominator. Cotton's share rose even though its dollar growth was modest, because the other code fell far more.",
           "The two men's and boys' codes together accounted for $151.7 million of the $242.8 million four-code decline, or 62.5%. This is a contribution to the observed change in value, calculated by subtracting each pair's 2025 total from its 2024 total. The figures show where the dollar change was concentrated within the selected codes.",
-          "For a brand choosing between a cotton bikini and a polyamide full brief, the figures support testing both hypotheses with customer and sample data. A one-year shift in import value can reflect quantities, sourcing mix, prices and timing. It cannot establish why a customer chose a fiber or what they will order next season."
+          "For a brand choosing between a cotton bikini and a polyamide full brief, the figures support testing both hypotheses with customer and sample data. A one-year shift in import value can reflect quantities, sourcing mix, prices and timing. It cannot establish why a customer chose a fiber or what they will order next season.",
+          "The two women’s and girls’ codes together fell from $1,404.64 million to $1,313.49 million. Cotton gained about $6.27 million, while man-made fibres lost about $97.41 million. That is a shift in reported import value. These numbers cannot tell a buyer how many units sold, the retail market size or the popularity of a particular cut."
         ]
       },
       {
@@ -139,6 +141,10 @@
       {
         "label": "Compare men's briefs, trunks and boxer briefs",
         "href": "/news/mens-briefs-vs-trunks-private-label-fit"
+      },
+      {
+        "label": "Compare cotton and polyamide specifications",
+        "href": "/fabrics"
       }
     ]
   },
