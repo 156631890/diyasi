@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { buyerAnswers } from "@/lib/buyer-answers";
+import { useHydrated } from "@/components/useHydrated";
 import type { Source, Topic } from "./questions";
 import { questionIndex, quickById } from "./search";
 import styles from "./questions.module.css";
@@ -24,6 +25,7 @@ export default function QuestionExplorer({ topics, buyers, sources }: {
   buyers: Record<string, string>;
   sources: Record<string, Source>;
 }) {
+  const ready = useHydrated();
   const [query, setQuery] = useState("");
   const [topic, setTopic] = useState("");
   const [buyer, setBuyer] = useState("");
@@ -55,21 +57,21 @@ export default function QuestionExplorer({ topics, buyers, sources }: {
     <>
       <section className={styles.filters} aria-labelledby="find-question">
         <h2 id="find-question">Find a question</h2>
-        <div className={styles.fields} role="search" aria-label="Underwear buying questions">
+        <div className={styles.fields} role="search" aria-label="Underwear buying questions" aria-busy={!ready}>
           <div>
             <label htmlFor="buying-question-query">Search questions</label>
-            <input id="buying-question-query" type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Try cotton gusset or sample lead time" />
+            <input id="buying-question-query" type="search" disabled={!ready} value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Try cotton gusset or sample lead time" />
           </div>
           <div>
             <label htmlFor="buying-question-topic">Topic</label>
-            <select id="buying-question-topic" value={topic} onChange={(event) => setTopic(event.target.value)}>
+            <select id="buying-question-topic" disabled={!ready} value={topic} onChange={(event) => setTopic(event.target.value)}>
               <option value="">All topics</option>
               {topics.map((group) => <option key={group.id} value={group.id}>{group.title}</option>)}
             </select>
           </div>
           <div>
             <label htmlFor="buying-question-buyer">Buyer type</label>
-            <select id="buying-question-buyer" value={buyer} onChange={(event) => setBuyer(event.target.value)}>
+            <select id="buying-question-buyer" disabled={!ready} value={buyer} onChange={(event) => setBuyer(event.target.value)}>
               <option value="">All buyer types</option>
               {Object.entries(buyers).map(([id, label]) => <option key={id} value={id}>{label}</option>)}
             </select>
