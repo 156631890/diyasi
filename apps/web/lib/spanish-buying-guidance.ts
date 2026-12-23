@@ -1,4 +1,60 @@
 export const spanishBuyingGuidance: Record<string, { title: string; body: string; links: Array<{ label: string; href: string }> }> = {
+  "/es/productos/womens-panties": {
+    title: "¿Qué corte conviene probar primero?",
+    body: "DYS201 es un bikini de tiro bajo y LS006 es una brasileña con encaje. Para comparar la cobertura, pida la misma talla y mida el ancho de la parte trasera a la misma altura. Anote aparte la presión del elástico en la pierna.",
+    links: [
+      { label: "Comparar prendas con encaje", href: "/es/productos/lace-underwear" },
+      { label: "Preparar una consulta por modelo", href: "/es/contacto#cotizacion" },
+    ],
+  },
+  "/es/productos/cotton-thongs": {
+    title: "DYS224 o DYS229 según la talla",
+    body: "Ambas tangas llevan un 95 % de algodón peinado y un 5 % de elastano. DYS224 llega hasta 2XL y DYS229 hasta XL en el catálogo. Si necesita 2XL, pida la medida de la cintura y una muestra de DYS224 antes de repartir las unidades por talla.",
+    links: [
+      { label: "Ver otros tejidos y cortes", href: "/es/productos/thongs" },
+      { label: "Preparar una consulta por modelo", href: "/es/contacto#cotizacion" },
+    ],
+  },
+  "/es/productos/thongs": {
+    title: "Cómo comparar el borde de tres tangas",
+    body: "Pida DYS224, LS005 y DYS322 en una misma talla. Compare el algodón, el encaje y el borde cortado a láser bajo la misma prenda. Registre por separado el ancho de la tira trasera y la posición del refuerzo después del lavado.",
+    links: [
+      { label: "Revisar tangas de algodón", href: "/es/productos/cotton-thongs" },
+      { label: "Preparar una consulta por modelo", href: "/es/contacto#cotizacion" },
+    ],
+  },
+  "/es/productos/high-waist": {
+    title: "Tiro alto y cobertura de la pierna",
+    body: "DYS219 tiene la pierna alta y DYS314 ofrece cobertura completa. Compare la altura del tiro y la abertura de la pierna sobre una muestra en plano. Para un pedido con XS, confirme primero DYS219. El tallaje publicado de DYS314 comienza en S.",
+    links: [
+      { label: "Ver más cortes de mujer", href: "/es/productos/womens-panties" },
+      { label: "Preparar una consulta por modelo", href: "/es/contacto#cotizacion" },
+    ],
+  },
+  "/es/productos/lace-underwear": {
+    title: "Un mismo encaje en dos cortes",
+    body: "LS005 es una tanga y LS006 es una brasileña. En ambas fichas, el cuerpo contiene un 95 % de algodón y un 5 % de elastano. El encaje contiene un 80 % de poliamida y un 20 % de elastano. Pida una muestra de cada acabado y apruebe el tono del encaje junto al tejido principal.",
+    links: [
+      { label: "Comparar el ajuste de las tangas", href: "/es/productos/thongs" },
+      { label: "Preparar una consulta por modelo", href: "/es/contacto#cotizacion" },
+    ],
+  },
+  "/es/productos/mens-underwear": {
+    title: "Slip, bóxer corto o bóxer ajustado",
+    body: "Tome M001 como referencia de slip, M006 como bóxer corto y M005 como bóxer ajustado. Para decidir la longitud, solicite la medida de la entrepierna desde la unión central hasta el bajo. Indique la talla de muestra y el ancho de pierna que desea.",
+    links: [
+      { label: "Comparar bóxers ajustados", href: "/es/productos/mens-boxer-briefs" },
+      { label: "Preparar una consulta por modelo", href: "/es/contacto#cotizacion" },
+    ],
+  },
+  "/es/productos/mens-boxer-briefs": {
+    title: "Cómo pedir la versión lisa y la estampada",
+    body: "Identifique M005 y M005 Print en dos líneas distintas. Indique talla, unidades y color o diseño para cada versión. Confirme si se pueden sumar las cantidades para el mínimo y solicite la medida de la pierna en ambas muestras.",
+    links: [
+      { label: "Ver slips y bóxers cortos", href: "/es/productos/mens-underwear" },
+      { label: "Preparar una consulta por modelo", href: "/es/contacto#cotizacion" },
+    ],
+  },
   "/es": {
     title: "De la selección de modelos a la muestra aprobada",
     body: "DIYASI fabrica ropa interior en Yiwu, Zhejiang. Para empezar, elija modelos de algodón, encaje o corte láser y comparta el país de venta, las tallas y la cantidad prevista. La cotización debe distinguir prendas, componentes de marca, empaque y transporte.",
@@ -20,8 +76,8 @@ export const spanishBuyingGuidance: Record<string, { title: string; body: string
     links: [{ label: "Control de calidad", href: "/es/fabrica-y-control-de-calidad" }, { label: "Solicitar muestras de un modelo", href: "/es/contacto" }],
   },
   "/es/fabricante-ropa-interior-china": {
-    title: "Defina el alcance de la fabricación a medida",
-    body: "Partir de un modelo existente y desarrollar un patrón nuevo requieren procesos distintos. Confirme qué cambios afectan al tejido, al ajuste, a la cintura o a las etiquetas. Antes de la producción, acuerde muestra, ficha técnica, cantidades, inspección y fechas por escrito.",
+    title: "¿Basta con cambiar la etiqueta de DYS201?",
+    body: "Si conserva el patrón de DYS201, envíe el diseño de la etiqueta, sus medidas y una foto del lugar donde debe ir. Pida el mínimo de etiquetas por separado. Si también desea cambiar el tiro, marque la nueva medida en la ficha y solicite el coste de ajustar el patrón y preparar otra muestra.",
     links: [{ label: "Requisitos de cantidad", href: "/es/minimo-pedido-ropa-interior" }, { label: "Fábrica e inspección", href: "/es/fabrica-y-control-de-calidad" }],
   },
   "/es/empaque-personalizado": {

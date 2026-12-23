@@ -3,8 +3,8 @@ import { buildMetadata, buildBreadcrumbJsonLd, absoluteUrl } from "@/lib/seo";
 import { companyInfo } from "@/lib/site-info";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Request Underwear Samples and Quote: Your Brief",
-  description: "Request underwear samples and quote details from DIYASI. Send models, sizes, colors and artwork; MOQ 120 pieces per style, sample guidance 5–7 days.",
+  title: "Request Underwear Samples and a Quote",
+  description: "Ask DIYASI for underwear samples, a stock check or a private-label quote. Compare order minimums and send sizes, colors and artwork by model.",
   path: "/contact",
 });
 

@@ -40,6 +40,15 @@ export default function BuyingQuestionsPage() {
       </header>
       <div className={styles.wrap}>
         <QuestionExplorer topics={topics} buyers={buyers} sources={sources} />
+        <section className="d-article-body">
+          <h2>Turn an answer into a sample check</h2>
+          <p>
+            Ordering several sizes? Compare the <Link href="/news/underwear-size-range-catalogue-study">size labels across 45 styles</Link>{" "}
+            and request measurements for each model. For a no-show brief,
+            check the <Link href="/resources/traceless-vs-seamless-underwear-yoga-brands">leg edge and gusset join</Link>{" "}
+            separately. Record the sample revision on your <Link href="/factory">inspection checklist</Link>.
+          </p>
+        </section>
         <section className={styles.quote}>
           <div>
             <h2>Ready to request a sample or quote?</h2>

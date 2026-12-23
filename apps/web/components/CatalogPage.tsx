@@ -324,6 +324,17 @@ export default function CatalogPage({
           checks: ["Shortlist model numbers, sizes and colors against your target customer.", "Request sample fees, artwork charges, packaging costs and freight as separate quotation items.", "Approve measurements, fabric, labels and a delivery schedule in writing before bulk production."],
           links: [moqGuide, sampleGuide, keywordLink("/factory"), keywordLink("/manufacturers/low-moq-underwear-manufacturer"), keywordLink("/resources/yiwu-underwear-manufacturer")],
         }} />}
+        {page === 1 && !q && !search.sort && collection?.slug === "seamless-underwear" && (
+          <p className="d-article-body">
+            Sourcing for activewear? <Link href="/resources/traceless-vs-seamless-underwear-yoga-brands">Compare bonded and stitched samples under leggings</Link> before approving a finish.
+          </p>
+        )}
+        {page === 1 && !q && !search.sort && collection?.slug === "lace-underwear" && (
+          <p className="d-article-body">
+            Buying an existing design? <Link href="/manufacturers/lingerie-supplier">Check stock and reorders</Link>.
+            For your own collection, <Link href="/manufacturers/private-label-lingerie">plan lace, label and packaging approvals</Link>.
+          </p>
+        )}
         <section className="d-catalog-note">
           <h2>Request a catalogue sample and quote</h2>
           <p>

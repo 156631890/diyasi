@@ -98,6 +98,19 @@ export default async function NewsDetailPage({ params }: Props) {
               Compare boyshort stretch and fit on samples
             </Link>{" · "}<a href="#boyshort-fit-record" className="d-text-link">Fill in the sample fit sheet</a></p>
           )}
+          {article.slug === "underwear-size-range-catalogue-study" && (
+            <section>
+              <h2>Can a full brief replace a high-leg style in every size?</h2>
+              <p>
+                The <Link href="/products/high-leg-cotton-high-waist-brief-dys219">DYS219 cotton brief</Link>{" "}
+                lists XXS through 2XL. The <Link href="/products/seamless-high-waist-full-brief-dys314">DYS314 full brief</Link>{" "}
+                lists S through XL. An XS or 2XL order cannot be moved directly to DYS314. Ask for finished
+                measurements at the smallest and largest sizes and confirm stock before
+                allocating units. If you need the DYS314 construction, ask about pattern
+                development for the extra sizes.
+              </p>
+            </section>
+          )}
           {article.dataScope && <aside className="d-insight-scope" aria-label="Research scope"><strong>Data &amp; scope</strong><p>{article.dataScope}</p></aside>}
           <figure className="d-article-photo">
             <Image src={article.coverImage} alt={article.coverAlt} width={900} height={700} sizes="(max-width:800px) 88vw,750px" priority />
@@ -139,7 +152,9 @@ export default async function NewsDetailPage({ params }: Props) {
           <section className="d-service-cta">
             <h2>A starting point for your collection.</h2>
             <p>Share your selected model numbers, intended market and sample requirements with the DIYASI team.</p>
-            <Link href="/contact" className="d-button">Discuss your collection</Link>
+            {article.slug === "underwear-size-range-catalogue-study"
+              ? <Link href="/contact?from=%2Fnews%2Funderwear-size-range-catalogue-study#quote-form" className="d-button">Request measurements by size</Link>
+              : <Link href="/contact" className="d-button">Discuss your collection</Link>}
           </section>
           <RelatedManufacturers slugs={article.relatedManufacturers} />
         </article>

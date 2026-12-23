@@ -42,6 +42,38 @@ export type BuyerBrief = {
   split?: { code: string; labels: string[] };
 };
 
+// These are editable questions, never accepted commercial terms or selected models.
+const enquiryTemplates = new Map<string, BuyerBrief>();
+const factoryReview = {
+  topic: "Factory review",
+  notes: "Please confirm the production address, which steps are completed there for my style and which are outsourced. What dated inspection records or line photos can you share for review?"
+};
+enquiryTemplates.set("/factory", factoryReview);
+enquiryTemplates.set("/manufacturers/underwear-factory", factoryReview);
+enquiryTemplates.set("/manufacturers/lingerie-supplier", {
+  topic: "Lingerie stock and reorders",
+  notes: "Please give the available sizes and colours for each style. Separate current stock from repeat production, including minimums and lead times for each."
+});
+enquiryTemplates.set("/manufacturers/private-label-lingerie", {
+  topic: "Private label lingerie", route: "private-label",
+  notes: "Please quote the garment, lace trim, branded label and retail pack separately. Which changes require a new sample or a separate minimum?"
+});
+enquiryTemplates.set("/news/underwear-size-range-catalogue-study", {
+  topic: "Size range check",
+  notes: "Please confirm the available sizes for each style and send finished garment measurements, grading and tolerances for the sizes I need."
+});
+enquiryTemplates.set("/resources/traceless-vs-seamless-underwear-yoga-brands", {
+  topic: "Edge and gusset comparison",
+  notes: "Please confirm the leg edge and gusset attachment for each style. Can I compare samples in the same size and review wash checks for the joins?"
+});
+const firstOrder = {
+  topic: "First order planning",
+  notes: "Please compare available stock with a branded first run. List size and colour restrictions, sample costs, minimums for each component and the steps needed before a repeat order."
+};
+enquiryTemplates.set("/resources/underwear-manufacturer-for-startup-brands", firstOrder);
+enquiryTemplates.set("/guides/starting-an-underwear-brand", firstOrder);
+enquiryTemplates.set("/guides", firstOrder);
+
 // Only known entry points can seed the form. Never copy arbitrary URL text into an inquiry.
 export function resolveBrief(search: Pick<URLSearchParams, "get">): BuyerBrief | undefined {
   const from = search.get("from") || "/resources/" + (search.get("resource") || "");
@@ -90,6 +122,7 @@ export function resolveBrief(search: Pick<URLSearchParams, "get">): BuyerBrief |
     notes: "Please confirm the first pattern fee, revision process and minimums for the proposed fabric and trims." };
   if (from === seamlessPath) return { topic: "Seamless development", womens: true,
     notes: "Please quote the requested gusset attachment and label changes separately and confirm the wash check for the sample." };
+  if (!productId && !search.get("plan")) return enquiryTemplates.get(from);
   return;
 }
 

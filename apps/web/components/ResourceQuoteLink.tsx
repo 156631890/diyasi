@@ -11,7 +11,7 @@ type ResourceQuoteLinkProps = {
 export default function ResourceQuoteLink({ resourceSlug }: ResourceQuoteLinkProps) {
   return (
     <Link
-      href={buildResourceQuoteHref(resourceSlug)}
+      href={buildResourceQuoteHref(resourceSlug) + "#quote-form"}
       className="btn btn-primary"
       onClick={() => trackConversionEvent("resource_to_quote")}
     >

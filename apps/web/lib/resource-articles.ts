@@ -1,4 +1,4 @@
-import { buyerUpdateDate, buyerUpdatePaths } from "@/lib/buyer-update";
+import { buyerReviewDate } from "@/lib/buyer-update";
 import type { ExamplePart } from "@/components/ModelExample";
 import articles from "@/data/resource-articles.json";
 import { catalogProducts } from "./catalog-source";
@@ -22,7 +22,7 @@ export const resourceArticles: ResourceArticle[] = articles.map((article) => ({
   coverImage:
     catalogProducts.find((p) => p.model_number === article.models[0])
       ?.image_url ?? "/media/editorial/cotton-lace-story.png",
-  updatedAt: buyerUpdatePaths.has("/resources/" + article.slug) ? (article.updatedAt > buyerUpdateDate ? article.updatedAt : buyerUpdateDate) : article.updatedAt,
+  updatedAt: buyerReviewDate("/resources/" + article.slug, article.updatedAt),
 }));
 
 // Preserve migrated source data for the receiving service page.

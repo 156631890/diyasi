@@ -1,5 +1,30 @@
 // Only pages with a substantive change in this release.
 export const buyerUpdateDate = "2026-12-12";
+const december23Updates = new Set([
+  "/buying-questions",
+  "/contact",
+  "/es/fabricante-ropa-interior-china",
+  "/es/productos/cotton-thongs",
+  "/es/productos/high-waist",
+  "/es/productos/lace-underwear",
+  "/es/productos/mens-boxer-briefs",
+  "/es/productos/mens-underwear",
+  "/es/productos/thongs",
+  "/es/productos/womens-panties",
+  "/factory",
+  "/fr",
+  "/guides",
+  "/it",
+  "/manufacturers/lingerie-supplier",
+  "/manufacturers/private-label-lingerie",
+  "/manufacturers/underwear-factory",
+  "/news/underwear-size-range-catalogue-study",
+  "/resources/traceless-vs-seamless-underwear-yoga-brands",
+  "/resources/underwear-manufacturer-for-startup-brands",
+  "/manufacturers",
+  "/products/lace-underwear",
+  "/products/seamless-underwear",
+]);
 const december19Updates = new Set([
   "/products",
   "/products/womens-panties",
@@ -15,10 +40,13 @@ const december19Updates = new Set([
   "/news/underwear-size-range-catalogue-study",
 ]);
 export function buyerReviewDate(path: string, original: string) {
-  const review = december19Updates.has(path) ? "2026-12-19" : buyerUpdatePaths.has(path) ? buyerUpdateDate : "";
+  const review = december23Updates.has(path) ? "2026-12-23"
+    : december19Updates.has(path) ? "2026-12-19"
+    : buyerUpdatePaths.has(path) ? buyerUpdateDate : "";
   return review > original ? review : original;
 }
 export const buyerUpdatePaths = new Set<string>([
+  ...december23Updates,
   ...december19Updates,
   "/resources/gusset-construction-womens-underwear-comfort-qc",
   "/resources/bikini-vs-brazilian-underwear",

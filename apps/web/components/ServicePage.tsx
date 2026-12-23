@@ -49,6 +49,13 @@ export default function ServicePage({
         <section className="d-service-intro">
           <h2>{page.introTitle}</h2>
           <p>{page.intro}</p>
+          {path === "/factory" && (
+            <p>
+              Match the <Link className="underline" href="/about">company name and Yiwu address</Link>{" "}
+              on your quotation to the site handling your order. For a sample inspection,
+              record the model, size, lot and approved revision next to each photo.
+            </p>
+          )}
         </section>
         {path === "/factory" && <ServiceDecision path={path} />}
         <BuyingChoices path={path} />
@@ -160,8 +167,8 @@ export default function ServicePage({
           A style, a fabric, a first collection. Share your starting point and
           we’ll help you work through the details.
         </p>
-        <Link href="/contact#quote-form" className="d-button">
-          {page.ctaLabel ?? "Start a conversation"}
+        <Link href={path === "/factory" ? "/contact?from=%2Ffactory#quote-form" : "/contact#quote-form"} className="d-button">
+          {path === "/factory" ? "Request a factory review" : page.ctaLabel ?? "Start a conversation"}
         </Link>
       </section>
     </main>
