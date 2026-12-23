@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Image from "next/image";
 import type { CatalogProduct } from "@/lib/catalog-source";
 import s from "./HomeCollection.module.css";
@@ -12,8 +13,8 @@ const materialStories = [
 export default function HomeCollection({ products }: { products: CatalogProduct[] }) {
   const byModel = (model: string) => products.find(p => p.model_number === model)!;
   const shapes = [
-    { name: "Bikini", detail: "The everyday essential", model: "DYS201", href: "/products?q=bikini" },
-    { name: "Brazilian", detail: "A little less coverage", model: "LS006", href: "/products?q=brazilian" },
+    { name: "Bikini", detail: "The everyday essential", model: "DYS201", href: "/products/bikini-panties" },
+    { name: "Brazilian", detail: "A little less coverage", model: "LS006", href: "/products/brazilian-panties" },
     { name: "Thong", detail: "A minimal silhouette", model: "DYS224", href: "/products/thongs" },
     { name: "High waist", detail: "A higher-rise fit", model: "DYS219", href: "/products/high-waist" },
     { name: "Seamless", detail: "Considered, clean edges", model: "DYS323", href: "/products/seamless-underwear" },
@@ -27,9 +28,9 @@ export default function HomeCollection({ products }: { products: CatalogProduct[
         <div className={s.heroCaption}><span>COTTON · LACE · SEAMLESS</span><span>THE MATERIAL MOOD / 01</span></div>
       </section>
       <nav className={s.benefits} aria-label="Choose a sourcing route">
-        <a href="/manufacturers/low-moq-underwear-manufacturer"><strong>Ready stock</strong><span>Check 100–120 pieces and size mix</span></a>
-        <a href="/manufacturers/private-label-underwear-manufacturer"><strong>Private label</strong><span>Choose a style, label and pack</span></a>
-        <a href="/manufacturers/custom-underwear-manufacturer"><strong>Custom design</strong><span>Price a new pattern and materials</span></a>
+        <Link prefetch={false} href="/manufacturers/low-moq-underwear-manufacturer"><strong>Ready stock</strong><span>Check 100–120 pieces and size mix</span></Link>
+        <Link prefetch={false} href="/manufacturers/private-label-underwear-manufacturer"><strong>Private label</strong><span>Choose a style, label and pack</span></Link>
+        <Link prefetch={false} href="/manufacturers/custom-underwear-manufacturer"><strong>Custom design</strong><span>Price a new pattern and materials</span></Link>
       </nav>
       <section className={s.section} id="collection">
         <div className={s.heading}><div><p className={s.eyebrow}>FIND YOUR FIT</p><h2>Underwear manufacturer <em>for boutiques.</em></h2></div><a className={s.textLink} href={`${live}/manufacturers`}>Compare OEM manufacturing routes</a></div>

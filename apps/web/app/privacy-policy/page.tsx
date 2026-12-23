@@ -16,7 +16,7 @@ export default function PrivacyPolicyPage() {
   ]);
 
   return (
-    <main className="container-shell py-10">
+    <main id="main-content" className="container-shell py-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}

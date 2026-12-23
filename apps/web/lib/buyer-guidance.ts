@@ -32,6 +32,42 @@ export const collectionBuyingGuides: Record<string, BuyingGuide> = {
     checks: ["Compare front and back coverage across the same size before choosing a bikini, Brazilian brief or thong.", "Confirm the body, lace and gusset compositions separately; a cotton gusset does not mean the whole garment is cotton.", "Ask for a size/color allocation and a separate quote for labels or packaging. Catalogue quantities do not set every custom-component minimum."],
     links: [{ label: "Types of underwear for women: compare shapes", href: "/news/types-of-underwear-for-women" }, moqGuide, sizeGuide, gussetGuide, { label: "Bikini vs Brazilian underwear coverage", href: "/resources/bikini-vs-brazilian-underwear" }, { label: "Women's cotton thong underwear", href: "/products/cotton-thongs" }],
   },
+  "bikini-panties": {
+    heading: "How to choose a cotton bikini pattern",
+    intro: "Start with low-rise DYS201 and regular-rise DYS202 in the same size. If your customer prefers the higher waistband, compare DYS202 with DYS206 to choose the leg opening and side depth.",
+    checks: [
+      "Lay each sample flat without stretching it. Measure from the same point on the gusset to the top of the front waistband.",
+      "Record the side seam length and leg opening for both regular-rise styles. Check where the leg elastic sits when the wearer is seated.",
+      "Repeat the measurements after washing. Keep the approved size, colour and model number with the results for repeat orders.",
+    ],
+    links: [
+      guide("bikini-vs-brazilian-underwear", "Compare bikini and Brazilian coverage"),
+      { label: "Browse Brazilian panties", href: "/products/brazilian-panties" },
+      cottonGuide, sizeGuide,
+    ],
+    faq: [
+      ["Which bikini briefs use combed cotton?", "DYS202 and DYS206 list 95% combed cotton and 5% spandex. DYS201 lists 95% cotton and 5% spandex without specifying the yarn preparation."],
+      ["Can I use one size chart for both bikini rises?", "All three models list S through XL. Compare the finished waist, front rise and leg opening at each size before sharing a chart across styles."],
+    ],
+  },
+  "brazilian-panties": {
+    heading: "Choosing a Brazilian brief by finish and rear coverage",
+    intro: "For a mid-low waist, compare the lace trim and cotton-rich body of LS006 with seamless DYS306. For a lower waist, DYS323 and DYS311 let you compare two ways of attaching the cotton gusset.",
+    checks: [
+      "Compare the back panels at the same point below the waistband. Record where the lower edge sits when the wearer stands and sits.",
+      "On LS006, check how the lace stretches against the cotton body and whether the trim lies flat at each opening.",
+      "After washing DYS323, check for lifting around the bonded gusset. On DYS311, check whether the stitching rubs or puckers.",
+    ],
+    links: [
+      guide("bikini-vs-brazilian-underwear", "How Brazilian coverage differs from a bikini"),
+      { label: "Browse cotton bikini panties", href: "/products/bikini-panties" },
+      gussetGuide, seamlessGuide,
+    ],
+    faq: [
+      ["Which Brazilian styles have a cotton body?", "LS006 lists a 95% cotton and 5% spandex body with separate stretch lace. DYS306, DYS311 and DYS323 use an 80% polyamide and 20% spandex body with a cotton gusset."],
+      ["Does a seamless Brazilian brief have stitching at the gusset?", "DYS311 has a stitched cotton gusset. Choose DYS323 as the bonded reference and ask for an inside view of each sample before approving the finish."],
+    ],
+  },
   "cotton-underwear": {
     heading: "Planning a private-label cotton underwear range",
     intro: "The current cotton styles list a 95% cotton / 5% spandex body. Compare bikinis, briefs, boyshorts and thongs using actual measurements and waistband construction, then request the selected model numbers for sampling.",

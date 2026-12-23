@@ -16,7 +16,7 @@ export default function ReturnPolicyPage() {
   ]);
 
   return (
-    <main className="container-shell py-10">
+    <main id="main-content" className="container-shell py-10">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
 
       <section className="hero-panel p-7 md:p-10 lg:p-12">

@@ -12,6 +12,26 @@ export const collections = [
     imageModel: "LS006",
   },
   {
+    slug: "bikini-panties",
+    title: "Wholesale Women's Bikini Panties",
+    seoTitle: "Wholesale Bikini Panties | Low & Regular Rise Cotton",
+    short: "Bikini",
+    eyebrow: "Two rises, three cuts",
+    description:
+      "Compare three women's cotton bikini briefs for wholesale. Check low and regular rises, leg openings and waistband fit before choosing samples for your range.",
+    imageModel: "DYS201",
+  },
+  {
+    slug: "brazilian-panties",
+    title: "Wholesale Brazilian Panties",
+    seoTitle: "Wholesale Brazilian Panties | Lace Trim & Seamless",
+    short: "Brazilian",
+    eyebrow: "A closer look at coverage",
+    description:
+      "Compare lace-trim cotton and seamless Brazilian panties for wholesale. Choose a rise, check rear coverage and compare bonded and stitched cotton gussets.",
+    imageModel: "LS006",
+  },
+  {
     slug: "cotton-underwear",
     title: "Wholesale Cotton Underwear",
     seoTitle: "Wholesale Cotton Underwear | Briefs, Bikinis & Thongs",
@@ -98,6 +118,10 @@ export function findCollection(slug: string) {
 }
 export function matchesCollection(product: CatalogProduct, slug: string) {
   if (slug === "womens-panties") return product.gender === "women";
+  if (slug === "bikini-panties")
+    return product.gender === "women" && product.fit === "Bikini";
+  if (slug === "brazilian-panties")
+    return product.gender === "women" && product.fit === "Brazilian";
   if (slug === "cotton-thongs")
     return product.collection === "cotton-underwear" &&
       /thong|tanga|string/i.test(product.fit);
