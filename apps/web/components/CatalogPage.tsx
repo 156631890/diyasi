@@ -1,3 +1,4 @@
+import TradeQuote from "./TradeQuote";
 import { BuyingChoices, WholesalePlan } from "@/components/BuyingChoices";
 import SeamlessGrid from "@/components/SeamlessGrid";
 import { StylePair } from "@/components/BuyerTools";
@@ -160,6 +161,7 @@ export default function CatalogPage({
             {collection?.eyebrow ?? "The DIYASI wardrobe"}
           </p>
           <h1>{title}</h1>
+          {page === 1 && !q && <TradeQuote path={path} />}
           {collection && (
             <p>
               <Link className="d-text-link" href={`/manufacturers/${collectionManufacturers[collection.slug] ?? "custom-underwear-manufacturer"}`}>

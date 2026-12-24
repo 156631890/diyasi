@@ -1,3 +1,4 @@
+import { ADS_ID, clearPaidStorage, firstSavedQuote, paidAllowed, paidLanding, sendPaidEvent, setPaidChoice } from "./paid-measurement";
 import { isPublicPath, getPublicProduct as getIndexableProduct, pageLocale } from "./public-routing";
 
 export const ANALYTICS_ID = "G-ZWC86GDCXY";
@@ -17,6 +18,8 @@ const events = new Set([
   "quote_submit_failed",
   "quote_submitted",
   "whatsapp_started",
+  "email_started",
+  "brief_opened",
   "product_inquiry_started",
   "resource_to_quote",
   "sample_added",
@@ -31,6 +34,7 @@ type AnalyticsWindow = Window & {
   "ga-disable-G-ZWC86GDCXY"?: boolean;
 };
 let initialized = false;
+let adConfigured = false;
 
 export function getAnalyticsConsent(): AnalyticsConsent {
   if (typeof window === "undefined") return null;
@@ -73,7 +77,18 @@ export function startAnalytics() {
   if (getAnalyticsConsent() !== "granted") return;
   const target = window as AnalyticsWindow;
   target[`ga-disable-${ANALYTICS_ID}`] = false;
-  if (initialized) return;
+  const paid = paidAllowed();
+  if (initialized) {
+    if (paid !== adConfigured) {
+      if (!paid) {
+        clearPaidStorage();
+        target.gtag?.("consent", "update", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
+      }
+      window.location.reload();
+    }
+    return;
+  }
+  adConfigured = paid;
   initialized = true;
   target.dataLayer = target.dataLayer || [];
   target.gtag = function () {
@@ -81,11 +96,13 @@ export function startAnalytics() {
   };
   target.gtag("consent", "default", {
     analytics_storage: "granted",
-    ad_storage: "denied",
-    ad_user_data: "denied",
+    ad_storage: paid ? "granted" : "denied",
+    ad_user_data: paid ? "granted" : "denied",
     ad_personalization: "denied",
   });
   target.gtag("js", new Date());
+  const landing = paidLanding(safeAnalyticsContext(window.location.pathname)?.page_location || origin, window.location.search);
+  target.gtag("set", { allow_ad_personalization_signals: false, page_referrer: safeReferrer(), page_location: landing });
   target.gtag("config", ANALYTICS_ID, {
     send_page_view: false,
     allow_google_signals: false,
@@ -95,15 +112,21 @@ export function startAnalytics() {
     page_referrer: safeReferrer(),
     cookie_flags: "SameSite=Lax;Secure",
   });
+  if (paid) target.gtag("config", ADS_ID, {
+    page_location: landing, page_referrer: safeReferrer(), allow_ad_personalization_signals: false,
+    allow_enhanced_conversions: false, send_page_view: false,
+  });
   const script = document.createElement("script");
   script.id = "diyasi-ga4";
   script.async = true;
   script.src = `https://www.googletagmanager.com/gtag/js?id=${ANALYTICS_ID}`;
-  document.head.appendChild(script);
+  if (!window.location.hostname || window.location.hostname === "www.yiwudiyasidress.com" || window.location.hostname === "yiwudiyasidress.com")
+    document.head.appendChild(script);
 }
 
 export function setAnalyticsConsent(value: Exclude<AnalyticsConsent, null>) {
   try {
+    if (value === "denied") setPaidChoice(false);
     window.localStorage.setItem(CONSENT_KEY, value);
   } catch {
     return;
@@ -116,6 +139,8 @@ export function stopAnalytics() {
   if (typeof window === "undefined") return;
   const target = window as AnalyticsWindow;
   target[`ga-disable-${ANALYTICS_ID}`] = true;
+  clearPaidStorage();
+  if (initialized) target.gtag?.("consent","update",{ analytics_storage: "denied", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
   // Also called after a storage event: revoke collection in other open tabs.
   for (const cookie of document.cookie.split(";")) {
     const name = cookie.split("=")[0].trim();
@@ -131,13 +156,13 @@ export function stopAnalytics() {
   if (initialized) window.location.reload();
 }
 
-export function trackAnalyticsEvent(name: string, projectRoute?: string, productId?: string) {
+export function trackAnalyticsEvent(name: string, projectRoute?: string, productId?: string, receipt?: string) {
   if (!events.has(name) || getAnalyticsConsent() !== "granted") return;
   const context = safeAnalyticsContext(
     window.location.pathname,
     window.location.search,
   );
-  if (!context) return;
+  if (!context || (name === "quote_submitted" && !firstSavedQuote(receipt))) return;
   startAnalytics();
   const route = [
     "ready-stock",
@@ -155,9 +180,12 @@ export function trackAnalyticsEvent(name: string, projectRoute?: string, product
   }
   (window as AnalyticsWindow).gtag?.("event", name, {
     ...context,
+    send_to: ANALYTICS_ID,
+    ...(name === "page_view" ? { page_location: paidLanding(context.page_location,window.location.search) } : {}),
     ...(selectedProduct ? { product_id: selectedProduct.id, item_name: selectedProduct.title } : {}),
     page_referrer: safeReferrer(),
     ...(route ? { project_route: route } : {}),
     transport_type: "beacon",
   });
+  if (adConfigured) sendPaidEvent((window as AnalyticsWindow).gtag, name, context.page_location, safeReferrer(), receipt);
 }

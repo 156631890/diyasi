@@ -125,6 +125,18 @@ for (const [path, { topic, notes }] of articleRequests) {
 export function resolveBrief(search: Pick<URLSearchParams, "get">): BuyerBrief | undefined {
   const from = search.get("from") || "/resources/" + (search.get("resource") || "");
   const productId = search.get("productId");
+  if (search.get("plan") === "trade" && search.get("samples") !== "1" && !productId) {
+    const qty = search.get("units") || "";
+    const quantity = /^[1-9][0-9]{0,6}$/.test(qty) ? qty : "";
+    if (from === labelPath) return { topic: "Branded sample", route: "private-label", womens: true, quantity,
+      notes: "Please itemise the base style, waistband, care label and packaging. Confirm minimums and the cost of a branded sample." };
+    if (from === oemPath) return { topic: "Custom pattern", route: "full-oem", womens: true, quantity,
+      notes: "Please outline the first pattern fee, fit revisions and fabric minimums. How can I share my sketch or tech pack?" };
+    if (from === "/products/womens-panties") return { topic: "Wholesale assortment", route: "ready-stock", womens: true, quantity,
+      notes: "Please check available colours and sizes by style. Quote sample cost, unit price and freight separately." };
+    if (from === "/products/seamless-underwear") return { topic: "Laser-cut sample comparison", route: "ready-stock", womens: true, quantity,
+      notes: "Please compare the DYS323 bonded gusset with the DYS314 stitched gusset. Confirm sample sizes, unit prices and availability." };
+  }
   if (search.get("samples") === "1") {
     if (from === "/resources/gusset-construction-womens-underwear-comfort-qc" || from === "/resources/bikini-vs-brazilian-underwear" || from === "/products/seamless-underwear" || from === seamlessPath)
       return { topic: "Sample comparison", womens: true, notes: "Please confirm which matching sample sizes are available and quote each selected style separately." };

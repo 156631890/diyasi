@@ -9,8 +9,11 @@ import {
   setAnalyticsConsent,
   safeAnalyticsContext,
   trackAnalyticsEvent,
+  startAnalytics,
   stopAnalytics,
 } from "@/lib/analytics";
+
+import { ADS_CHOICE, paidAllowed, setPaidChoice } from "@/lib/paid-measurement";
 
 function subscribe(callback: () => void) {
   window.addEventListener("diyasi-consent-change", callback);
@@ -30,7 +33,15 @@ export default function AnalyticsConsent() {
     serverConsent,
   );
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [allowAds, setAllowAds] = useState(false);
   const lastPath = useRef("");
+  useEffect(() => {
+    function sync(event: StorageEvent) {
+      if (event.key === ADS_CHOICE && getAnalyticsConsent() === "granted") startAnalytics();
+    }
+    window.addEventListener("storage",sync);
+    return () => window.removeEventListener("storage",sync);
+  }, []);
   const ru = pathname === "/ru" || pathname.startsWith("/ru/");
   const spanish = pathname === "/es" || pathname.startsWith("/es/");
   useEffect(() => {
@@ -52,8 +63,11 @@ export default function AnalyticsConsent() {
   useEffect(() => {
     if (consent !== "granted") return;
     function trackChoice(event: MouseEvent) {
-      const anchor = event.target instanceof Element ? event.target.closest("main a") : null;
-      if (!(anchor instanceof HTMLAnchorElement) || anchor.origin !== window.location.origin) return;
+      const anchor = event.target instanceof Element ? event.target.closest("a") : null;
+      if (!(anchor instanceof HTMLAnchorElement)) return;
+      if (anchor.protocol === "mailto:") { trackAnalyticsEvent("email_started"); return; }
+      if (anchor.origin !== window.location.origin) return;
+
       const path = anchor.pathname;
       if (anchor.dataset.sizeChart) {
         const product = getPublicProduct(anchor.dataset.sizeChart);
@@ -65,13 +79,23 @@ export default function AnalyticsConsent() {
         if (product) trackAnalyticsEvent("model_link_clicked", undefined, product.id);
       }
     }
+    function trackBrief(e: Event) {
+      if (e.target instanceof HTMLFormElement && e.target.dataset.tradeRoute)
+        trackAnalyticsEvent("brief_opened", e.target.dataset.tradeRoute);
+    }
     document.addEventListener("click", trackChoice, true);
-    return () => document.removeEventListener("click", trackChoice, true);
+    document.addEventListener("submit", trackBrief, true);
+    return () => {
+      document.removeEventListener("click", trackChoice, true);
+      document.removeEventListener("submit", trackBrief, true);
+    };
   }, [consent]);
 
   if (!safeAnalyticsContext(pathname)) return null;
   function choose(value: "granted" | "denied") {
+    setPaidChoice(value === "granted" && allowAds);
     setAnalyticsConsent(value);
+    if (value === "granted") startAnalytics();
     setSettingsOpen(false);
   }
   return (
@@ -79,7 +103,7 @@ export default function AnalyticsConsent() {
       <button
         className="d-cookie-settings"
         type="button"
-        onClick={() => setSettingsOpen(true)}
+        onClick={() => { setAllowAds(paidAllowed()); setSettingsOpen(true); }}
       >
         {ru ? "Настройки cookies" : spanish ? "Preferencias de cookies" : "Cookie preferences"}
       </button>
@@ -102,6 +126,10 @@ export default function AnalyticsConsent() {
                 {ru ? "Политика конфиденциальности (EN)" : spanish ? "Privacidad" : "Privacy policy"}
               </a>
             </p>
+            <label className="d-measure-choice">
+              <input type="checkbox" checked={allowAds} onChange={e => setAllowAds(e.currentTarget.checked)} />
+              <span>{ru ? "Также разрешить Google Ads измерять переходы по рекламе, клики и сохранённые запросы с помощью файлов cookie. Без персонализации." : spanish ? "Permitir también que Google Ads use cookies para medir clics y consultas guardadas. Sin personalización." : "Also allow Google Ads to use cookies and click IDs to measure contact clicks and saved quotes. No personalised ads."}</span>
+            </label>
           </div>
           <div className="d-cookie-actions">
             <button
@@ -116,7 +144,7 @@ export default function AnalyticsConsent() {
               className="d-button"
               onClick={() => choose("granted")}
             >
-              {ru ? "Разрешить аналитику" : spanish ? "Permitir estadísticas" : "Allow analytics"}
+              {allowAds ? (ru ? "Принять выбранное" : spanish ? "Permitir selección" : "Allow selected") : (ru ? "Разрешить аналитику" : spanish ? "Permitir estadísticas" : "Allow analytics")}
             </button>
           </div>
         </section>

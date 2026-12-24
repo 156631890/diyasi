@@ -20,6 +20,7 @@ export type ConversionEventContext = {
   locale?: string;
   projectRoute?: string;
   productId?: string;
+  receipt?: string;
 };
 
 export type WhatsAppContext = {
@@ -109,7 +110,7 @@ export function trackConversionEvent(
     new CustomEvent("diyasi-conversion", { detail: { event } }),
   );
 
-  trackAnalyticsEvent(event, context.projectRoute, event === "quote_submitted" ? context.productId : undefined);
+  trackAnalyticsEvent(event, context.projectRoute, event === "quote_submitted" ? context.productId : undefined, context.receipt);
   if (
     process.env.NEXT_PUBLIC_ENABLE_CONVERSION_BACKEND !== "true" ||
     getAnalyticsConsent() !== "granted"

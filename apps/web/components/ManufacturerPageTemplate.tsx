@@ -1,3 +1,4 @@
+import TradeQuote from "./TradeQuote";
 import { modelMentions } from "@/lib/buyer-comparisons";
 import { BuyingChoices } from "@/components/BuyingChoices";
 import { stockLink } from "@/lib/buyer-brief";
@@ -47,7 +48,7 @@ export default function ManufacturerPageTemplate({page}:{page:ManufacturerPage})
     <JsonLd data={{"@context":"https://schema.org","@type":page.assessmentOnly?"WebPage":"Service","@id":absoluteUrl(manufacturerPath(page.slug))+"#service",name:page.h1,...(!page.assessmentOnly?{serviceType:page.h1,provider:{"@id":ORGANIZATION_ID},areaServed:companyInfo.exportMarkets}:{}),description:page.intro,url:absoluteUrl(manufacturerPath(page.slug))}}/>
     {mentions && <JsonLd data={{"@context":"https://schema.org","@type":"WebPage",url:absoluteUrl(path),name:page.h1,mainEntity:{"@id":absoluteUrl(path)+"#service"},mentions}}/>}
     <JsonLd data={{"@context":"https://schema.org","@type":"FAQPage",mainEntity:manufacturerFaq(page).map(([q,a])=>({"@type":"Question",name:q,acceptedAnswer:{"@type":"Answer",text:a}}))}}/>
-    <header className="d-article-head"><nav className="d-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/manufacturers">Manufacturers</Link></nav><p className="d-eyebrow">{page.assessmentOnly ? "Category feasibility enquiry" : "Manufacturing & sourcing"}</p><h1>{page.h1}</h1><p>{page.description}</p><p className="d-fineprint">By <Link href="/about">DIYASI</Link> · Published <time dateTime="2026-10-31">31 October 2026</time> · Updated <time dateTime={updatedAt}>{updatedDate}</time></p></header>
+    <header className="d-article-head"><nav className="d-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/manufacturers">Manufacturers</Link></nav><p className="d-eyebrow">{page.assessmentOnly ? "Category feasibility enquiry" : "Manufacturing & sourcing"}</p><h1>{page.h1}</h1><p>{page.description}</p><TradeQuote path={path} /><p className="d-fineprint">By <Link href="/about">DIYASI</Link> · Published <time dateTime="2026-10-31">31 October 2026</time> · Updated <time dateTime={updatedAt}>{updatedDate}</time></p></header>
     <ServiceDecision path={path} />
     <BuyingChoices path={path} />
     <div className="d-article-layout"><aside className="d-article-aside"><p className="d-eyebrow">Plan your order</p><nav aria-label="Page contents"><a href="#specifications">Specifications</a><a href="#decision-record">Approval checklist</a><a href="#production">Order workflow</a>{migrated && <a href="#sourcing-notes">Buying guide</a>}<a href="#questions">Questions</a></nav><Link className="d-text-link" href={`/contact?from=${encodeURIComponent(path)}#quote-form`}>Discuss your brief</Link></aside>

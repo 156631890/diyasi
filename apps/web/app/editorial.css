@@ -2311,3 +2311,9 @@ details[open] > .d-disclosure::after {
 @media(max-width:760px) { .d-cookie-banner { flex-direction:column; align-items:stretch; padding:16px; gap:12px; bottom:8px; left:8px; right:8px; } .d-cookie-actions button { flex:1; } }
 
 .d-sourcing-hub-copy{max-width:920px;margin:0 auto 64px}.d-sourcing-hub-copy>p+p{margin-top:20px}
+
+.d-cookie-banner { max-height: 82dvh; overflow-y: auto; }
+.d-cookie-banner .d-measure-choice { display:flex; gap:9px; align-items:flex-start; margin-top:10px; font-size:13px; line-height:1.5; }
+.d-measure-choice input { width:17px; height:17px; flex-shrink:0; accent-color: #582e38; margin-top:2px; }
+.d-cookie-actions { flex-wrap:wrap; }
+@media (min-width: 740px) { .d-catalog-intro .d-eyebrow ~ aside { margin-left: 0; } }

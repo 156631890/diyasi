@@ -1,3 +1,4 @@
+import { campaignReference } from "./paid-measurement";
 import { isPublicPath, getPublicProduct } from "./public-routing";
 // Context is attached only when the buyer submits a form. No browsing-history cookie.
 export function inquiryPageContext() {
@@ -14,7 +15,9 @@ export function inquiryPageContext() {
   const from = current.searchParams.get("from");
   if (from && isPublicPath(from)) relatedPath = from;
   const modelPath = /^\/products\/([^/]+)$/.exec(current.pathname)?.[1];
+  const ad = campaignReference();
   return {
+    ...(ad ? { paid_source: ad } : {}),
     source_path: current.pathname,
     related_path: relatedPath,
     product_id: getPublicProduct(modelPath || current.searchParams.get("productId") || "")?.id || "",

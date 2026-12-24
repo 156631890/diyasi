@@ -38,7 +38,7 @@ export default function PrivacyPolicyPage() {
           </h2>
           <p className="page-reference-body mt-4 text-[#5f6b66]">
             With your permission, we use Google Analytics 4 to measure page and
-            product views, sample selections, WhatsApp link clicks, and quotation form starts,
+            product views, sample selections, WhatsApp and email link clicks, and quotation form starts,
             submission attempts, failures and successful saves. A WhatsApp click
             does not mean a message was sent. A submission attempt does not mean
             an inquiry was received. We do not send names, email addresses,
@@ -49,11 +49,20 @@ export default function PrivacyPolicyPage() {
             Analytics is off until you choose “Allow analytics”. Google may
             process cookie identifiers and device information to provide
             aggregated reports. We disable advertising personalization and
-            automatic form tracking, and remove query strings from page
+            automatic form tracking, and remove free-text query fields from page
             addresses sent with our events. Your cookie preference is stored in
             your browser. Use “Cookie preferences” at the bottom of any public
             page to change it; declining removes our Google Analytics cookies
-            and stops further analytics collection.
+            and stops further analytics and advertising measurement.
+          </p>
+          <p className="page-reference-body mt-4 text-[#5f6b66]">
+            Google Ads measurement is an additional, optional choice. If selected, Google can use
+            advertising cookies and click identifiers to associate an ad with a contact click or a
+            saved quotation request. A saved request uses its random reference to avoid duplicates.
+            We keep numeric campaign, ad group and creative references for the browser session and
+            can include them in the request we receive. A click alone does not confirm contact.
+            We do not send form contents or contact details to Google Ads. Personalised ads and
+            enhanced conversions are off. Change or withdraw your choice in Cookie preferences.
           </p>
           <p className="page-reference-body mt-4 text-[#5f6b66]">
             Learn how Google processes data in its{" "}

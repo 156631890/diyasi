@@ -23,6 +23,7 @@ export type InquiryDetails = {
   launch_date: string;
   source_path: string;
   related_path: string;
+  paid_source?: string;
   product_id: string;
   product_ids?: string[];
   sample_quantities?: Record<string, string>;
@@ -88,6 +89,7 @@ export function validateInquiry(value: unknown): { details: InquiryDetails; subm
       category: field("category", 150), quantity: field("quantity", 120),
       project_route: field("project_route", 100), private_label: field("private_label", 300),
       packaging: field("packaging", 300), launch_date: field("launch_date", 160),
+      ...(typeof fields.paid_source === "string" && /^\d{1,20}\/\d{1,20}_\d{1,20}$/.test(fields.paid_source) ? { paid_source: fields.paid_source } : {}),
       source_path: sourcePath, related_path: relatedPath, product_id: productId,
       ...(productIds.length ? { product_ids: productIds } : {}),
       ...(Object.keys(quantities).length ? { sample_quantities: quantities as Record<string, string> } : {}),

@@ -73,7 +73,7 @@ export async function saveInquiry(request: Request): Promise<Response> {
     if (!process.env.BLOB_READ_WRITE_TOKEN) throw new InquiryError(503, "Please contact us by email or WhatsApp.");
     checkOrigin(request);
     const { details, submissionId } = validateInquiry(await readInquiryBody(request));
-    const fingerprint = createHash("sha256").update(JSON.stringify(details)).digest("hex");
+    const fingerprint = createHash("sha256").update(JSON.stringify({ ...details, paid_source: undefined })).digest("hex");
     const id = submissionId || randomUUID();
     const path = `inquiries/${id}.json`;
     const previous = await readRecord<StoredInquiry>(path);

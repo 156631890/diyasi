@@ -27,6 +27,7 @@ export async function notifyInquiry(id: string, details: InquiryDetails): Promis
           `Name: ${details.name}`, `Email: ${details.email}`, `Company: ${details.company}`,
           `Market: ${details.country}`, `Quantity: ${details.quantity}`, `Project route: ${details.project_route}`,
           `Source: ${SITE_ORIGIN}${details.source_path}`,
+          ...(details.paid_source ? ["Google Ads reference (campaign/group_creative, unverified): " + details.paid_source] : []),
           ...(details.related_path ? [`Related page: ${SITE_ORIGIN}${details.related_path}`] : []),
           ...[...new Set([...(details.product_ids ?? []), ...(details.product_id ? [details.product_id] : [])])].map(slug => `Selected style: ${SITE_ORIGIN}/products/${slug}${details.sample_quantities?.[slug] ? ` — ${details.sample_quantities[slug]} pieces requested` : ""}`),
           "", details.message,

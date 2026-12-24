@@ -202,13 +202,16 @@ export default function QuoteFlow({
           ...(includeSamples ? { product_ids: chosen.map(p => p.slug) } : {}),
           ...(includeSamples ? { sample_quantities: Object.fromEntries(chosen.filter(p => sampleQuantities[p.slug]).map(p => [p.slug, sampleQuantities[p.slug]])) } : {}),
       };
-      submission.current = inquirySubmissionKey(submission.current, JSON.stringify(payload));
+      submission.current = inquirySubmissionKey(submission.current, JSON.stringify({ ...payload, paid_source: undefined }));
       const result = await postInquiry(payload, submission.current.id);
       if (result.kind === "saved") {
-        trackConversionEvent("quote_submitted", { projectRoute: form.projectRoute, productId: editableProductId === undefined ? undefined : model });
+
         setReference(result.id);
         setTeamNotification(result.teamNotification);
         setStatus("submitted");
+        try {
+          trackConversionEvent("quote_submitted", { receipt: result.id, projectRoute: form.projectRoute, productId: editableProductId === undefined ? undefined : model });
+        } catch { /* Analytics failure must never turn a saved quote into a failed request. */ }
         return;
       }
       if (result.kind === "unknown") { setStatus("uncertain"); return; }
