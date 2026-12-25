@@ -1838,7 +1838,13 @@
       },
       {
         "title": "Compare a first order with a reorder",
-        "text": "Run the calculation separately for each quotation. Do not remove development charges on a reorder unless the supplier confirms they will not recur. Include a previously purchased component only when it creates a new charge; keep its remaining balance in your stock record. Compare total cash committed as well as cost per sellable unit."
+        "text": "Run the calculation separately for each quotation. Do not remove development charges on a reorder unless the supplier confirms they will not recur. Include a previously purchased component only when it creates a new charge; keep its remaining balance in your stock record. Compare total cash committed as well as cost per sellable unit. If you have up to three quotes in USD for the same quantity, specification, delivery term and named place, compare the quoted subtotals before completing the landed-cost calculation. This free worksheet from the related Poppiki website project does not rank supplier quality; it excludes sample fees, possible credits and costs beyond the named delivery point.",
+        "references": [
+          [
+            "Compare supplier quotes with Poppiki’s free worksheet",
+            "https://poppiki.com/tools/quote-comparison"
+          ]
+        ]
       },
       {
         "title": "What happens to unit cost if 12 pieces cannot be sold?",
