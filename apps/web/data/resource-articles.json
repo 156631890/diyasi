@@ -2569,7 +2569,13 @@
       },
       {
         "title": "Test beyond a flat measurement",
-        "text": "Evaluate movement, breathing comfort, coverage and ease of putting the garment on and taking it off. Record the activity and test conditions. Avoid translating a single fitting result into a universal support claim."
+        "text": "Evaluate movement, breathing comfort, coverage and ease of putting the garment on and taking it off. Record the activity and test conditions. Avoid translating a single fitting result into a universal support claim. If the design uses removable pads, record the finished pocket opening, pad outline and thickness for each garment size. Compare sample components separately from the garment's movement-support test.",
+        "references": [
+          [
+            "CUPNORA: sports bra pad selection and pocket-fit checklist",
+            "https://cupnora.com/en/applications/activewear"
+          ]
+        ]
       },
       {
         "title": "Confirm a development route",
