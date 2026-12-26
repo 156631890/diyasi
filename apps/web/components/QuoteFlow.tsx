@@ -95,7 +95,7 @@ export default function QuoteFlow({
     "ready" | "submitting" | "submitted" | "failed" | "uncertain"
   >("ready");
   const [teamNotification, setTeamNotification] = useState<"accepted" | "failed" | "pending_setup" | "unknown">("unknown");
-  const [sampleQuantities, setSampleQuantities] = useState<Record<string, string>>({});
+  const { sampleQuantities, setSampleQuantities } = samples;
   const [routeMissing, setRouteMissing] = useState(false);
   const [form, setForm] = useState<FormState>({
     role: "",

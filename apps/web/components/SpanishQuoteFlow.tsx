@@ -40,7 +40,7 @@ function SpanishForm({locale}: {locale:"es"|"ru"}) {
     "ready" | "submitting" | "submitted" | "failed" | "uncertain"
   >("ready");
   const [teamNotification, setTeamNotification] = useState<"accepted" | "failed" | "pending_setup" | "unknown">("unknown");
-  const [sampleQuantities, setSampleQuantities] = useState<Record<string, string>>({});
+  const { sampleQuantities, setSampleQuantities } = samples;
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();

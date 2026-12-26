@@ -68,7 +68,7 @@ export const spanishBuyingGuidance: Record<string, { title: string; body: string
   "/es/minimo-pedido-ropa-interior": {
     title: "Separe prendas, etiquetas y empaque",
     body: "Muchas fichas del catálogo indican 120 unidades por modelo, con mezcla de tallas y colores sujeta a confirmación. Esto no establece el mínimo para una cintura tejida, un tejido teñido a medida o una caja impresa. Pida el desglose de cada componente y confirme cómo se usarán los sobrantes en una reposición.",
-    links: [{ label: "Opciones de empaque personalizado", href: "/es/empaque-personalizado" }, { label: "Preparar una cotización", href: "/es/contacto" }],
+    links: [{ label: "Cómo repartir 120 unidades por talla y color", href: "/es/guides/underwear-moq-explained" }, { label: "Opciones de empaque personalizado", href: "/es/empaque-personalizado" }, { label: "Preparar una cotización", href: "/es/contacto" }],
   },
   "/es/ropa-interior-sin-costuras": {
     title: "Corte láser y refuerzo: qué revisar en la muestra",
@@ -78,7 +78,7 @@ export const spanishBuyingGuidance: Record<string, { title: string; body: string
   "/es/fabricante-ropa-interior-china": {
     title: "¿Basta con cambiar la etiqueta de DYS201?",
     body: "Si conserva el patrón de DYS201, envíe el diseño de la etiqueta, sus medidas y una foto del lugar donde debe ir. Pida el mínimo de etiquetas por separado. Si también desea cambiar el tiro, marque la nueva medida en la ficha y solicite el coste de ajustar el patrón y preparar otra muestra.",
-    links: [{ label: "Requisitos de cantidad", href: "/es/minimo-pedido-ropa-interior" }, { label: "Fábrica e inspección", href: "/es/fabrica-y-control-de-calidad" }],
+    links: [{ label: "Desglosar el coste de una prenda de marca propia", href: "/es/guides/underwear-manufacturing-cost" }, { label: "Requisitos de cantidad", href: "/es/minimo-pedido-ropa-interior" }, { label: "Fábrica e inspección", href: "/es/fabrica-y-control-de-calidad" }],
   },
   "/es/empaque-personalizado": {
     title: "Apruebe el empaque con la prenda real",
@@ -88,7 +88,7 @@ export const spanishBuyingGuidance: Record<string, { title: string; body: string
   "/es/fabrica-y-control-de-calidad": {
     title: "Use criterios de inspección verificables",
     body: "Indique puntos de medición, tolerancias y defectos a revisar en la muestra aprobada. La inspección de confección, los ensayos del producto y una auditoría social cubren cuestiones diferentes. Solicite documentos vigentes con el titular y alcance correspondientes al pedido.",
-    links: [{ label: "Desarrollo de marca propia", href: "/es/fabricante-ropa-interior-china" }, { label: "Empaque y etiquetado", href: "/es/empaque-personalizado" }],
+    links: [{ label: "Qué revisar en cada etapa de fabricación", href: "/es/guides/underwear-manufacturing-process" }, { label: "Desarrollo de marca propia", href: "/es/fabricante-ropa-interior-china" }, { label: "Empaque y etiquetado", href: "/es/empaque-personalizado" }],
   },
   "/es/contacto": {
     title: "Qué enviar para recibir una propuesta comparable",
