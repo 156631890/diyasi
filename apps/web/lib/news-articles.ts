@@ -1,5 +1,6 @@
 import { buyerReviewDate } from "./buyer-update";
 import type { ExamplePart } from "@/components/ModelExample";
+import fitNotes from "@/data/fit-field-notes.json";
 import articles from "@/data/news-articles.json";
 import insights from "@/data/industry-insights.json";
 import buyerResearch from "@/data/buyer-research-articles.json";
@@ -29,7 +30,7 @@ type NewsSourceArticle = {
   faq?: string[][];
 };
 export type NewsArticle = Omit<NewsSourceArticle, "coverImage"> & { coverImage: string };
-const sourceArticles: NewsSourceArticle[] = [...articles, ...insights, ...buyerResearch];
+const sourceArticles: NewsSourceArticle[] = [...fitNotes, ...articles, ...insights, ...buyerResearch];
 
 export const newsArticles: NewsArticle[] = sourceArticles
   .filter(article => article.slug !== "bikini-vs-brazilian-underwear-buying-notes")
