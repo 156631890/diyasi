@@ -61,6 +61,38 @@ export function StylePair({ kind }: { kind: "gusset" | "cut" | "catalogue" | "de
   </section>;
 }
 
+export function CoverageCheck() {
+  return <div id="back-panel-check" className={s.coverage}>
+    <h3>How much wider is the bikini at the back?</h3>
+    <p>The size M bikini measures 2 cm wider at the flat hip, yet its rise is 2.7 cm shorter than the Brazilian’s. Neither figure gives you the width between the back leg openings. Measure that span on each sample.</p>
+    <div className={s.measure}>
+      <svg viewBox="0 0 272 194" role="img" aria-label="Rear view schematic. Mark the same drop from the top of each waistband, then measure horizontally between the back leg openings.">
+        <path d="M18 23 H254 L246 74 Q174 91 160 165 H112 Q98 91 26 74Z" fill="#efe1d7" stroke="#715249" strokeWidth="2" />
+        <path d="M20 39H252 M136 23V165" stroke="#715249" strokeDasharray="4 4" />
+        <g stroke="#843c2d" strokeWidth="2" fill="none">
+          <path d="M136 23 V107 M131 29 L136 23 L141 29 M131 101 L136 107 L141 101" />
+          <path d="M85 107H187 M91 102 L85 107 L91 112 M181 102 L187 107 L181 112" />
+        </g>
+        <g textAnchor="middle" fill="#48251d" fontSize="13" fontWeight="600">
+          <text x="136" y="16">Top of waistband</text><text x="164" y="73">Drop</text>
+          <text x="136" y="131">Width</text><text x="136" y="188">Back view · schematic</text>
+        </g>
+      </svg>
+      <ol>
+        <li>Lay both briefs back up, relaxed, with the waistband level. Choose a drop that crosses both curved openings. Record it in cm.</li>
+        <li>Measure straight across at that drop. Subtract the Brazilian width from the bikini width. A positive result means the bikini has more fabric across that line.</li>
+        <li>Repeat after the same wash cycle. For fit, check edge movement after sitting and standing. The bonded Brazilian and cotton bikini use different fabrics and finishes.</li>
+      </ol>
+    </div>
+    <div className={s.actions}>
+      <PairButton className={s.button} ids={[product("DYS201").slug, product("DYS323").slug]} />
+      <a className={s.link} download href="/downloads/diyasi-back-panel-check.csv">Back panel check sheet (CSV)</a>
+      <Link className={s.link} href="/news/why-underwear-rides-up-seat-coverage">Check why the back rides up</Link>
+    </div>
+    <p className={s.note}>This pair adds DYS201 and DYS323 from the size M table. For the lace-trim comparison at the top of this guide, use DYS201 and LS006.</p>
+  </div>;
+}
+
 const checks = {
   DYS323: "Check the bonded edge for lifting after the agreed wash cycle. Compare the low-rise Brazilian back with the greater coverage of DYS314.",
   DYS314: "Check the stitched end for puckering and compare the high waist and fuller back with the lower rise of DYS323. The two styles differ in both cut and construction.",

@@ -1,7 +1,7 @@
 import { modelMentions } from "@/lib/buyer-comparisons";
 import { articleRequests } from "@/lib/buyer-brief";
 import { BuyingChoices } from "@/components/BuyingChoices";
-import { StylePair } from "@/components/BuyerTools";
+import { StylePair, CoverageCheck } from "@/components/BuyerTools";
 import ModelExample from "@/components/ModelExample";
 import ArticleSourcingLink from "@/components/ArticleSourcingLink";
 import LandedCostCalculator from "@/components/LandedCostCalculator";
@@ -130,6 +130,7 @@ export default async function ResourceDetailPage({ params }: Props) {
             {a.slug==="unit-cost-custom-underwear-manufacturing" && <a href="#cost-calculator">Landed cost calculator</a>}
             {a.slug==="us-eu-underwear-size-labeling-preparation-startup-brands" && <a href="#model-size-reference">Actual model size references</a>}
             {resourceWorksheets[a.slug] && <a href={"#"+resourceWorksheets[a.slug].id}>{resourceWorksheets[a.slug].title}</a>}
+            {a.slug === "bikini-vs-brazilian-underwear" && <a href="#back-panel-check">Measure the two backs</a>}
             {a.sections.map((s, i) => (
               <a key={s.title} href={"#section-" + (i + 1)}>
                 {s.title}
@@ -255,6 +256,7 @@ export default async function ResourceDetailPage({ params }: Props) {
                   </table>
                 </div>
               )}
+              {a.slug === "bikini-vs-brazilian-underwear" && i === 5 && <CoverageCheck />}
             </section>
           ))}
           <section className="d-service-faq">
