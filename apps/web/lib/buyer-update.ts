@@ -1,5 +1,10 @@
 // Only pages with a substantive change in this release.
 export const buyerUpdateDate = "2026-12-12";
+const december30Updates = new Set([
+  "/news/cotton-gusset-vs-cotton-underwear-components",
+  "/news/100-cotton-vs-cotton-spandex-underwear-labels",
+  "/resources/gusset-construction-womens-underwear-comfort-qc",
+]);
 const december23Updates = new Set([
   "/buying-questions",
   "/contact",
@@ -54,7 +59,8 @@ const december19Updates = new Set([
   "/news/underwear-size-range-catalogue-study",
 ]);
 export function buyerReviewDate(path: string, original: string) {
-  const review = december23Updates.has(path) ? "2026-12-23"
+  const review = december30Updates.has(path) ? "2026-12-30"
+    : december23Updates.has(path) ? "2026-12-23"
     : december19Updates.has(path) ? "2026-12-19"
     : buyerUpdatePaths.has(path) ? buyerUpdateDate : "";
   return review > original ? review : original;

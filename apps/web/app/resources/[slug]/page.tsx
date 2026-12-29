@@ -2,6 +2,7 @@ import { modelMentions } from "@/lib/buyer-comparisons";
 import { articleRequests } from "@/lib/buyer-brief";
 import { BuyingChoices } from "@/components/BuyingChoices";
 import { StylePair, CoverageCheck } from "@/components/BuyerTools";
+import { CottonJoins } from "@/components/FabricReview";
 import ModelExample from "@/components/ModelExample";
 import ArticleSourcingLink from "@/components/ArticleSourcingLink";
 import LandedCostCalculator from "@/components/LandedCostCalculator";
@@ -131,6 +132,7 @@ export default async function ResourceDetailPage({ params }: Props) {
             {a.slug==="us-eu-underwear-size-labeling-preparation-startup-brands" && <a href="#model-size-reference">Actual model size references</a>}
             {resourceWorksheets[a.slug] && <a href={"#"+resourceWorksheets[a.slug].id}>{resourceWorksheets[a.slug].title}</a>}
             {a.slug === "bikini-vs-brazilian-underwear" && <a href="#back-panel-check">Measure the two backs</a>}
+            {slug === "gusset-construction-womens-underwear-comfort-qc" && <a href="#cotton-joins">Seven cotton gusset styles</a>}
             {a.sections.map((s, i) => (
               <a key={s.title} href={"#section-" + (i + 1)}>
                 {s.title}
@@ -148,7 +150,7 @@ export default async function ResourceDetailPage({ params }: Props) {
               the <Link href="/products/brazilian-panties">lace-trim and laser-cut Brazilian briefs</Link>.</p>
           )}
           {slug === "gusset-construction-womens-underwear-comfort-qc" && (
-            <p><Link href="/products/seamless-underwear">Select a laser-cut brief</Link> or
+            <p><a href="#cotton-joins">Compare seven cotton gussets</a>, <Link href="/products/seamless-underwear">select a laser-cut brief</Link> or
               check <Link href="/manufacturers/seamless-underwear-manufacturer">how to specify the gusset for a private label sample</Link>.</p>
           )}
           {slug === "us-eu-underwear-size-labeling-preparation-startup-brands" && (
@@ -256,6 +258,7 @@ export default async function ResourceDetailPage({ params }: Props) {
                   </table>
                 </div>
               )}
+              {slug === "gusset-construction-womens-underwear-comfort-qc" && i === 2 && <CottonJoins />}
               {a.slug === "bikini-vs-brazilian-underwear" && i === 5 && <CoverageCheck />}
             </section>
           ))}

@@ -14,6 +14,8 @@ import ProductCard from "@/components/ProductCard";
 import NewsCard from "@/components/NewsCard";
 import ContentFaq from "@/components/ContentFaq";
 import ProcurementWorksheet from "@/components/ProcurementWorksheet";
+import { BlendWash, FabricRecords } from "@/components/FabricReview";
+import { blendPath, componentPath } from "@/lib/fabric-review";
 import LegOpeningCheck from "@/components/LegOpeningCheck";
 import { newsWorksheets } from "@/lib/procurement-worksheets";
 import { collectionKeywordGuides, keywordLink, uniqueKeywordLinks } from "@/lib/keyword-content";
@@ -89,6 +91,8 @@ export default async function NewsDetailPage({ params }: Props) {
         <aside className="d-article-aside">
           <p className="d-eyebrow">In this story</p>
           <nav aria-label="Article contents">
+            {path === componentPath && <a href="#fabric-records">Look up 45 fabric entries</a>}
+            {path === blendPath && <a href="#wash-change">Calculate wash change</a>}
             {article.sections.map((section, index) => <a key={section.title} href={`#section-${index + 1}`}>{section.title}</a>)}
             {article.downloads && <a href="#research-downloads">Download the data</a>}
           </nav>
@@ -96,6 +100,8 @@ export default async function NewsDetailPage({ params }: Props) {
         </aside>
         <article className="d-article-body">
           <p className="d-article-answer">{article.intro}</p>
+          {path === componentPath && <p><a className="d-text-link" href="#fabric-records">Check the gusset entry by model</a></p>}
+          {path === blendPath && <p><a className="d-text-link" href="#wash-change">Compare two 95/5 labels and calculate a wash change</a></p>}
           {article.slug === "womens-boyshorts-vs-long-leg-underwear" && (
             <p><Link href="/buying-questions#boyshort-stretch-fit" className="d-text-link">
               Compare boyshort stretch and fit on samples
@@ -120,6 +126,7 @@ export default async function NewsDetailPage({ params }: Props) {
             <Image src={article.coverImage} alt={article.coverAlt} width={900} height={700} sizes="(max-width:800px) 88vw,750px" priority />
             <figcaption>{article.imageCaption}</figcaption>
           </figure>
+          {path === componentPath && <FabricRecords />}
           {article.sections.map((section, index) => (
             <section key={section.title} id={`section-${index + 1}`}>
               <h2>{section.title}</h2>
@@ -131,6 +138,7 @@ export default async function NewsDetailPage({ params }: Props) {
                   <tbody>{section.rows.slice(1).map((row) => <tr key={row[0]}>{row.map((cell, cellIndex) => cellIndex === 0 ? <th scope="row" key={cell}>{cell}</th> : <td key={cell}>{cell}</td>)}</tr>)}</tbody>
                 </table>
               </div>}
+              {path === blendPath && index === 1 && <BlendWash />}
               {section.sources && <p className="d-insight-sources">Sources: {section.sources.map(({ label, href }, sourceIndex) => <span key={href}>{sourceIndex > 0 && " · "}<a href={href} data-size-chart={catalogProducts.find(p => p.size_chart_image === href)?.slug} target="_blank" rel="noopener noreferrer">{label}</a></span>)}</p>}
             </section>
           ))}
