@@ -1,0 +1,71 @@
+.panel {
+  --ink: #33201d;
+  --paper: #fbf8f4;
+  --rule: #e1d5c6;
+  --link: #6c3c23;
+  margin: 2.25rem 0;
+  padding: clamp(15px, 3.4vw, 32px);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+  scroll-margin-top: 120px;
+  text-align: left;
+  max-inline-size: 74rem;
+  margin-inline: auto;
+  font: normal 1rem/1.55 Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+  container-type: inline-size;
+}
+section.panel :is(h2,h3) {
+  font: 400 clamp(1.6rem, 2.75vw, 2.15rem)/1.15 Georgia, serif;
+  letter-spacing: -.016em;
+  text-transform: none;
+  color: var(--ink);
+  margin: 0 0 1rem;
+  max-width: 34ch;
+}
+section.panel h3 { margin: 1.5rem 0 .6rem; font-size: 1.35rem; }
+section.panel p, .panel li { max-width: 80ch; font: inherit; letter-spacing: normal; text-align: left; color: inherit; margin: .75rem 0; }
+.panel ul { padding-left: 1.3rem; list-style: disc; }
+.panel :is(a,button.text) { text-decoration: underline; text-underline-offset: .19em; color: var(--link); font-weight: 500; }
+.panel :is(a,button,summary):hover { text-decoration-thickness: 2px; }
+.panel :is(a,input,select,button,summary):focus-visible { outline: 3px solid #804926; outline-offset: 3px; }
+.panel .box { background: white; padding: clamp(12px,2.5vw,22px); margin: 1.2rem 0; border-top: 2px solid #86694d; }
+.fields { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,195px),1fr)); gap: 12px 16px; }
+.fields label { display: flex; flex-direction: column; gap: 6px; justify-content: space-between; min-width: 0; font: 600 .92rem/1.4 Arial,sans-serif; }
+.panel :is(select,input) { min-width: 0; background-color: white; color: var(--ink); border: 1px solid #9a897b; height: 46px; padding: 8px; width: 100%; font: 400 16px/1.4 Arial,sans-serif; border-radius: 2px; text-overflow: ellipsis; }
+.links { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem 1.2rem; margin-top: 1rem; }
+.panel button { cursor: pointer; min-height: 44px; font: 500 1rem/1.45 Arial,sans-serif; white-space: normal; }
+.panel button.action { color: white; background: #603a2d; border: 1px solid #603a2d; padding: 9px 16px; border-radius: 3px; }
+.panel button.action:disabled { color: #574b41; background: #eee7dd; border-color: #e2d5c5; cursor: default; }
+.panel button.text { padding: 5px 0; background: none; border: none; }
+.result, section.panel .warn { margin: 1rem 0 .6rem; padding: 12px 16px; background-color: #f3ede4; border-left: 3px solid #8b5943; }
+.result strong { font: 500 1.3rem/1.25 Georgia,serif; }
+section.panel .warn { color: #703421; background: #fff6e7; }
+.line + .line { margin-top: 1rem; padding-top: 1.2rem; border-top: 1px solid var(--rule); }
+.panel .table { width: 100%; min-width: 0; margin: .9rem 0; border-collapse: collapse; text-align: left; font: normal .96rem/1.45 Arial,sans-serif; }
+.panel .table caption { text-align: left; color: var(--ink); font-size: .94rem; padding-bottom: .55rem; font-weight: 600; }
+.panel .table :is(td,th) { text-align: left; padding: 11px 10px; border: none; border-bottom: 1px solid var(--rule); vertical-align: top; font: inherit; color: var(--ink); white-space: normal; }
+.panel .table th { font-weight: 600; }
+.panel .table thead th { background: #eee5da; font-size: .9rem; }
+.panel .table :is(td,th) span { display: block; }
+.panel .table tbody th a { display: inline-block; }
+.panel .info { font-size: .92rem; color: #594940; margin: .85rem 0 0; }
+section.panel :last-child { margin-bottom: 0; }
+@container (max-width: 630px) {
+  .panel .table, .panel .table :is(caption,tbody,tr,th,td) { display: block; width: 100%; }
+  .panel .table caption { padding: 0 0 .7rem; line-height: 1.45; }
+  .panel .table thead { position: absolute; overflow: hidden; width: 1px; height: 1px; clip-path: inset(50%); }
+  .panel .table tbody th { padding: .5rem .6rem; background: #f0e7dc; border: none; }
+  .panel .table td { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.25fr); gap: .4rem 1rem; padding: .55rem .5rem; }
+  .panel .table td::before { content: attr(data-label); color: #594333; font-size: .88rem; grid-row: 1/span 2; }
+  .panel .table td span { grid-column: 2; }
+  .panel .table tr { margin: 0 0 .9rem; }
+  .panel .table td span + span { margin-top: -.2rem; }
+}
+@container (max-width: 345px) {
+  .panel .table td { display: block; }
+  .panel .table td::before { display: block; font-weight: 600; margin-bottom: .15rem; }
+  .panel .table td span + span { margin-top: 0; }
+}

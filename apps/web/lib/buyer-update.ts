@@ -1,6 +1,18 @@
 // Only pages with a substantive change in this release.
 export const buyerUpdateDate = "2026-12-12";
 const december30Updates = new Set([
+  "/products/seamless-underwear",
+  "/manufacturers/private-label-underwear-manufacturer",
+  "/resources/us-eu-underwear-size-labeling-preparation-startup-brands",
+  "/products/mens-underwear",
+  "/products/womens-panties",
+  "/fabrics",
+  "/news/mens-briefs-vs-trunks-private-label-fit",
+  "/news/underwear-fabric-gsm-thickness-opacity-guide",
+  "/manufacturers/low-moq-underwear-manufacturer",
+  "/resources/cotton-vs-seamless-underwear-buyers-guide",
+  "/products/lace-underwear",
+  "/news/us-knit-underwear-imports-2025",
   "/news/womens-boyshorts-vs-long-leg-underwear",
   "/news/trunks-vs-boxer-briefs-sourcing-notes",
   "/news/womens-boxer-vs-boyshort-underwear-names",
@@ -71,6 +83,7 @@ export function buyerReviewDate(path: string, original: string) {
   return review > original ? review : original;
 }
 export const buyerUpdatePaths = new Set<string>([
+  ...december30Updates,
   ...december23Updates,
   ...december19Updates,
   "/resources/gusset-construction-womens-underwear-comfort-qc",

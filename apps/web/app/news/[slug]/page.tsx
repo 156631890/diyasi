@@ -1,3 +1,6 @@
+import { SwatchEvidence } from "@/components/ProductionEvidence";
+import { MenFits } from "@/components/CatalogueEvidence";
+import TradeEvidence from "@/components/TradeEvidence";
 import { modelMentions } from "@/lib/buyer-comparisons";
 import { articleRequests } from "@/lib/buyer-brief";
 import { BuyingChoices } from "@/components/BuyingChoices";
@@ -107,6 +110,9 @@ export default async function NewsDetailPage({ params }: Props) {
         </aside>
         <article className="d-article-body">
           <p className="d-article-answer">{article.intro}</p>
+          {article.slug === "mens-briefs-vs-trunks-private-label-fit" && <MenFits />}
+          {article.slug === "underwear-fabric-gsm-thickness-opacity-guide" && <SwatchEvidence />}
+          {article.slug === "us-knit-underwear-imports-2025" && <TradeEvidence />}
           {womensNames && <WomenChart />}
           {mensLengths && <MenChart />}
           {path === componentPath && <p><a className="d-text-link" href="#fabric-records">Check the gusset entry by model</a></p>}

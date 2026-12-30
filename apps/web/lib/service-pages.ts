@@ -273,9 +273,9 @@ export const servicePages: Record<string, ServicePageContent> = {
   fabrics: {
     title: "Underwear Fabrics for Cotton, Lace and Seamless Styles",
     eyebrow: "Fabrics & finishes",
-    metaTitle: "Underwear Fabrics for Cotton, Lace and Seamless Styles",
+    metaTitle: "Underwear Fabrics and Roll Weight Calculator",
     description:
-      "Compare underwear fabrics by blend, weight, lining and edge softness. Request swatches for a finished garment or clarify a fabric-only enquiry.",
+      "Compare cotton, lace and seamless fabrics by component. Calculate roll weight from width and GSM and check what to request from a fabric supplier.",
     image: "/media/editorial/cotton-lace-story.png",
     imageAlt: "Illustrative cotton, lace and fabric still life",
     introTitle: "How to compare underwear fabric suppliers",

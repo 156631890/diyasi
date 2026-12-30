@@ -1,3 +1,4 @@
+import { FabricEvidence } from "./ProductionEvidence";
 import { BuyingChoices, SourcingChoices } from "@/components/BuyingChoices";
 import { ServiceDecision } from "@/components/BuyerTools";
 import Image from "next/image";
@@ -60,6 +61,7 @@ export default function ServicePage({
         {path === "/factory" && <ServiceDecision path={path} />}
         <BuyingChoices path={path} />
         <SourcingChoices path={path} />
+        {path === "/fabrics" && <FabricEvidence />}
         <div className="d-service-sections">
           {page.sections.map((s, i) => (
             <section key={s.title} className="d-service-section">

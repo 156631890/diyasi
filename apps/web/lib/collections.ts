@@ -4,11 +4,11 @@ export const collections = [
   {
     slug: "womens-panties",
     title: "Wholesale Women's Panties",
-    seoTitle: "Wholesale Women’s Panties in Cotton, Lace and Seamless Cuts",
+    seoTitle: "Wholesale Women's Panties by Style and Order Quantity",
     short: "For her",
     eyebrow: "Everyday, considered",
     description:
-      "Compare 29 women’s styles from a Yiwu panties manufacturer. Plan a 120-piece wholesale mix for one style and check sizes, colours and samples.",
+      "Build a wholesale request from 29 women’s styles. Check 120-piece minimums by style, estimate goods costs and ask about individual dispatch.",
     imageModel: "LS006",
   },
   {
@@ -54,21 +54,21 @@ export const collections = [
   {
     slug: "lace-underwear",
     title: "Wholesale Lace Panties & Thongs",
-    seoTitle: "Wholesale Lace Panties and Cotton Briefs with Lace Trim",
+    seoTitle: "Wholesale Lace Panties, Briefs and Thongs by Style",
     short: "Lace",
     eyebrow: "The delicate details",
     description:
-      "Compare wholesale lace panties and thongs from DIYASI. Review cotton bodies, separate lace blends, coverage and fit before samples and private-label approval.",
+      "Compare three lace-trim cotton cuts, check the blend of each component and plan separate 120-piece minimums for a brief and thong.",
     imageModel: "LS006",
   },
   {
     slug: "seamless-underwear",
     title: "Wholesale Seamless Underwear",
-    seoTitle: "Wholesale Seamless Underwear with Laser-Cut Edges",
+    seoTitle: "Wholesale Laser-Cut Seamless Underwear with Cotton Gussets",
     short: "Seamless",
     eyebrow: "Less is lovely",
     description:
-      "Compare laser-cut underwear with bonded or stitched cotton gussets. Choose a Brazilian, full brief or thong for a wholesale or private label sample.",
+      "Compare seven seamless styles with 100% cotton gussets. See which laser-cut briefs use bonding or stitching and check the cost of 120 pieces.",
     imageModel: "DYS323",
   },
   {
@@ -98,7 +98,7 @@ export const collections = [
     short: "For him",
     eyebrow: "Made for the everyday",
     description:
-      "Compare 16 men’s styles for wholesale. Choose briefs, trunks or fitted boxer briefs, check pouch fabric and request stock by size for one model.",
+      "Compare 16 men’s wholesale styles in eight plain and printed pairs. Check cuts, chart lengths and per-piece prices before requesting stock.",
     imageModel: "M001",
   },
   {

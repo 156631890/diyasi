@@ -1,3 +1,4 @@
+import { ProductionEvidence } from "./ProductionEvidence";
 import TradeQuote from "./TradeQuote";
 import { modelMentions } from "@/lib/buyer-comparisons";
 import { BuyingChoices } from "@/components/BuyingChoices";
@@ -53,6 +54,7 @@ export default function ManufacturerPageTemplate({page}:{page:ManufacturerPage})
     <BuyingChoices path={path} />
     <div className="d-article-layout"><aside className="d-article-aside"><p className="d-eyebrow">Plan your order</p><nav aria-label="Page contents"><a href="#specifications">Specifications</a><a href="#decision-record">Approval checklist</a><a href="#production">Order workflow</a>{migrated && <a href="#sourcing-notes">Buying guide</a>}<a href="#questions">Questions</a></nav><Link className="d-text-link" href={`/contact?from=${encodeURIComponent(path)}#quote-form`}>Discuss your brief</Link></aside>
     <article className="d-article-body"><p className="d-article-answer">{page.intro}</p>
+      <ProductionEvidence slug={page.slug} />
       {page.slug === "lingerie-supplier" && (
         <p>
           For an LS006 reorder, ask for the available quantity by size and color today.

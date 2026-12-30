@@ -1,3 +1,4 @@
+import { CatalogueEvidence } from "./CatalogueEvidence";
 import TradeQuote from "./TradeQuote";
 import { BuyingChoices, WholesalePlan } from "@/components/BuyingChoices";
 import SeamlessGrid from "@/components/SeamlessGrid";
@@ -161,6 +162,7 @@ export default function CatalogPage({
             {collection?.eyebrow ?? "The DIYASI wardrobe"}
           </p>
           <h1>{title}</h1>
+          {collection && page === 1 && !q && !search.sort && <CatalogueEvidence slug={collection.slug} jump />}
           {page === 1 && !q && <TradeQuote path={path} />}
           {collection && (
             <p>
@@ -316,6 +318,7 @@ export default function CatalogPage({
             </div>
           </nav>
         )}
+        {collection && page === 1 && !q && !search.sort && <CatalogueEvidence slug={collection.slug} />}
         {page === 1 && !q && !search.sort && selection && <SourcingSelection selection={selection} />}
         {page === 1 && !q && !search.sort && collection &&
           ["lace-underwear", "bikini-panties", "brazilian-panties"].includes(collection.slug) &&

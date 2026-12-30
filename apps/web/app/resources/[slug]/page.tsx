@@ -1,3 +1,4 @@
+import { CottonChoice, ChartLibrary } from "@/components/CatalogueEvidence";
 import { modelMentions } from "@/lib/buyer-comparisons";
 import { articleRequests } from "@/lib/buyer-brief";
 import { BuyingChoices } from "@/components/BuyingChoices";
@@ -146,6 +147,7 @@ export default async function ResourceDetailPage({ params }: Props) {
         </aside>
         <article className="d-article-body">
           <p className="d-article-answer">{a.answer}</p>
+          {slug === "cotton-vs-seamless-underwear-buyers-guide" && <CottonChoice />}
           {slug === "bikini-vs-brazilian-underwear" && (
             <p>See the <Link href="/products/bikini-panties">three cotton bikini cuts</Link> or compare
               the <Link href="/products/brazilian-panties">lace-trim and laser-cut Brazilian briefs</Link>.</p>
@@ -155,7 +157,10 @@ export default async function ResourceDetailPage({ params }: Props) {
               check <Link href="/manufacturers/seamless-underwear-manufacturer">how to specify the gusset for a private label sample</Link>.</p>
           )}
           {slug === "us-eu-underwear-size-labeling-preparation-startup-brands" && (
-            <p><a href="#model-size-reference" className="d-text-link">Find your waist and hip row</a></p>
+            <>
+              <p><a href="#model-size-reference" className="d-text-link">Find your waist and hip row</a> for DYS201 and DYS323 or choose any model below.</p>
+              <ChartLibrary />
+            </>
           )}
           {slug === "unit-cost-custom-underwear-manufacturing" && (
             <p><a href="#cost-calculator">Calculate the landed cost and sales needed</a> or <a href="#section-4">check the 300-piece example</a>.</p>
