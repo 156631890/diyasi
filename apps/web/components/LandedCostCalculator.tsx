@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { SalesCheck } from "./OrderBudget";
 import { costLink } from "@/lib/buyer-brief";
 import { trackConversionEvent } from "@/lib/conversion-events";
 import { useState, type FormEvent } from "react";
@@ -47,6 +48,7 @@ export default function LandedCostCalculator() {
         <p>Total cost: {calculation.currency} {calculation.result.total.toFixed(2)} · Per purchased unit: {calculation.currency} {calculation.result.perPurchased.toFixed(2)}</p>
         <p>Planning estimate from your inputs, not a DIYASI quotation. No retail margin, financing, returns or storage costs are included unless you included them in the relevant inputs.</p>
         <button type="button" className="d-text-link" onClick={()=>downloadCsv(makeCsv([["Input / result","Value","Currency"],...fields.map(f=>[f.label,calculation.input[f.key],f.key==="purchased"||f.key==="sellable"?"units":calculation.currency]),["Total",calculation.result.total,calculation.currency],["Per sellable unit",calculation.result.perSellable,calculation.currency]]),"underwear-landed-cost.csv")}>Download this calculation (CSV)</button>
+        <SalesCheck currency={calculation.currency} total={calculation.result.total} sellable={calculation.input.sellable} />
         <p>Only the purchased quantity will be copied. Choose a style and enter the target market on the next page.</p>
         <Link prefetch={false} className="d-button" href={costLink(calculation.input.purchased)}
           onClick={() => trackConversionEvent("resource_to_quote")}>Request an itemized quote for {calculation.input.purchased} pieces</Link>

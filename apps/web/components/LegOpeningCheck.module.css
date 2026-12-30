@@ -31,5 +31,6 @@
 @media (max-width: 620px) {
   .inputs { grid-template-columns: 1fr; gap: .7rem; }
   .inputs label { display: grid; align-items: center; grid-template-columns: 1fr 1.05fr; gap: .75rem; }
-  .inputs input { margin: 0; }
+  .inputs input { margin: 0; max-width: calc(100% - 1.5rem); scroll-margin-block: 7rem; }
+  .inputs input::placeholder { color: #66615d; opacity: 1; }
 }

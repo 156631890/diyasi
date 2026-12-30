@@ -16,6 +16,7 @@ import ContentFaq from "@/components/ContentFaq";
 import ProcurementWorksheet from "@/components/ProcurementWorksheet";
 import { BlendWash, FabricRecords } from "@/components/FabricReview";
 import { blendPath, componentPath } from "@/lib/fabric-review";
+import { WomenChart, MenChart } from "@/components/ChartChecks";
 import LegOpeningCheck from "@/components/LegOpeningCheck";
 import { newsWorksheets } from "@/lib/procurement-worksheets";
 import { collectionKeywordGuides, keywordLink, uniqueKeywordLinks } from "@/lib/keyword-content";
@@ -46,6 +47,9 @@ export default async function NewsDetailPage({ params }: Props) {
   if (!article) notFound();
   const path = `/news/${article.slug}`;
   const request = articleRequests.get(path);
+  const womensNames = article.slug === "womens-boxer-vs-boyshort-underwear-names";
+  const mensLengths = article.slug === "trunks-vs-boxer-briefs-sourcing-notes";
+  const pairedSamples = article.slug === "womens-boyshorts-vs-long-leg-underwear";
   const related = article.models.map((model) => catalogProducts.find((product) => product.model_number === model)!);
   const sources = related.flatMap((product) => product.source_urls.map((url) => ({ label: `${product.model_number} original product specification`, url })));
   const reading = uniqueKeywordLinks([
@@ -91,6 +95,9 @@ export default async function NewsDetailPage({ params }: Props) {
         <aside className="d-article-aside">
           <p className="d-eyebrow">In this story</p>
           <nav aria-label="Article contents">
+            {womensNames && <a href="#compare-three-cuts">Compare waist and hip charts</a>}
+            {mensLengths && <a href="#trunk-chart-lengths">Look up three lengths</a>}
+            {pairedSamples && <a href="#boyshort-stretch">Check two leg openings</a>}
             {path === componentPath && <a href="#fabric-records">Look up 45 fabric entries</a>}
             {path === blendPath && <a href="#wash-change">Calculate wash change</a>}
             {article.sections.map((section, index) => <a key={section.title} href={`#section-${index + 1}`}>{section.title}</a>)}
@@ -100,12 +107,15 @@ export default async function NewsDetailPage({ params }: Props) {
         </aside>
         <article className="d-article-body">
           <p className="d-article-answer">{article.intro}</p>
+          {womensNames && <WomenChart />}
+          {mensLengths && <MenChart />}
           {path === componentPath && <p><a className="d-text-link" href="#fabric-records">Check the gusset entry by model</a></p>}
           {path === blendPath && <p><a className="d-text-link" href="#wash-change">Compare two 95/5 labels and calculate a wash change</a></p>}
           {article.slug === "womens-boyshorts-vs-long-leg-underwear" && (
             <p><Link href="/buying-questions#boyshort-stretch-fit" className="d-text-link">
               Compare boyshort stretch and fit on samples
-            </Link>{" · "}<a href="#boyshort-stretch" className="d-text-link">Calculate leg stretch</a>{" · "}
+            </Link>{" · "}<a href="#boyshort-stretch" className="d-text-link">Compare two leg openings</a>{" · "}
+              <Link href="/news/womens-boxer-vs-boyshort-underwear-names#compare-three-cuts" className="d-text-link">Look up waist and hip ranges</Link>{" · "}
               <a href="#boyshort-fit-record" className="d-text-link">Fill in the sample fit sheet</a></p>
           )}
           {article.slug === "underwear-size-range-catalogue-study" && (

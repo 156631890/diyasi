@@ -1790,7 +1790,7 @@
     "title": "Underwear Manufacturing Cost per Unit and Calculator",
     "category": "Cost planning",
     "publishedAt": "2026-01-22",
-    "desc": "Enter garment, packaging, sampling, freight and import costs. Compare cost per purchased and sellable piece with a worked example for 300 units.",
+    "desc": "Calculate landed cost per purchased and sellable piece, then find the sales needed to cover your order. See why a rounded unit price can leave a shortfall.",
     "models": [
       "DYS201",
       "LS006",

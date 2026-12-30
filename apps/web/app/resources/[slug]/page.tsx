@@ -5,6 +5,7 @@ import { StylePair, CoverageCheck } from "@/components/BuyerTools";
 import { CottonJoins } from "@/components/FabricReview";
 import ModelExample from "@/components/ModelExample";
 import ArticleSourcingLink from "@/components/ArticleSourcingLink";
+import { RoundingExample } from "@/components/OrderBudget";
 import LandedCostCalculator from "@/components/LandedCostCalculator";
 import ModelSizeReference from "@/components/ModelSizeReference";
 import ProcurementWorksheet from "@/components/ProcurementWorksheet";
@@ -128,7 +129,7 @@ export default async function ResourceDetailPage({ params }: Props) {
         <aside className="d-article-aside">
           <p className="d-eyebrow">In this guide</p>
           <nav aria-label="Article contents">
-            {a.slug==="unit-cost-custom-underwear-manufacturing" && <a href="#cost-calculator">Landed cost calculator</a>}
+            {a.slug==="unit-cost-custom-underwear-manufacturing" && <><a href="#cost-calculator">Landed cost calculator</a><a href="#unit-cost-rounding">Check sales and rounding</a></>}
             {a.slug==="us-eu-underwear-size-labeling-preparation-startup-brands" && <a href="#model-size-reference">Actual model size references</a>}
             {resourceWorksheets[a.slug] && <a href={"#"+resourceWorksheets[a.slug].id}>{resourceWorksheets[a.slug].title}</a>}
             {a.slug === "bikini-vs-brazilian-underwear" && <a href="#back-panel-check">Measure the two backs</a>}
@@ -157,7 +158,7 @@ export default async function ResourceDetailPage({ params }: Props) {
             <p><a href="#model-size-reference" className="d-text-link">Find your waist and hip row</a></p>
           )}
           {slug === "unit-cost-custom-underwear-manufacturing" && (
-            <p><a href="#cost-calculator">Calculate the landed cost</a> or <a href="#section-4">check the 300-piece example</a>.</p>
+            <p><a href="#cost-calculator">Calculate the landed cost and sales needed</a> or <a href="#section-4">check the 300-piece example</a>.</p>
           )}
           {relatedBuyingQuestions[slug] && (
             <p><Link className="d-text-link" href={`/buying-questions#${relatedBuyingQuestions[slug].id}`}>
@@ -217,7 +218,7 @@ export default async function ResourceDetailPage({ params }: Props) {
                 : "Illustrative fabric still life."}
             </figcaption>
           </figure>
-          {a.slug==="unit-cost-custom-underwear-manufacturing" && <LandedCostCalculator/>}
+          {a.slug==="unit-cost-custom-underwear-manufacturing" && <><LandedCostCalculator/><RoundingExample /></>}
           {a.slug==="us-eu-underwear-size-labeling-preparation-startup-brands" && <ModelSizeReference/>}
           {resourceWorksheets[a.slug] && <ProcurementWorksheet sheet={resourceWorksheets[a.slug]}/>}
           {a.slug==="bikini-vs-brazilian-underwear" && <figure className="d-article-photo"><Image src={catalogProducts.find(p=>p.model_number==="LS006")!.image_url} alt="DIYASI LS006 cotton Brazilian brief with lace waistband and leg openings" width={800} height={800} loading="lazy"/><figcaption>LS006: cotton-and-lace Brazilian reference retained from the buying notes. Its construction does not describe every Brazilian brief.</figcaption></figure>}

@@ -1,6 +1,11 @@
 // Only pages with a substantive change in this release.
 export const buyerUpdateDate = "2026-12-12";
 const december30Updates = new Set([
+  "/news/womens-boyshorts-vs-long-leg-underwear",
+  "/news/trunks-vs-boxer-briefs-sourcing-notes",
+  "/news/womens-boxer-vs-boyshort-underwear-names",
+  "/guides/starting-an-underwear-brand",
+  "/resources/unit-cost-custom-underwear-manufacturing",
   "/news/cotton-gusset-vs-cotton-underwear-components",
   "/news/100-cotton-vs-cotton-spandex-underwear-labels",
   "/resources/gusset-construction-womens-underwear-comfort-qc",

@@ -5,10 +5,10 @@ export const newsWorksheets: Record<string, Worksheet> = {
     ...base,
     id: "boyshort-fit-record",
     title: "Record your boyshort fit comparison",
-    intro: "Use one sheet per physical sample. Compare the records side by side after trying each garment on the same wearer under the same conditions.",
+    intro: "Label each observation A or B. Use the same wearer, load, hold time, rest interval and wash state for both samples. Download the readings with your wear notes.",
     placeholder: "Enter your observation",
     fields: [
-      ["Sample", "Model, marked size, revision and wash state"],
+      ["Sample", "Model, marked size, revision and wash state for A and B"],
       ["Size selection", "Waist and hip in cm, chart used and selected size"],
       ["Relaxed leg opening", "Flat width in cm and the measuring points"],
       ["Extended leg opening", "Width in cm at the same points, applied load and hold time"],

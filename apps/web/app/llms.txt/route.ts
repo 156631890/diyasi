@@ -28,6 +28,13 @@ export async function GET() {
     "## Fit and sourcing questions",
     ...buyerAnswers.map(item => `- [${item.label}](${absoluteUrl(item.href)}) ${item.answer}`),
     "",
+    "## Worked examples and source tables",
+    "- [Two-sample leg comparison](" + absoluteUrl("/news/womens-boyshorts-vs-long-leg-underwear#boyshort-stretch") + ") Compare change under load and after a fixed rest. The measurements in the example are illustrative.",
+    "- [Three printed women's size charts](" + absoluteUrl("/news/womens-boxer-vs-boyshort-underwear-names#compare-three-cuts") + ") Use the waist and hip on one row. DYS214 includes a chart-only 2XL beyond the catalogue range.",
+    "- [Men's length and waist columns](" + absoluteUrl("/news/trunks-vs-boxer-briefs-sourcing-notes#trunk-chart-lengths") + ") Preserve gaps between printed bands. The length column has no marked endpoints.",
+    "- [First-order budget](" + absoluteUrl("/guides/starting-an-underwear-brand#launch-budget") + ") Separate purchased, sellable and sold units.",
+    "- [Landed costs and sales](" + absoluteUrl("/resources/unit-cost-custom-underwear-manufacturing#unit-cost-rounding") + ") Divide the displayed order total plus extra fixed costs by the net receipt and round sales up. Examples are not supplier quotations.",
+    "",
     "## Main pages",
     ...[
       ["Collections", "/products"],
