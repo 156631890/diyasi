@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { createContext, useContext, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { mergeSamples, parseSampleIds, SAMPLE_LIMIT, SAMPLE_STORAGE_KEY } from "@/lib/sample-list";
 import { trackAnalyticsEvent } from "@/lib/analytics";
@@ -30,7 +30,7 @@ function save(ids: string[]) {
   catch { /* The selection remains available in this tab if storage is blocked. */ }
   window.dispatchEvent(new Event(changeEvent));
 }
-const SampleContext = createContext<{ sampleQuantities: Record<string, string>; setSampleQuantities: React.Dispatch<React.SetStateAction<Record<string, string>>>; selected: string[]; chosen: SampleProduct[]; toggle: (slug: string) => void; addStyles: (ids: string[]) => void; open: () => void }>({ sampleQuantities: {}, setSampleQuantities: () => {}, selected: [], chosen: [], toggle: () => {}, addStyles: () => {}, open: () => {} });
+const SampleContext = createContext<{ sampleQuantities: Record<string, string>; setSampleQuantities: React.Dispatch<React.SetStateAction<Record<string, string>>>; selected: string[]; chosen: SampleProduct[]; toggle: (slug: string) => void; addStyles: (ids: string[], pieces?: Record<string, string>) => void; open: () => void }>({ sampleQuantities: {}, setSampleQuantities: () => {}, selected: [], chosen: [], toggle: () => {}, addStyles: () => {}, open: () => {} });
 export const useSampleList = () => useContext(SampleContext);
 
 export function SampleButton({ productId, className }: { productId: string; className?: string }) {
@@ -74,17 +74,25 @@ export default function SampleList({ products, children }: { products: SamplePro
     }
     setNotice("");
   }
-  function addStyles(ids: string[]) {
+  const router = useRouter();
+  function addStyles(ids: string[], pieces?: Record<string, string>) {
     const approved = products.map(p => p.slug);
     const current = parseSampleIds(snapshot(), approved);
     const next = mergeSamples(current, ids, approved);
     if (!next) {
-      setNotice("Your sample list holds up to " + SAMPLE_LIMIT + " styles. Remove a style to make room for this pair.");
+      setNotice("Your sample list holds up to " + SAMPLE_LIMIT + " styles. Remove a style to make room for the new selection.");
     } else {
       setNotice("");
       if (next.length > current.length) {
         save(next);
         next.filter(id => !current.includes(id)).forEach(id => trackAnalyticsEvent("sample_added", undefined, id));
+      }
+      if (pieces) {
+        // Only the selected slugs are persisted. Quantities live in the current tab.
+        setSampleQuantities(current => ({ ...current, ...pieces }));
+        trackAnalyticsEvent("sample_inquiry_started");
+        router.push("/contact?samples=1&from=" + encodeURIComponent(pathname) + "#quote-form");
+        return;
       }
     }
     open();

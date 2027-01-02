@@ -65,3 +65,15 @@ export function roll(width: string, grams: string, metres: string, price: string
   const kgPerM = w / 100 * gsm / 1000, kg = kgPerM * length;
   return {kgPerM, kg, perM: rate ? rate * kgPerM : null, cost: rate ? rate * kg : null};
 }
+
+// Transfer only catalogue slugs and validated piece counts, never a price or a promise of stock.
+export function enquiryPieces(plan: ReturnType<typeof orderLines>) {
+  if (!plan.total) return null;
+  const pieces: Record<string, string> = {};
+  for (const {style, n} of plan.lines) {
+    const slug = /^\/products\/([a-z0-9-]+)$/.exec(style.href)?.[1];
+    if (!slug || !n || pieces[slug]) return null;
+    pieces[slug] = String(n);
+  }
+  return pieces;
+}
