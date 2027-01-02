@@ -3,15 +3,18 @@
 import { useState } from "react";
 import Link from "next/link";
 import { downloadCsv, makeCsv } from "@/lib/buyer-export";
-import { usd, orderLines, type QuoteStyle } from "@/lib/sample-math";
+import { useSampleList } from "./SampleList";
+import { usd, orderLines, enquiryPieces, type QuoteStyle } from "@/lib/sample-math";
 import { canonicalUrl } from "@/lib/site-config";
 import s from "./SourcingEvidence.module.css";
 
 type Line = { model:string; units:string };
 export default function OrderCheck({list}:{list:QuoteStyle[]}) {
   const [lines,setLines] = useState<Line[]>([{model:"DYS201",units:"120"},{model:"DYS323",units:"120"}]);
+  const { addStyles } = useSampleList();
   const next = list.find(x => !lines.some(row => row.model === x.model));
   const plan = orderLines(lines.map(row => ({ style: list.find(x => x.model === row.model)!, units:row.units })));
+  const pieces = enquiryPieces(plan);
   const edit = (i:number,patch:Partial<Line>) => setLines(lines.map((row,j) => i === j ? {...row,...patch} : row));
   const exportRows = () => {
     if (!plan.total) return;
@@ -42,6 +45,10 @@ export default function OrderCheck({list}:{list:QuoteStyle[]}) {
     <div className={s.links}>
       {next && lines.length < 6 && <button type="button" className={s.text} onClick={() => setLines([...lines,{model:next.model,units:String(next.min)}])}>Add a style</button>}
       <button type="button" disabled={!plan.total} className={s.action} onClick={exportRows}>Download my request (CSV)</button>
+      <button type="button" disabled={!pieces} className={s.action} onClick={() => {
+        if (pieces) addStyles(Object.keys(pieces), pieces);
+      }}>Review quantities in enquiry</button>
     </div>
+    <p className={s.info}>This adds these styles to your sample list and updates their quantities in the draft. Other selections stay in your list. Review before sending.</p>
   </div>;
 }

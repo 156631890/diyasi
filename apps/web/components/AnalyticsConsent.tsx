@@ -74,6 +74,8 @@ export default function AnalyticsConsent() {
         if (product) trackAnalyticsEvent("size_chart_clicked", undefined, product.id);
       } else if (path === "/downloads/diyasi-size-comparison.csv") {
         trackAnalyticsEvent("size_sheet_clicked");
+      } else if (path === "/downloads/diyasi-printed-size-rows-20261230.csv") {
+        trackAnalyticsEvent("printed_size_sheet_clicked");
       } else if (path.startsWith("/products/")) {
         const product = getPublicProduct(path.slice("/products/".length));
         if (product) trackAnalyticsEvent("model_link_clicked", undefined, product.id);

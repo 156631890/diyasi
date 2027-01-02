@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { useSampleList } from "./SampleList";
 import type { Style } from "@/lib/range-records";
 import s from "./SourcingEvidence.module.css";
 
@@ -9,10 +10,12 @@ type Chart = Pick<Style,"model"|"chart"|"sizes"|"rows"|"href"|"flags"|"fit"|"mal
 const display = (a:number[]) => a.slice(0,2).join("–") + " cm / " + a.slice(2).join("–") + " in";
 
 export default function RangeCheck({list}: {list: Chart[]}) {
+  const { selected, addStyles } = useSampleList();
   const [key,setKey] = useState("DYS323");
   const [filter,setFilter] = useState("All");
   const choices = list.filter(x => filter === "All" || (filter === "Men" ? x.male : filter === "Women" ? !x.male : x.flags.length));
   const item = choices.find(x => x.model === key) ?? choices[0];
+  const slug = item.href.slice("/products/".length);
   return <div className={s.box}>
     <div className={s.fields}>
       <label>Show models
@@ -39,6 +42,12 @@ export default function RangeCheck({list}: {list: Chart[]}) {
         <td data-label={row.hip ? "Hip" : "Length"}>{row.hip ? display(row.hip) : row.length![0]+" cm / "+row.length![1]+" in"}</td>
       </tr>)}</tbody>
     </table>
-    <div className={s.links}><a href={item.chart}>Open {item.model} chart image</a><Link href={item.href}>See {item.model} details</Link></div>
+    <div className={s.links}>
+      <a href={item.chart} data-size-chart={slug}>Open {item.model} chart image</a>
+      <Link href={item.href}>See {item.model} details</Link>
+      <button type="button" className={s.action} onClick={() => addStyles([slug])}>
+        {selected.includes(slug) ? `Review ${item.model} in sample list` : `Add ${item.model} to sample list`}
+      </button>
+    </div>
   </div>;
 }

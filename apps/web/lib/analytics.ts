@@ -11,6 +11,7 @@ const events = new Set([
   "model_link_clicked",
   "stock_plan_opened",
   "size_sheet_clicked",
+  "printed_size_sheet_clicked",
   "size_chart_clicked",
   "low_moq_route_selected",
   "quote_started",
